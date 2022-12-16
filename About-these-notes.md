@@ -1,4 +1,4 @@
-This contains notes taken by [Alexander Tin](https://github.com/tinalexander) while covering federal responses to COVID-19 and other public health issues for CBS News.
+This Wiki contains notes taken by [Alexander Tin](https://github.com/tinalexander) while covering federal responses to COVID-19 and other public health issues for CBS News.
 
 Before December 2022, many of my notes were previously written in [Revue](https://www.getrevue.co/profile/alexander_tin) before being shared on [Twitter](https://twitter.com/alexander_tin). I've copied those over into here. They're also on the Internet Archive [here](https://web.archive.org/web/20221213153005/https://www.getrevue.co/profile/alexander_tin).
 
