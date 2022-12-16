@@ -1,3 +1,5 @@
+*[About these notes](https://github.com/tinalexander/notes/wiki).*
+
 ## 10/27/2022
 
 Imported from [Revue](https://www.getrevue.co/profile/alexander_tin/issues/notes-for-10-27-2022-1428350)
