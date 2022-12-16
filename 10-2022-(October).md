@@ -1,5 +1,3 @@
-These are some of my notes from October 2022. See a README [here](https://github.com/tinalexander/notes/blob/main/README.md).
-
 ## 10/27/2022
 
 Imported from [Revue](https://www.getrevue.co/profile/alexander_tin/issues/notes-for-10-27-2022-1428350)
