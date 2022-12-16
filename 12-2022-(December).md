@@ -1,3 +1,5 @@
+*[About these notes](https://github.com/tinalexander/notes/wiki).*
+
 ## 12/15/2022
 
 ### From a [webinar hosted by NACCHO on "Preparing for Flu Season 2022-2023"](https://www.naccho.org/blog/articles/webinar-preparing-for-flu-season-2022-2023-early-surveillance-and-vaccine-uptake-data-from-the-cdc)
