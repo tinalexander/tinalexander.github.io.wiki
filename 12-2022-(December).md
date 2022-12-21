@@ -1,8 +1,46 @@
 *[About these notes](https://github.com/tinalexander/notes/wiki/About-these-notes).*
 
+## 12/21/2022
+
+### From a [town hall](https://www.facebook.com/COVIDVxProject/videos/906836567356246) hosted by the COVID-19 Vaccine Education and Equity Project on "Bivalent Vaccines for Infants and Toddlers"
+
+PETER MARKS, FDA [00:19:50]
+
+Probably sometime in the early part of the new year, there will be a discussion about, first of all, really what should the composition of these vaccines be? How should we, and what should be the timing of, when we select new vaccine strains? How often should we do so? 
+
+And that'll be an important discussion because I think we are trying to get to some sense of normalcy with how we do vaccination. Right now for pharmacists, COVID-19 vaccination is quite complicated. There are lots of different vial sizes for Pfizer-BioNTech, lots of different sizes for and types for Moderna, and that creates challenges for essentially keeping things straight. 
+
+And so we're going to hopefully be able to simplify things after some further discussion, and also then come up with a timing so that people can expect when they would be getting their vaccinations. I think hopefully it will mirror something like the influenza model, although, COVID-19 is not influenza, it doesn't have quite the same seasonality. There are all sorts of caveats there. 
+
+...
+
+
+DANA DESHON, NAPNAP [00:21:48]
+
+Your next question is, can a toddler who completed the Moderna primary series over the summer receive the Pfizer bivalent booster? I have a two year old and am eager to get her boosted, but cannot find a provider as pharmacies only vaccinate three and up and Vaccines.gov has no local result.
+PETER MARKS, FDA
+
+Oh boy. So the issue the issue would would be that that for these vaccines right now, unless a child is has essentially moved into a new age range, we generally recommend that if a child started the Pfizer vaccine and is under four years old, they complete out the series with Pfizer. And the same goes with the Moderna. 
+
+That said, once children are-- essentially have moved into a new age range, then the ability to use a different booster kicks in. I don't know whether you have a better-- you may have a better answer to that question than I did, and I'm not I'm not sure I have a better one. 
+
+Any thoughts, Dana? Yes.
+
+DANA DESHON, NAPNAP
+
+Yeah. I mean, I go by what the recommendation is. I mean, there is the recommendation is still the stick with the same one to complete out the series. But you know what, the older ones, I know there has been that we can-- they're both mRNA vaccines so--
+
+PETER MARKS, FDA
+
+I just want to-- this is actually a great question that circles back to the last answer I gave about the reason for having this advisory committee meeting. One of the reasons is this is one of the issues that needs some simplification, right? 
+
+Because ultimately we'd like things to be as simple as they are with influenza vaccine, where it doesn't matter what manufacturers vaccine you've received. It would be it would be nice if we can get things-- could get things so that we could have, essentially, swap-- be able to swap out, and that'll be something else that'll be considered at that time. 
+
+So hopefully within a couple of months there'll be some-- some better guidance in that regard.
+
 ## 12/15/2022
 
-### From a [webinar hosted by NACCHO on "Preparing for Flu Season 2022-2023"](https://www.naccho.org/blog/articles/webinar-preparing-for-flu-season-2022-2023-early-surveillance-and-vaccine-uptake-data-from-the-cdc)
+### From a [webinar](https://www.naccho.org/blog/articles/webinar-preparing-for-flu-season-2022-2023-early-surveillance-and-vaccine-uptake-data-from-the-cdc) hosted by NACCHO on "Preparing for Flu Season 2022-2023"
 
 LYNNETTE BRAMMER, CDC [00:08:52]
 
@@ -24,7 +62,7 @@ LYNNETTE BRAMMER, CDC [00:56:07]
 
 I don't believe there are any early estimates in yet. Typically, we will put out the preliminary estimates usually in about February. So I would expect some-- a similar schedule this year.
 
-### From an [event hosted by The Philadelphia Inquirer on "The Future of COVID & Public Health"](https://www.youtube.com/watch?v=F8MiQRx_GKA)
+### From an [event](https://www.youtube.com/watch?v=F8MiQRx_GKA) hosted by The Philadelphia Inquirer on "The Future of COVID & Public Health"
 
 ASHISH JHA, WHITE HOUSE [00:09:26]
 
@@ -112,7 +150,7 @@ NCHS plans to release this guidance, but we do not have a release date yet.
 
 Brian
 
-### From a [NCHS BSC meeting in October 2022](https://www.cdc.gov/nchs/about/bsc/bsc_meetings.htm)
+### From a NCHS BSC [meeting](https://www.cdc.gov/nchs/about/bsc/bsc_meetings.htm) in October 2022
 
 FARIDA AHMAD, CDC [00:36:42]
 While previous presentations in this panel have looked at measuring the prevalence of long COVID illness, we have limited information about long COVID mortality. There are currently no estimates of the number of long COVID deaths in the U.S., and this is due to a number of challenges. 
@@ -145,7 +183,7 @@ And then the last two bullets are for consideration after we have the results. F
 
 ## 12/13/2022
 
-### From a [CDC clinician outreach call](https://emergency.cdc.gov/coca/calls/2022/callinfo_121322.asp)
+### From a CDC clinician outreach [call](https://emergency.cdc.gov/coca/calls/2022/callinfo_121322.asp) on bivalent boosters
 
 ELISHA HALL, CDC [00:20:06]
 
@@ -185,7 +223,7 @@ And going through each one of those is going to be a very challenging but import
 
 ## 12/12/2022
 
-### From a [Health Affairs event](https://www.healthaffairs.org/do/10.1377/he20221129.985991/full/)
+### From a Health Affairs [event](https://www.healthaffairs.org/do/10.1377/he20221129.985991/full/)
 
 ASHISH JHA, WHITE HOUSE [00:13:50]
 
