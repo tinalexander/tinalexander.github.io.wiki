@@ -18,6 +18,7 @@ And so we're going to hopefully be able to simplify things after some further di
 DANA DESHON, NAPNAP [00:21:48]
 
 Your next question is, can a toddler who completed the Moderna primary series over the summer receive the Pfizer bivalent booster? I have a two year old and am eager to get her boosted, but cannot find a provider as pharmacies only vaccinate three and up and Vaccines.gov has no local result.
+
 PETER MARKS, FDA
 
 Oh boy. So the issue the issue would would be that that for these vaccines right now, unless a child is has essentially moved into a new age range, we generally recommend that if a child started the Pfizer vaccine and is under four years old, they complete out the series with Pfizer. And the same goes with the Moderna. 
@@ -34,7 +35,7 @@ PETER MARKS, FDA
 
 I just want to-- this is actually a great question that circles back to the last answer I gave about the reason for having this advisory committee meeting. One of the reasons is this is one of the issues that needs some simplification, right? 
 
-Because ultimately we'd like things to be as simple as they are with influenza vaccine, where it doesn't matter what manufacturers vaccine you've received. It would be it would be nice if we can get things-- could get things so that we could have, essentially, swap-- be able to swap out, and that'll be something else that'll be considered at that time. 
+Because ultimately we'd like things to be as simple as they are with influenza vaccine, where it doesn't matter what manufacturers' vaccine you've received. It would be it would be nice if we can get things-- could get things so that we could have, essentially, swap-- be able to swap out, and that'll be something else that'll be considered at that time. 
 
 So hopefully within a couple of months there'll be some-- some better guidance in that regard.
 
