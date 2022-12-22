@@ -2,7 +2,7 @@
 
 ## 12/22/2022
 
-### From a press release from the Department of Health and Human Services on pediatric medicine manufacturers
+### From a [press release](https://www.hhs.gov/about/news/2022/12/22/readout-secretary-becerra-and-commissioner-califf-speak-with-pediatric-medicine-manufacturers.html) from the Department of Health and Human Services on pediatric medicine manufacturers
 
 FOR IMMEDIATE RELEASE
 Wednesday, December 21, 2022
