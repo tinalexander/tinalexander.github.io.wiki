@@ -1,5 +1,24 @@
 *[About these notes](https://github.com/tinalexander/notes/wiki/About-these-notes).*
 
+## 12/22/2022
+
+### From a press release from the Department of Health and Human Services on pediatric medicine manufacturers
+
+FOR IMMEDIATE RELEASE
+Wednesday, December 21, 2022
+ 
+Readout: Secretary Becerra and Commissioner Califf Speak with Pediatric Medicine Manufacturers Amid Rise of COVID-19, RSV, and Flu This Winter
+
+The call with medicine manufacturers is part of a series of ongoing HHS actions and engagements with key stakeholders amid the rise of respiratory illnesses this winter.  
+
+On Tuesday, December 20, 2022, U.S. Department of Health and Human Services (HHS) Secretary Xavier Becerra and U.S. Food and Drug Administration (FDA) Commissioner Robert Califf convened conversations with senior leadership from major medicine manufacturers and distributors on the current production and distribution of over-the-counter pediatric medicines.
+
+All the companies shared that they are running manufacturing facilities 24-7 to meet demand, supplies of these products are being replenished as quickly as possible, and there is no widespread shortage of pediatric medicines. Participants included the Consumer Healthcare Products Association, a trade association representing nationwide manufacturers and distributors of over-the-counter drugs, Perrigo, and Johnson & Johnson, among others.
+
+Secretary Becerra’s call with medicine manufacturers is part of a series of ongoing engagements that HHS has held with key stakeholders amid the rise of COVID-19, RSV, flu, and other respiratory illnesses this winter. Last week, Secretary Becerra met with hospital associations. Participants included the American Hospital Association, America's Essential Hospitals, the Federation of American Hospitals, the Physician Hospitals of America, the Catholic Health Association, and the National Rural Health Association, among others.
+
+Today, Secretary Becerra announced that that in addition to giving states the flexibility to tap into their own state stockpiles for Tamiflu, HHS would also give them the flexibility to tap into the national stockpile for Tamiflu if they lack their own state stockpile of the antiviral. This announcement follows Secretary Becerra’s letter to states emphasizing that HHS stands ready to assist them with resources, supplies, and personnel in an effort to reduce the number hospitalizations and deaths due to flu and other respiratory illnesses in the months ahead.  
+
 ## 12/21/2022
 
 ### From a [town hall](https://www.facebook.com/COVIDVxProject/videos/906836567356246) hosted by the COVID-19 Vaccine Education and Equity Project on "Bivalent Vaccines for Infants and Toddlers"
