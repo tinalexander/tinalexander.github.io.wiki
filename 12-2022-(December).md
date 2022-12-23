@@ -2,6 +2,48 @@
 
 ## 12/23/2022
 
+### From the Pennsylvania Department of Health on pediatric iGAS infections
+
+Here is what we have to share:
+
+The number of infections involving pediatric patients under 18 so far this year is 17.
+
+The number was apparently lower than normal across the United States in 2021 and Pennsylvania was consistent with the national trend, reporting seven (7) cases in 2021.
+
+The figure was 21 in 2020… 24 in 2019… 26 in 2018… 41 in 2017… and 25 in 2016.
+
+Take care,
+Mark
+
+Mark O’Neill | Press Secretary 
+Department of Health | Office of Communications
+
+### From the Colorado Department of Public Health and Environment
+
+In the five years prior to the pandemic (2015-2019) an average of 19.4 pediatric invasive group A strep cases were reported a year. An average of eight pediatric cases were reported a year during 2020-2021.
+
+Report Year
+
+Total Cases <18
+
+2015 27
+
+2016 19
+
+2017 11
+
+2018 21
+
+2019 19
+
+2020 10
+
+2021 6
+
+Warm regards,
+
+Paul Galloway
+
 ### From an NIBIB spokesperson on MakeMyTestCount.org submissions
 
 As of today (Dec. 22), we have ~12,500 results submitted through MMTC. This is the total number since the site launched a month ago (Nov 22 launch).
