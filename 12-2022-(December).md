@@ -23,9 +23,7 @@ Department of Health | Office of Communications
 
 In the five years prior to the pandemic (2015-2019) an average of 19.4 pediatric invasive group A strep cases were reported a year. An average of eight pediatric cases were reported a year during 2020-2021.
 
-Report Year
-
-Total Cases <18
+Report Year Total Cases <18
 
 2015 27
 
