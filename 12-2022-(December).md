@@ -1,5 +1,11 @@
 *[About these notes](https://github.com/tinalexander/notes/wiki/About-these-notes).*
 
+## 12/23/2022
+
+### From an NIBIB spokesperson on MakeMyTestCount.org submissions
+
+As of today (Dec. 22), we have ~12,500 results submitted through MMTC. This is the total number since the site launched a month ago (Nov 22 launch).
+
 ## 12/22/2022
 
 ### From a [press release](https://www.hhs.gov/about/news/2022/12/22/readout-secretary-becerra-and-commissioner-califf-speak-with-pediatric-medicine-manufacturers.html) from the Department of Health and Human Services on pediatric medicine manufacturers
