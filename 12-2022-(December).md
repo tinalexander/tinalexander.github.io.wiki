@@ -2,6 +2,23 @@
 
 ## 12/23/2022
 
+### From a spokesperson for Minnesota Department of Health on iGAS pediatric infections
+
+Here’s some information for you. We continue to see an elevated number of pediatric iGAS cases with 6 reported so far in December 2022. From 2017-2021, we identified 0-7 pediatric iGAS cases in November and December compared with 14 so far in November and December of 2022. Below is a breakdown of total cases and pediatric cases by year. The 2022 year started off with cases lower than might be expected and is ending with cases being higher than in prior years.
+
+|      |  Total iGAS cases | Pediatric cases |
+| ---- | ----------------- | --------------- |
+| 2017 | 359 | 27 |
+| 2018 | 367 | 26 | 
+| 2019 | 326 | 27 | 
+| 2020 | 271 | 15 | 
+| 2021 | 214 | 4 | 
+| 2022 | 283 | 28 | 
+
+Let me know if you have other questions.
+
+Andrea
+
 ### From a spokesperson for Siemens Healthineers on home testing
 
 Thanks for your inquiry. Please see below:
