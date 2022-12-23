@@ -2,6 +2,26 @@
 
 ## 12/23/2022
 
+### From a spokesperson for Siemens Healthineers on home testing
+
+Thanks for your inquiry. Please see below:
+
+_Do you know how many Siemens Healthineers kits are being distributed for this round of covidtests.gov ordering?_
+
+The CLINITEST Rapid COVID-19 Antigen Self-Test is not included in this round of covidtests.gov ordering. The test is available for purchase on Amazon. Here is the link: https://www.amazon.com/CLINITEST-Rapid-Covid-19-Antigen-Self-Test/dp/B09QX4DWCD/ref=sr_1_3
+
+_How was the shelf life extended? _
+
+After commercializing CLINITEST Rapid COVID-19 Antigen Self-Test, stability data has continued to be collected on an ongoing basis.
+
+This new stability data has been reviewed by the FDA. They found that it was sufficient to support using the product for a longer period after manufacture.
+
+Have a good holiday!
+
+Kind regards,
+
+Kim
+
 ### From the Pennsylvania Department of Health on pediatric iGAS infections
 
 Here is what we have to share:
