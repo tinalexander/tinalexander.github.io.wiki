@@ -13,6 +13,7 @@ The number was apparently lower than normal across the United States in 2021 and
 The figure was 21 in 2020… 24 in 2019… 26 in 2018… 41 in 2017… and 25 in 2016.
 
 Take care,
+
 Mark
 
 Mark O’Neill | Press Secretary 
