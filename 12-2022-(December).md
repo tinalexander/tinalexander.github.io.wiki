@@ -10,7 +10,7 @@ _Do you know how many Siemens Healthineers kits are being distributed for this r
 
 The CLINITEST Rapid COVID-19 Antigen Self-Test is not included in this round of covidtests.gov ordering. The test is available for purchase on Amazon. Here is the link: https://www.amazon.com/CLINITEST-Rapid-Covid-19-Antigen-Self-Test/dp/B09QX4DWCD/ref=sr_1_3
 
-_How was the shelf life extended? _
+_How was the shelf life extended?_
 
 After commercializing CLINITEST Rapid COVID-19 Antigen Self-Test, stability data has continued to be collected on an ongoing basis.
 
