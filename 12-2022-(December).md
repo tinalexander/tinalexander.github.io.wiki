@@ -1,5 +1,13 @@
 *[About these notes](https://github.com/tinalexander/notes/wiki/About-these-notes).*
 
+## 12/28/2022
+
+### From U.S. officials about COVID-19 in China
+
+Attributable to US officials:
+
+There are mounting concerns in the international community on the ongoing COVID-19 surges in China and the lack of transparent data, including viral genomic sequence data, being reported from the PRC. Without this data, it is becoming increasingly difficult for public health officials to ensure that they will be able to identify any potential new variants and take prompt measures to reduce the spread. Public health officials in the U.S. and countries around the world have been discussing their concerns about this and potential steps that can be taken to monitor the case surge effectively and identify any potential variants of concern. Our partners have expressed concern about the situation including WHO, Japan, India and Malaysia. Japan and Malaysia have announced public health steps in the last 24 hours to address the COVID-19 surges in the PRC. Japan will require a negative COVID-19 test upon arrival for travelers from the PRC and Malaysia has announced new tracking and surveillance measures. The U.S. is following the science and advice of public health experts, consulting with partners, and considering taking similar steps we can take to protect the American people. 
+
 ## 12/23/2022
 
 ### From a spokesperson for Minnesota Department of Health on iGAS pediatric infections
