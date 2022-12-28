@@ -22,7 +22,7 @@ What we're concerned about is a new variant that may emerge actually in China, w
 
 2:45:38 PM     Q: My second question was on how you're going to decide when and how to end this policy?
 
-2:45:40 PM     FEDERAL HEALTH OFFICIAL: We will continue to monitor the situation in China. We hope that the cases, I understand, cases, hospitalizations, and deaths are continuing to increase.
+2:45:40 PM     FEDERAL HEALTH OFFICIAL: We will continue to monitor the situation in China. We hope that-- the cases, I understand, cases, hospitalizations, and deaths are continuing to increase.
 
 We'll continue to monitor the situation on the ground and adjust as needed.
 
