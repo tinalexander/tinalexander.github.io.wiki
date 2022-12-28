@@ -2,6 +2,36 @@
 
 ## 12/28/2022
 
+### From a briefing with federal health officials about testing requirement
+
+2:42:27 PM     FEDERAL HEALTH OFFICIAL: CDC continues to recommend masking during travel, self-monitoring for symptoms, and testing for three days after arrival from international travel. 
+
+We know these measures were not eliminate all risk or completely prevent people who are infected from entering the United States, but taken together, they will help limit the number of infected people and provide us an early warning about new variants and improve protection for communities. 
+
+We'll continue to monitor the situations and quickly adjust our approach as necessary.
+
+...
+
+2:44:21 PM     FEDERAL HEALTH OFFICIAL 1: So one of the reasons we're putting in this policy is we have very limited information in public databases about varians that are circulating in China presently. In the past few months, only about a hundred sequences have been uploaded, and some of those recently, in the past week.
+
+Among those sequences that have been uploaded are Omicron sublineages, including BA.5 and, for example. And so those variants are currently circulating in the U.S. as well. 
+
+What we're concerned about is a new variant that may emerge actually in China, with so many people in China being infected in a short period of time, there is a chance, or probability, that a new variant will emerge and our traveler-based genomic surveillance, we're expanding that hopefully to pick up variant that will emerge. But we're also going to reduce transmission of any new variant by introducing this pre-departure testing program.
+
+...
+
+2:45:38 PM     Q: My second question was on how you're going to decide when and how to end this policy?
+
+2:45:40 PM     FEDERAL HEALTH OFFICIAL 1: We will continue to monitor the situation in China. We hope that the cases, I understand, cases, hospitalizations, and deaths are continuing to increase.
+
+We'll continue to monitor the situation on the ground and adjust as needed.
+
+...
+
+2:56:34 PM     FEDERAL HEALTH OFFICIAL 1: Operationally, it does take some effort by the airlines to make their data systems to put this all in place. And so we have to-- we're making the announcement today, but it will take time to implement the program. So there's some operational implementation issues, and you need to get airlines some time to put everything in place. 
+
+I will say, while that's happening, in terms of pre-departure testing, we continue to expand our travel-based genomics surveillance, and continuing to receive sequences through that program of travelers from China.
+
 ### From U.S. officials about COVID-19 in China
 
 Attributable to US officials:
