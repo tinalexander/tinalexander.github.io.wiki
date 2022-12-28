@@ -6,7 +6,7 @@
 
 2:42:27 PM     FEDERAL HEALTH OFFICIAL: CDC continues to recommend masking during travel, self-monitoring for symptoms, and testing for three days after arrival from international travel. 
 
-We know these measures were not eliminate all risk or completely prevent people who are infected from entering the United States, but taken together, they will help limit the number of infected people and provide us an early warning about new variants and improve protection for communities. 
+We know these measures will not eliminate all risk or completely prevent people who are infected from entering the United States, but taken together, they will help limit the number of infected people and provide us an early warning about new variants and improve protection for communities. 
 
 We'll continue to monitor the situations and quickly adjust our approach as necessary.
 
