@@ -12,7 +12,7 @@ We'll continue to monitor the situations and quickly adjust our approach as nece
 
 ...
 
-2:44:21 PM     FEDERAL HEALTH OFFICIAL: So one of the reasons we're putting in this policy is we have very limited information in public databases about varians that are circulating in China presently. In the past few months, only about a hundred sequences have been uploaded, and some of those recently, in the past week.
+2:44:21 PM     FEDERAL HEALTH OFFICIAL: So one of the reasons we're putting in this policy is we have very limited information in public databases about variants that are circulating in China presently. In the past few months, only about a hundred sequences have been uploaded, and some of those recently, in the past week.
 
 Among those sequences that have been uploaded are Omicron sublineages, including BA.5 and, for example. And so those variants are currently circulating in the U.S. as well. 
 
