@@ -15,6 +15,14 @@ Best wishes,
 
 ### From a briefing with federal health officials about testing requirement
 
+2:40:38 PM     FEDERAL HEALTH OFFICIAL: Airlines must confirm the negative COVID-19 test result or documentation of recovery from all passengers before they board or do not-- they will deny boarding to the passenger. 
+
+Other countries driven by the same concerns, including Italy, Japan, India, and Malaysia, have applied measures to slow the spread of COVID-19 during the current surge in China. 
+
+And as you all know, China has said it will continue to require travelers from the United States to demonstrate a negative COVID-19 test, 48 hours before the departure, the same policy we're putting in place.
+
+...
+
 2:51:01 PM     FEDERAL HEALTH OFFICIAL: This is [FEDERAL HEALTH OFFICIAL]. I'll go ahead and maybe just add on as well and, just reflect back on what [FEDERAL HEALTH OFFICIAL] said a little bit earlier in his opening remarks as well about the traveler-based genomic surveillance program. This gets to the part of your question around the viral sequence information. 
 
 And I think this is really an important piece of what else the United States is doing with CDC's expansion of its traveler-based genomics surveillance program to two additional airports, bringing our total number of airports to seven and to additional flights, bringing the total number of weekly flights that are going to be covered by it to about 500 from across, at least, 30 countries around the world. This also it will include from the PRC and surrounding area, specifically about 290 weekly flights. 
