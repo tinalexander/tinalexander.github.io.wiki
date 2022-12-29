@@ -15,6 +15,14 @@ Best wishes,
 
 ### From a briefing with federal health officials about testing requirement
 
+2:51:01 PM     FEDERAL HEALTH OFFICIAL: This is [FEDERAL HEALTH OFFICIAL]. I'll go ahead and maybe just add on as well and, just reflect back on what [FEDERAL HEALTH OFFICIAL] said a little bit earlier in his opening remarks as well about the traveler-based genomic surveillance program. This gets to the part of your question around the viral sequence information. 
+
+And I think this is really an important piece of what else the United States is doing with CDC's expansion of its traveler-based genomics surveillance program to two additional airports, bringing our total number of airports to seven and to additional flights, bringing the total number of weekly flights that are going to be covered by it to about 500 from across, at least, 30 countries around the world. This also it will include from the PRC and surrounding area, specifically about 290 weekly flights. 
+
+So we're going to be able to gather through that voluntary genomic sampling program more data on variants that are potentially coming across into the United States, which could include variants that we already have circulating here, but also gives us a way to watch out for any new variants of concern that might be coming across so that we can then plan and look at our countermeasures against those.
+
+...
+
 2:42:27 PM     FEDERAL HEALTH OFFICIAL: CDC continues to recommend masking during travel, self-monitoring for symptoms, and testing for three days after arrival from international travel. 
 
 We know these measures will not eliminate all risk or completely prevent people who are infected from entering the United States, but taken together, they will help limit the number of infected people and provide us an early warning about new variants and improve protection for communities. 
