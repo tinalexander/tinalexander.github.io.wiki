@@ -1,5 +1,16 @@
 *[About these notes](https://github.com/tinalexander/notes/wiki/About-these-notes).*
 
+## 12/29/2022
+
+### From a Boston University spokesperson on the NIH's review
+
+Prof. Saeed forwarded me your message below. The NIH found that the research was not subject to the agency’s grants policy since the work was funded by BU.
+
+Best wishes,
+<br>Colin Riley
+<br>Executive Director of Media Relations
+<br>Boston University
+
 ## 12/28/2022
 
 ### From a briefing with federal health officials about testing requirement
