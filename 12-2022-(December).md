@@ -42,7 +42,7 @@ So XBB.1.5, no XBB.1.5, it's just these are like the basic things that people sh
 
 08;30 BARBARA MAHON, CDC: We're tracking hospitalization rates and we are seeing them notching up. They have not notched up more in the areas that have more XBB.1.5 at this point, but we're tracking it really carefully. 
 
-And if we do see concerning trends, we can-- there areother levers that can be pulled. But at this point, we're not seeing any indication of greater severity with XBB.1.5 then is sort of happening with other variants.
+And if we do see concerning trends, we can-- there are other levers that can be pulled. But at this point, we're not seeing any indication of greater severity with XBB.1.5 then is sort of happening with other variants.
 
 ...
 
