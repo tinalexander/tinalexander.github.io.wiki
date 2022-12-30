@@ -2,6 +2,62 @@
 
 ## 12/30/2022
 
+### From Barbara Mahon of the CDC's proposed Coronavirus and Other Respiratory Viruses Division
+
+01;01 BARBARA MAHON, CDC: So the data that are coming out today are going to-- and this is a projection-- they're going to show that the XBB.1.5 is projected to make up 40.5 percent of variants nationally.
+
+There is a probability interval on that. And it's really important to stress that probability interval. That's from 22.7 to 61 percent. Those intervals tend to be broader when a proportion-- a variant is growing in proportion quickly. 
+
+So we're projecting that it's going to be the dominant variant in the Northeast region of the country and that it's going to increase in all regions of the country.
+
+...
+
+02;10 BARBARA MAHON, CDC: We are constantly monitoring and reporting on the, right now, it's what people have called the variant soup, but we've been for a couple of years constantly monitoring variants in the U.S. 
+
+And what we-- we get those variants in through our national genomic surveillance as well as from public health laboratories. And we, as I know you know, we update the report each week. So the-- we have been aware of-- we've been tracking XBB for quite a while. So it was pretty prominent in Singapore, and we've been tracking XBB.1.5 for a number of weeks. 
+
+What we do is we actually split it out in the Nowcast once it reaches one percent. And so that's why it's popping up there this week, but it was lumped in with the with XBB as a whole last week in previous weeks when it was below one percent. 
+
+So we have been watching it and it reached that one percent threshold this week. And so that's why it's split out this week
+
+...
+
+04;17 BARBARA MAHON, CDC: The weighted percentage that we use as the basis of the Nowcast as the basis to do the projection was less than one percent. 
+
+So that's going back, two to three weeks, that the weighted-- the weighted proportion of XBB.1.5 was less than one percent. So we weren't reporting it. But now that weighted projection is more than one percent. And so we're reporting it with the Nowcast, projecting forward with that probability interval that we've talked about.
+
+...
+
+06;45 BARBARA MAHON, CDC: There's been concern about respiratory viruses in general tend to be worse than the winter, and it certainly is the winter now. There is no information, there's no suggestion of this point, that XBB.1.5 is more severe.
+
+But I think it is a really good time for people to do the things that we have been saying for quite a while that are the best ways to protect themselves, so those really don't change. 
+
+That means vaccination, getting the updated bivalent booster, if you haven't already had it, staying home when you're sick, improving indoor ventilation, masking, especially in areas where the COVID Community Level is high, that's always an option for people testing before gathering is an option for people, so that that advice doesn't change at all. 
+
+And this time of year is a really good time to be following that advice because, for the last couple of winters, we've seen increases and we have, in the last several weeks, seen some not not huge, but general, increases in COVID activity really across the country. 
+
+So XBB.1.5, no XBB.1.5, it's just these are like the basic things that people should be doing to keep themselves safe. 
+
+...
+
+08;30 BARBARA MAHON, CDC: We're tracking hospitalization rates and we are seeing them notching up. They have not notched up more in the areas that have more XBB.1.5 at this point, but we're tracking it really carefully. 
+
+And if we do see concerning trends, we can-- there areother levers that can be pulled. But at this point, we're not seeing any indication of greater severity with XBB.1.5 then is sort of happening with other variants.
+
+...
+
+09;29 BARBARA MAHON, CDC: The thing that I would really stress is vaccination, and that probably won't surprise you. 
+
+At this point, we know that throughout, as we've been monitoring vaccine effectiveness throughout the whole Omicron period, vaccines have been quite effective in preventing hospitalizations and severe disease. And we just released MMWRs that I'm sure you're familiar with a couple of weeks ago that show that the bivalent boosters are really doing a good job in protecting people from severe disease and hospitalization.
+
+Unfortunately, the uptake has not been what we would hope. So more than 60 percent of people who are over 65, which is the age group at highest risk, have not yet received it and more than 85 percent of people over five in the population as a whole have not received the updated bivalent boosters. 
+
+So I really think, if I was going to winnow it down to one thing, the most important thing for people to know, it's that we expect that the bivalent booster will provide protection against XBB.1.5 as it has against the other Omicron sub variants, and if people haven't gotten it yet, this is a great time to do it.
+
+...
+
+
+
 ### From a Novavax spokesperson on their [combination COVID-19 and flu vaccine](https://ir.novavax.com/2022-12-30-Novavax-Announces-Initiation-of-Phase-2-Trial-for-COVID-19-Influenza-Combination-and-Stand-Alone-Influenza-Vaccine-Candidates)
 
 Yes, Novavax plans to pursue licensure for its vaccine in the U.S.
