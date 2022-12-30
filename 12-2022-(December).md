@@ -2,6 +2,14 @@
 
 ## 12/30/2022
 
+### From Peter Halfmann of the University of Wisconsin-Madison, an author on [this paper](https://www.nejm.org/doi/full/10.1056/NEJMc2214302)
+
+With what we know so far, XBB.1.5 has not acquired any new mutations in the viral protein targeted by Paxlovid. The susceptibility of XBB.1.5 against Paxlovid should not change given the current data. Though we should continue to monitor sequence data.
+
+### From Mehul Suthar of Emory University, an author on [this paper](https://www.nejm.org/doi/full/10.1056/NEJMc2214293)
+
+Yes the XBB1.5 variant would look similar to the XBB we tested in our study.  The R346T/I mutation within the spike increases the ability of the virus to evade antibodies more efficiently. Both the XBB and XBB1.5 have this mutation.
+
 ### From a CDC spokesperson on airplane wastewater testing for variants
 
 CDC is exploring all options to help slow the introduction of new variants into the United States from other countries. Previous COVID-19 wastewater surveillance has shown to be a valuable tool and airplane wastewater surveillance could potentially be an option.
