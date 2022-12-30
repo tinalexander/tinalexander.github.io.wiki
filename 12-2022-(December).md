@@ -56,7 +56,17 @@ So I really think, if I was going to winnow it down to one thing, the most impor
 
 ...
 
+01;14 BARBARA MAHON, CDC: So we've been tracking XBB for weeks, as I said, and it was XBB and XBB.1 and they really weren't taking off. They weren't increasing rapidly in proportion. 
 
+I think what you were asking me about though is the increase in XBB overall over the last few weeks, not over the last several months, and you were correct that, yes, XBB.1.5 is primarily driving that increase over the past several weeks. And you can see that in the "Nowcast" now that it's broken out. 
+
+You can see how it's if you kind of add the XBB and XBB.1.5 in your mind, you could see that the XBB.1.5 is a major proportion of it. 
+
+...
+
+02;44 BARBARA MAHON, CDC: It could be that it is winter seasonality. It could be that it's the specific spike of XBB.1.5. We'll continue to monitor. 
+
+But, I think that it's hard to say with certainty, as we've seen all of these variants go up and go down, what in any one case what specifically is driving it other than that there's a combination of factors that's leading to it kind of outcompeting its fellow variants.
 
 ### From a Novavax spokesperson on their [combination COVID-19 and flu vaccine](https://ir.novavax.com/2022-12-30-Novavax-Announces-Initiation-of-Phase-2-Trial-for-COVID-19-Influenza-Combination-and-Stand-Alone-Influenza-Vaccine-Candidates)
 
