@@ -6,7 +6,7 @@
 
 01;01 BARBARA MAHON, CDC: So the data that are coming out today are going to-- and this is a projection-- they're going to show that the XBB.1.5 is projected to make up 40.5 percent of variants nationally.
 
-There is a probability interval on that. And it's really important to stress that probability interval. That's from 22.7 to 61 percent. Those intervals tend to be broader when a proportion-- a variant is growing in proportion quickly. 
+There is a probability interval on that. And it's really important to stress that probability interval. That's from 22.7 to 61 percent. Those intervals tend to be broader when a variant is growing in proportion quickly. 
 
 So we're projecting that it's going to be the dominant variant in the Northeast region of the country and that it's going to increase in all regions of the country.
 
