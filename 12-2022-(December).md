@@ -1,5 +1,11 @@
 *[About these notes](https://github.com/tinalexander/notes/wiki/About-these-notes).*
 
+## 12/30/2022
+
+### From a CDC spokesperson on airplane wastewater testing for variants
+
+CDC is exploring all options to help slow the introduction of new variants into the United States from other countries. Previous COVID-19 wastewater surveillance has shown to be a valuable tool and airplane wastewater surveillance could potentially be an option.
+
 ## 12/29/2022
 
 ### From a Boston University spokesperson on the NIH's review
