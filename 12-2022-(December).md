@@ -2,6 +2,10 @@
 
 ## 12/30/2022
 
+### From a Novavax spokesperson on their [combination COVID-19 and flu vaccine](https://ir.novavax.com/2022-12-30-Novavax-Announces-Initiation-of-Phase-2-Trial-for-COVID-19-Influenza-Combination-and-Stand-Alone-Influenza-Vaccine-Candidates)
+
+Yes, Novavax plans to pursue licensure for its vaccine in the U.S.
+
 ### From Peter Halfmann of the University of Wisconsin-Madison, an author on [this paper](https://www.nejm.org/doi/full/10.1056/NEJMc2214302)
 
 With what we know so far, XBB.1.5 has not acquired any new mutations in the viral protein targeted by Paxlovid. The susceptibility of XBB.1.5 against Paxlovid should not change given the current data. Though we should continue to monitor sequence data.
