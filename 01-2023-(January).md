@@ -1,7 +1,5 @@
 [About these notes](https://github.com/tinalexander/notes/wiki/About-these-notes).
 
-***
-
 ## 01/04/2022
 
 ### From a World Health Organization [press conference](https://www.who.int/news-room) discussing XBB.1.5
