@@ -1,5 +1,273 @@
 [About these notes](https://github.com/tinalexander/notes/wiki/About-these-notes).
 
+## 01/05/2022
+
+### From a spokesperson for Ocugen in an email
+
+Ocugen intends to work closely with the FDA and other government agencies tasked with pandemic preparedness on the regulatory pathway and the initiation of clinical trials of OCU500, given the immediate need for COVID-19 boosters that can block virus transmission.
+ 
+We would like to make Ocugen’s mucosal vaccine available as soon as possible and are pursuing opportunities for government funding to support the development of OCU500.
+ 
+Bharat Biotech licensed the same technology from Washington University and their mucosal vaccine, iNCOVACC®, has been authorized in India, with dosing as a universal booster to begin in the near future. I’ve attached more information on that vaccine for your reference.
+ 
+It is worth noting that CanSino Bio’s inhaled vaccine, Convidecia Air™, also leverages an adenovirus vectored platform. I’ve attached three papers on heterologous boosting with the Ad5vectored inhalation vaccine. Ocugen is also exploring an inhalation route for its mucosal vaccine.    
+
+### From Philip Gruppuso of Brown University in an email
+
+I have to confess that I am not particularly impressed by anything that is a candidate for the near future. I think that there are a few important considerations. First, an intranasal vaccine has the potential to stimulate mucosal immunity, which is of benefit with regard to reducing transmission. However, my impression is that none of the intranasal vaccines in development are likely to be close to the mRNA vaccines with regard to effectiveness in preventing severe illness, death or even transmission. It has to do with the intensity of the immune response.
+
+Secondly, I would like to reinforce my overall impression that the mRNA vaccine technology is nothing short of amazing. I suspect that the most important factor in the near term will be the ability to generate boosters that will target new variants. The virus is mutating much more quickly and extensively than, for example, influenza virus. As a result, there is very high likelihood that variants that can escape the current vaccines will keep developing. Unfortunately, the major factor in allowing this situation to continue is low vaccination rates and the general reduction in other strategies (such as masking) that are allowing infection rates to stay high.
+
+I'm sorry to not be providing you with a more direct and specific answer to your question, but I don't see any vaccines on the horizon that are likely to confer immunity across multiple strains of the virus.
+
+### From a spokesperson for Vaxxinity in an email
+
+We have not yet published the results of the Ph3 trial though plan to in a peer reviewed journal; other data relating to UB-612 has already been published in peer reviewed journals as below:
+Guirakhoo et al., "High Neutralizing Antibody Levels Against SARS-CoV2 Omicron BA.1 and BA.2 After UB-612 Vaccine Booster," Journal of Infectious Diseases, 2022 
+Wang et al., "A novel RBD-protein/peptide vaccine elicits broadly neutralizing antibodies and protects mice and macaques against SARS-CoV-2," Emerging Microbes & Infections, 2022
+
+We do not currently have a plan to submit UB-612 for marketing authorization with the FDA.  Our current regulatory plan includes submitting for conditional authorization with the MHRA in the UK, and provisional authorization with the TGA in Australia, in the first half of 2023.
+
+### From Sean Tucker of Vaxart in an interview
+
+[02;25] SEAN TUCKER, VAXART: So we told the world last fall that we were going to work on Omicron specific constructs and evaluate those pre-clinically in Q4 of last year. And our plan was to take some of those things forward, in Q1 of this year. 
+
+We have made no announcements yet of the timing of those. But– and I could just tell you that we are still doing some preclinical evaluations, because one of the things we want to find is we want to take forward something that has the best chance of success.
+
+…
+
+[04;04] SEAN TUCKER, VAXART: From the pre-clinical standpoint, once we're done with the pre-clinical evaluation, we'll start some clinical trials to basically look at what’s called immunogenicity. Essentially look to see if your vaccine produces antibodies and T cells in the blood. 
+
+And for us, what we want to know is we're making antibodies in the nose, because that's the first line defense, and with a mucosal vaccine, you can do that. And the plan is, once those clinical trials happen, and again, we provided a little bit of guidance back in fall that we plan to start this year. 
+
+Then one of the things we're going to plan on doing is basically test to see if that vaccine is effective. And what we announced is we're going to partner with the company in the U.K. called hVIVO, I don't know if you're familiar with them, but they're working on essentially what's called a challenge model. 
+
+Essentially, what they do is you would give your vaccine, for us the tablets along with it’s randomized with placebo. Then you wait a certain amount of time and then you give everybody COVID and then count how many people get sick and infected and how long they shed virus. And this way, you could prove that our vaccine is protective, in this case, against Omicron.
+
+That U.K. partner is right now going through a validation stage with that challenge model. And when they're done, it would be ready for us to use. They have not announced their timing about when they are going to complete that but, assuming everything goes nicely, it happens this year, and potentially we could evaluate our vaccine either this year or next year, depending on the seasonality of things like,whether the facilities are available or whether flu Is getting in the way or something.
+
+…
+
+[10;32] SEAN TUCKER, VAXART: We haven't had the conversations basically with FDA in the U.S. that, hey, if we prove that our vaccine is efficacious, prevents infection, is that going to be enough for us to basically prove the efficacy side of things to basically get approval? So we don't know that.
+
+It is possible and again, I’m going to point to other countries there. There's been no efficacy data. And, you know, I’ll point to China and India, and they've been able to approve vaccines because the immunogenicity profile looked similar enough to something that’s been approved. So there is precedent outside the U.S.. 
+
+I don't think it's been fully tested in the U.S. with the FDA. Obviously, they take a much more strict approach, so it might be difficult, but I’m not going to say it's impossible.
+
+[11;24] SPOKESPERSON: But Alex, if you’re asking, do we want to have a vaccine in the United States, the answer is yes.
+
+…
+
+[14;04] SEAN TUCKER, VAXART: I haven't seen anything in the U.S. that’s basically got to the point where it’s phase three intranasal.
+
+I think one of the big challenges then is that the mucosal responses that we have from the stuff that's been reported, that we've been able to find from both China and India, says that those intranasal vaccines aren’t doing a very good job on making antibodies in the nose, which was kind of surprising, but it could be because all these prior kind of virus infections people have had just have made it difficult to get those vaccines to really work as well as they should.
+
+### From J. Robert Coleman of Codagenix in an interview
+
+[05;37] J ROBERT COLEMAN, CODAGENIX:  So a lot of times, the risk of reversion question–  and you can see that with polio, comes from how those traditional vaccines were made, that usually rely on only a few changes to make them– to turn them into a vaccine. 
+
+And so people usually are worried about that word that you said, right? Reversion, where you give the person the vaccine, and it actually flips back those mutations to to turn it into the virus that makes you sick. 
+
+But the coolest aspect of Codagenix is we make these attenuating mutations, we insert hundreds, so our COVID vaccine has over 250 mutations in it. And so it's an impossibility for the virus to revert. It cannot revert. It cannot change those changes and jump up in fitness. 
+
+And we’ve been able to show that, that genetic stability growth, pre-clinically, in manufacturing, and also in our phase one trial. You could literally pull it out of the nose of all of the participants and show that there was no reversion. 
+
+So we think that's actually one of the strongest suits of our platform and why it's really a next generation approach for live vaccines is we don't have that reversion risk.
+
+…
+
+[07;52] J ROBERT COLEMAN, CODAGENIX: We do make antibodies. We also make mucosal immunity. We also, and what's highly differentiating for Codagenix, and what got us into this Solidarity trial in my opinion, is that we could show a very diverse cellular– memory cellular immune response, meaning, we could vaccinate people in our phase one trial, what we did, we actually took out their T Cells, or their PBMCs, we put them in the freezer, this was in 2021. 
+
+A year later in 2022, when Omicron emerged, we mixed those T cells with the Omicron virus, and we could show that all of the participants made a response to Omicron. And the reason I emphasized those dates is because it shows, essentially, we make– and what are always the benefits of the live vaccine potential is very broad immunity, right? 
+
+We actually show that in our phase one trial, where the participants made an anti-Omicron cellular immune response before the strain even existed. That is a super powerful statement and I think that's what got us enrolled in the Solidarity trials.
+
+…
+
+[09;10] J ROBERT COLEMAN, CODAGENIX: So the Soldarity trial is a phase three trial sponsored by the WHO. It's being conducted in multiple global locations.
+
+We're expecting the data to read out sometime in quarter one of this year. And it's probably one of the last placebo controlled efficacy trials on earth, where we actually show efficacy of the vaccine versus a placebo group with an estimated trial size of about 20 thousand individuals. So it's a one-to-one with placebo for an intranasal vaccine.
+
+…
+
+[10;52] J ROBERT COLEMAN, CODAGENIX: So what's the coolest thing for me, that gets me super excited? 
+
+Codagenix may be the only company to actually show true efficacy against Omicron. Because while the other vaccine players, like Pfizer and Moderna, they can show that their updated vaccine makes antibodies to Omicron, and we know that those antibodies wane, no one's actually been able to show efficacy against Omicron in the field setting. And so that's the Codagenix potential, especially with this intranasal delivery.
+
+…
+
+[12;07] J ROBERT COLEMAN, CODAGENIX: To add some color there, the reason they probably are not is because they don't have the ability to run a placebo controlled trial. The U.S. has not come out with the surrogate endpoint, meaning, the amount of antibody you need to show that the vaccine can be licensed. 
+
+And so this sort of Codagenix to enter that U.S. market is we are not relying upon a surrogate endpoint. We don't need the surrogate endpoint for licensure. So we still have the potential to come to the U.S. market because we will actually be able to demonstrate the direct efficacy for our products, and that's what super highly differentiated, essentially from the entire field, right? 
+
+The other 190 second generation vaccines in development, I don't know if that number is perfectly accurate. What’s so unique about Codagenix is we're not needing an antibody surrogate endpoint for potential licensure, we’ll be able to show efficacy of our product.
+
+And so the plan will be, most likely the product will be approved ex-U.S. first, simply by the mechanics of our fantastic partnership with Serum Institute India. But that doesn't preclude us from then bringing the data set, the phase three data set, to the U.S. and pursuing the U.S. market as well.
+
+…
+
+[15;24] J ROBERT COLEMAN, CODAGENIX: I mean it's all sort of demand dependent too. The more demand there is, the more they'll scale up. I would say they can make millions of doses a day there, if necessary with current infrastructure.
+
+And that was one of the things that we had to show to WHO, that they had the potential to make 300 million doses in less than a year's time, or have that capacity which they definitely do. 
+
+I mean the thing to think about Serum is 65 percent of the world last year got a Serum-manufactured dose. Now that's not just COVID. That's also the other vaccines. So their manufacturing process is very large, especially for live attenuated.
+
+### From John Beigel of the National Institutes of Health in an interview
+
+[03;06] JOHN BEIGEL, NIH: So I think having a broader protection would be probably a first on the list. And there's a number of groups working on that. 
+
+The other thing is trying to figure out what gives us the longest duration, because there's cross protection, and then there's antibody decline, and whether there are any current technologies or emerging technologies that give us longer antibody titers. So those would be lower on the achievability list– they would be next on the achievement ability list. 
+
+And then after that comes mucosal vaccine. And I think mucosal vaccines would be what lots of groups are working on. They really think that our current vaccines don't do a good job at preventing disease and, if we had a mucosal vaccine, it might do better at preventing the transmission. So the mucosal vaccines would be great. That's just a much harder step to to take. 
+
+But there's a number of groups that are working on those and some of those are, have entered phase one, phase two studies, and there’s been a few that have been licensed, but not not in the U.S. and not based on robust data. So I would still call the field really young, really fragmented, and we need a consolidated effort to really understand how to move mucosal vaccines forward.
+
+…
+
+[07;14] JOHN BEIGEL, NIH: So almost everybody now in the U.S. and most of the world is either infected or vaccinated, or both, in many people, multiple vaccines and one or more infections. 
+
+So no longer do we have to worry about putting a mucosal vaccine on a naive person. There is a good reason to be skeptical that mucosal vaccines wouldn't develop as robust systemic immunity in the naive person. But we don't have to worry about that anymore. With the infections that we have, and the number of people that have been infected, every mucosal  vaccine is going to be used on top of an exposed person, whether it's immunized or infected.
+
+So with that, you would expect some anamnestic response, serologic response, and maybe get better mucosal immune response.
+
+…
+
+[09;18] JOHN BEIGEL, NIH: The other thing that I would highlight though is we don't know how to pick the winners. 
+
+So for intramuscular, we know the serologic response, and lots of this work with antibody response, for other coronaviruses, was done many years before COVID ever came out. So we knew when the original efforts to develop a vaccine, we knew how and what to measure. And we knew that we needed to measure the neutralized titer, and then we could say higher neutralizing titers are better, and that's what we should move forward. 
+
+We don't know what to measure for mucosal. You can measure mucosal IgA, but we don't know what it means, and we don't know how to correlate that with disease protection. So part of the challenge of this field is actually trying to figure out not only which ones to move forward, but how do you know if you've got a good product? Should we be looking for a serologic response? Should we be looking for a mucosal response? But we don't know what it means. 
+
+But let's say something has a much better IgA response, is that good enough and should be invested in that, do large trials, just because they've got a better IgA response? There's a lot of work that needs to be done to really help define the optimal candidates.
+
+…
+
+[12;24] JOHN BEIGEL, NIH: So if you've got a mucosal vaccine, it might generate, you give a vaccine and you compare it to an mRNA vaccine, the mucosal vaccine let's say, gives, one tenth of the serologic response in the blood but ten times the mucosal response. The FDA won't know how to interpret that. 
+
+So you won't be able to rest on the laurels of yes, it generated a robust immune response, because It was much less than the mRNAs, but it's much better mucosally, but it comes back to, we don't know what that actually means. So it makes the whole field really complicated to interpret and complicated to know which to move forward. 
+
+…
+
+[16;20] JOHN BEIGEL, NIH: I don't think there's a scientific limit. Now interestingly, it becomes increasingly more commercially difficult the more antigens you put in.
+
+So whether there’s, because you basically have to, let's take mRNA, they would have to make two different mRNAs, and then they mix them for the bivalent. If you had a quadrivalent, you would have to make four different mRNAs and mix them. 
+
+So the amount of work to make that vaccine goes increasingly up. So I don't know where the commercial breakpoint is, if you will, but there probably is more of a commercialization limit than a scientific limit there.
+
+…
+
+[18;42] JOHN BEIGEL, NIH: It really is going to be an interesting discussion, because there'll be a discussion of how to get ahead of the viral evolution. And the FDA took some heat in recommending a BA.4/5 when there was no clinical data on that. And then they pulled the trigger, because they saw the BA.4/5 emerging and they knew that was, or at least they assumed that was going to be the next large wave. 
+
+So I think it's going to be a discussion of how do we push that? If we wait for the virus that we have now, by the time it is put into a manufacturing run, three months from now it is rolled out, that virus is already gone. So how do you get ahead of that? How do you predict viral evolution? 
+
+Flu is much better at predicting viral evolution than COVID. That we don't quite know the rules for COVID. So flu can kind of predict, which of the small, or at least, they're better at predicting which of these emerging viruses are likely to take off.
+
+So, I think that's really where the field will go short-term, but that's kind of, again, using the tools that we have just trying to anticipate the virus a little bit better. So that seems to be the short-term fix as we work on some of these broader activities.
+
+…
+
+[20;44] JOHN BEIGEL, NIH: Arguably, I think what you learned is that getting as far ahead as possible probably was the wisest move. So it wasn't necessarily a lessons learned. It was that there was criticism of the recommendation to move into a BA.4/5 bivalent before there was human data, the WHO was going to the BA.1 bivalent, and when you look at titers with these emerging strains, the BA.4/5 titers seemed to be better than the BA.1 titers. 
+
+Sorry, the titers to the new strains from the BA.4/5 seemed to be better than from the BA.1. So getting the furthest antigenically that you can actually was a wise move.
+
+…
+
+[22;17] JOHN BEIGEL, NIH: There is, there always is a funding barrier.
+
+But I think what needs to happen is a more consistent, organized program where mucosal vaccines are evaluated. Right now, each company is doing their own, they are testing it in their own lab, there’s not a central lab where all these are tested. They plot it separately.
+
+It’s really hard to compare all this data out there on the mucosal vaccines because it's just these small little fragments of data done by each company. And I think what needs to happen is a much more organized platform where we start evaluating some of the most promising and figure out how to measure, how to ascertain, which of these are the most likely to be successful.
+
+…
+
+[23;54] JOHN BEIGEL, NIH: Right now, we don't know, even if there was money to move things forward, to really put large amounts of money into a company, or several companies, to move a product forward, I have no idea which ones to bet on.
+
+So it's really the coordinated effort to get data to understand which of the promising platforms, which are the promising products and the specific companies, but also, which platforms seem to be promising, how do we measure that? 
+
+And then if there's money to support further development, then it's much easier to say, here, the ones that we think are most useful. Or that's also where the free market comes and the free markets says, ‘small company, but they've got the most useful,’ maybe that it's easier for them to get investments to move those larger studies for it.
+
+### From Stanley Perlman of the University of Iowa in an interview
+
+[01;51] STANLEY PERLMAN, UIOWA: That being said, the two problems that people are running into is we really– we can develop vaccine to do these things, but we really don't have information yet that this is going to actually do what we want, which is to protect us against transmission of new variants or against the future coronaviruses that may come from animals or bats or through intermediate animals to people. So we have a short– we have things we can do, but we don't know if any of them will really work in the real world. They’re certainly worth trying, but we just don't know. 
+
+And the second thing is that to get these kinds of vaccines up and tested is not trivial because the reason that the vaccines worked so well in 2020 is  that the U.S. government supported companies, some of which were large, some of which were not so large, and tested lots of vaccine, so if the vaccine failed, the company didn't take a huge hit. So that was the second thing. 
+
+So both those things need to be in place. We both have to have good vaccines which may work, we don’t know. And we also have to have a way of developing them for large scale use.
+
+…
+
+[05;10] STANLEY PERLMAN, UIOWA: Somewhere in between. I’d be enthusiastic if we could show that it worked, but so far we haven't really done that. And we can do that in mice. We can get responses and some mice are protected, or other experimental animals, and part of the issue may be just the amount of response that one needs. 
+
+There's a lot of studies that in, again experimental animals, that shows that if you increase, if you have a high enough antibody titer, if you have a high enough T cell response, that you actually can prevent disease, but the problem occurs that those kind of levels are not reached in people for the most part. So it's a great idea, but it's not– you can't do that in those single parts of the immune response. You need a total immune response. 
+
+…
+
+[07;55] STANLEY PERLMAN, UIOWA: Now, if everybody's been vaccinated, it's still an issue because it'll be new people coming out, children coming out, and they will– if we vaccinate only against the viruses that are circulating now, will they be more liable to get infected with ones that were present early in the pandemic, and no longer are present?
+
+So I think that there’s two ways that people think about it. One group says, yep, we should just focus on what we have now, and try to boost our immunity as best we can to what is circulating now and who knows what's going to come up in the future, but we could do the best we can, or that it will be a mild change.
+
+The other parties might say, let's continue with bivalent vaccines so we have a broader coverage, even though there's no evidence now that we really need that broader coverage.
+
+So I think that doesn't answer your question, because I don't really know what the very best answer is. I know that I was more of a fan of a bivalent vaccine that was decided in June.  But now I don’t know. I think we just have to see how the virus plays out. 
+
+…
+
+[20;25] STANLEY PERLMAN, UIOWA: I know people working on them. Some of the people I work with actually work on this. Whether it’s going anywhere is another question.
+
+Because they've developed methods to inactivate a lot of genes that seem to make the virus more virulent, but there’s so much skepticism about its safety that I just don't know if that's going to go anywhere, and by the time you attendeate it so much that we're not worried about safety, you may not have something that's very immunogenic. So, you may be– because it's always a balance between virulence and immunogenicity,
+
+QUESTION: So i guess that's, maybe to put it bluntly, that’s not on the short term, near term list for you in terms of–
+
+STANLEY PERLMAN, UIOWA: If those others we're not going to be done next year, this will not be done for a few years.
+
+### From William Schaffner of Vanderbilt University Medical Center in an interview
+
+[01;19] WILLIAM SCHAFFNER, VUMC: If you're looking for right now, here's what i have to offer, namely a combination influenza and COVID vaccine. That still looks very optimistic that that might be available for next season, and I think might do something good to combat the vaccine fatigue that’s out there at the moment, and likely to carry over for quite some time. 
+
+If we could come to people and say, we can give you one inoculation that will protect you against a whole variety of influenza strains, as well as an updated COVID vaccine, and that’ll make your upcoming Christmas next year much safer, I think that that would be a good message, but that's what i see in the immediate future.
+
+…
+
+[08;16] WILLIAM SCHAFFNER, VUMC: So let's talk about what the nasal vaccine is intended to do. We know that the virus, when we’re exposed, attaches itself to the cells of the mucous membranes of the quote quote upper respiratory tract, the nose, the back of the throat, and those mucus membranes that line the bronchial tubes that lead down to the lungs. And the whole notion of the nasal vaccine is that there would be a good immunity on that mucosal surface that would actually prevent the attachment of the virus to the cell. Good, that would prevent infection completely, and would also be a barrier to transmission of the virus. 
+
+However, we all know that no vaccine is perfect. If the virus were to evade the protection of the nasal vaccine, and get into the cell and start to multiply and infect other cells, well, then we would be in the circumstance we are in today, and we would need protection, because the virus could get into the bloodstream and be sent to other bodily organs and then produce disease and the current vaccines provide those antibodies circulating in the bloodstream, which would then attach themselves to the virus and prevent further dissemination in the body.
+
+I guess the other little piece of information you need is that the current vaccines, which provide antibodies in the bloodstream, those antibodies don't leak out onto the surface of the mucus membranes very well. So, that's why they're not very good at preventing relatively mild illness. But, If that virus then wants to get into the bloodstream and cause more serious disease, that's when the current vaccines work best. They worked best to prevent severe disease. They're not– they’re somewhat good, but not very good, in preventing milder disease or transmission from one person to another.
+
+### From Paul Offit of Children’s Hospital of Philadelphia in an interview
+
+[00;39] PAUL OFFIT, CHOP: The goal of vaccines is to protect against serious illness and that goal continues to be met. Obviously once we hit Omicron and all the Omicron subvariants, which continue to evolve, even though that's it's– we haven't really evolved to anything beyond Omicron, right? I mean, it's been for a year, it's been Omicron or Omicron subvariants are all continue to be susceptible to protection against serious disease, whether you've vaccinated or naturally infected.
+
+I don’t think the goal is to try and protect against mild disease, because obviously natural infection or vaccination is not going to do that with these immune-evasive strains. 
+
+But who cares? You know what I’m saying? Vaccines, you’re just trying to keep people out of the hospital, keep them out of the ICU, keep them out of the wards, so if that's the goal, we're meeting it. 
+
+…
+
+[03;07] PAUL OFFIT, CHOP: So the nasal sprays, you're protected against mild disease with basically with neutralizing antibodies or arguably binding antibodies through the SC receptor, but antibodies protect you against mild disease. We're pretty much past that point.
+
+And also frankly, even if this virus never mutated, but frankly all viruses mutate, but let's say this virus never created variants, and it just was only one strain, then you still wouldn't be protected against mild disease for long because it's a short incubation period mucosal infection. The incubation period is only a few days, number one. 
+
+Number two is antibodies fade over time, right? So given those two facts, you're never going to have high titers of neutralizing antibodies for long, so therefore three to six months later, you're going to be once again susceptible for mild infection. Live with that.
+
+…
+
+[04;25] PAUL OFFIT, CHOP: So then the question becomes, would nasal spray vaccines be better? I don't think so. 
+
+For one, yes, you can give a nasal spray vaccine and yes you will get antibodies at the nasal mucosal surface, which will also be short-lived, just like it’s with the intestinal surface for our vaccine. So that too isn't going to make any difference in any sort of meaningful way about protection against severe disease. 
+
+And if you don't believe that, look at the FluMist experience, i mean FluMist came onto the market in 2003, not exactly a game changer. It's been on the market for 20 years.
+
+…
+
+[10;07] PAUL OFFIT, CHOP: I'd like to think that we are not going to keep chasing variants. I'd like to think that we're not going to be recommending a yearly vaccine, which I think also doesn't make sense. The flu model does not make sense for coronavirus. It doesn't. It's not a strain specific phenomenon. 
+
+But I don't know. I mean, I just– because I was at the last meeting, we had back, on June 28th, we discussed bivalent vaccines, and I was one of only two no votes. And I think that was the right vote as it turned out.
+
+But people are kind of carried away with the immediacy of this. I mean the fact is, people are still being hospitalized, people are still dying, and we want to do something. But I think– so I think the thing we should do is we should boost, probably only yearly basis, people who are in those three high risk groups over 75, multiple comorbidities, immune compromise, get them vaccinated.
+
+But also, a lot of people in those groups don't make a very good immune response. I mean, my 93 year old mother just got another dose of the vaccine. I don't think that does much for her. I think that what makes more sense for those groups, the people in those groups, is make sure that if you get an infection and you may well, take an antiviral in the first few days, and I don't think we emphasize that enough frankly.
+
 ## 01/04/2022
 
 ### From a World Health Organization [press conference](https://www.who.int/news-room) discussing XBB.1.5
