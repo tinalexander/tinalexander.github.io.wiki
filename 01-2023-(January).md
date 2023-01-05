@@ -2,6 +2,41 @@
 
 ## 01/05/2022
 
+### From [figures](https://aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) released this week by the Administration for Strategic Preparedness and Response
+
+| Date | Cumulative courses administered | Difference from previous week |
+| --- | --- | --- |
+| [01/01/2022](https://web.archive.org/web/20230105143738/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 7,094,601 | 246,039 | 
+| 12/25/2022 | 6,848,562 | 236,255 | 
+| 12/18/2022 | 6,612,307 | 333,191 | 
+| 12/11/2022 | 6,279,116 | 125,149 | 
+| 12/04/2022 | 6,153,967 | 183,800 | 
+| [11/27/2022](https://web.archive.org/web/20221201162212/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 5,970,167 | 125,887 | 
+| 11/20/2022 | 5,844,280 | 108,202 | 
+| [11/13/2022](https://web.archive.org/web/20221123153646/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 5,736,078 | 106,327 | 
+| [11/06/2022](https://web.archive.org/web/20221116002535/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 5,629,751 | 99,145 | 
+| [10/30/2022](https://web.archive.org/web/20221109193507/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 5,530,606 | 110,731 | 
+| [10/23/2022](https://web.archive.org/web/20221102064623/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 5,419,875 | 62,759 | 
+| [10/16/2022](https://web.archive.org/web/20221026010549/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 5,357,116 | ??? | 
+| 10/09/2022 | ??? | ??? | 
+| 10/02/2022 | 5,111,611 | ??? | 
+| 09/25/2022 | ??? | ??? | 
+| 09/18/2022 | ??? | ??? | 
+| 09/11/2022 | ??? | ??? | 
+| [09/04/2022](https://web.archive.org/web/20220915083207/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 4,489,325 | 173,483 | 
+| [08/28/2022](https://web.archive.org/web/20220908052153/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 4,315,842 | 198,776 | 
+| [08/21/2022](https://web.archive.org/web/20220826221706/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 4,117,066 | 191,216 | 
+| 08/14/2022 | 3,925,850 | 246,454 | 
+| 08/07/2022 | 3,679,396 | 317,848 | 
+| [07/31/2022](https://web.archive.org/web/20220803001541/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 3,361,548 | 294,083 | 
+| [07/24/2022](https://web.archive.org/web/20220729213927/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 3,067,465 | 287,116 | 
+| 07/17/2022 | 2,780,349 | 399,703 | 
+| [07/10/2022](https://web.archive.org/web/20220716210353/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 2,380,646 | 207,422 | 
+| 07/03/2022 | 2,173,224 | 308,008 | 
+| [06/26/2022](https://web.archive.org/web/20220701080154/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 1,865,216 | 240,085 | 
+| [06/19/2022](https://web.archive.org/web/20220630122503/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 1,625,131 | 275,877 | 
+| [06/12/2022](https://web.archive.org/web/20220616163711/https:/aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 1,349,254 | ??? | 
+
 ### From a spokesperson for Ocugen in an email
 
 Ocugen intends to work closely with the FDA and other government agencies tasked with pandemic preparedness on the regulatory pathway and the initiation of clinical trials of OCU500, given the immediate need for COVID-19 boosters that can block virus transmission.
