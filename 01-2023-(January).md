@@ -22,9 +22,13 @@ I'm sorry to not be providing you with a more direct and specific answer to your
 
 ### From a spokesperson for Vaxxinity in an email
 
+_Can you clarify if those results have been published anywhere?_
+
 We have not yet published the results of the Ph3 trial though plan to in a peer reviewed journal; other data relating to UB-612 has already been published in peer reviewed journals as below:
 Guirakhoo et al., "High Neutralizing Antibody Levels Against SARS-CoV2 Omicron BA.1 and BA.2 After UB-612 Vaccine Booster," Journal of Infectious Diseases, 2022 
 Wang et al., "A novel RBD-protein/peptide vaccine elicits broadly neutralizing antibodies and protects mice and macaques against SARS-CoV-2," Emerging Microbes & Infections, 2022
+
+_Does Vaxxinity plan to pursue licensure of the vaccine in the U.S. with the FDA?_
 
 We do not currently have a plan to submit UB-612 for marketing authorization with the FDA.  Our current regulatory plan includes submitting for conditional authorization with the MHRA in the UK, and provisional authorization with the TGA in Australia, in the first half of 2023.
 
