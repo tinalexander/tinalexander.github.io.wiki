@@ -1,5 +1,20 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/09/2022
+
+### From a CDC spokesperson on XBB.1.5's growth projections
+
+Right now, the national growth projections for XBB.1.5 look similar to what was observed with BA.5 this past summer.  However, there are major regional differences in the predicted proportions. In the northeast, XBB.1.5 is predicted to already have reached predominance (>70%), whereas in the midwest and west, it is predicted to be less than 10% of circulating viruses. In this context, there is less room for XBB.1.5 to grow in the northeast than other regions.
+<br>Thanks,
+<br>LaKia Bryant, MPA
+
+### From a WHO spokesperson on a risk assessment of XBB.1.5
+
+From: LINDMEIER, Christian 
+<br>Dear Alexander,
+<br>Thank you for your interest.
+<br>We are expecting the risk assessment coming out from the recent TAG-VE meeting in the next days, but I have nothing more concrete.
+
 ## 01/05/2022
 
 ### From [figures](https://aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) released this week by the Administration for Strategic Preparedness and Response
