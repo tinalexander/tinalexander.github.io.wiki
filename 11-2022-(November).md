@@ -1,4 +1,4 @@
-*[About these notes](https://github.com/tinalexander/notes/wiki/About-these-notes).*
+[About these notes](https://github.com/tinalexander/notes/wiki).
 
 ## 11/30/2022
 
