@@ -312,6 +312,14 @@ For one, yes, you can give a nasal spray vaccine and yes you will get antibodies
 
 And if you don't believe that, look at the FluMist experience, i mean FluMist came onto the market in 2003, not exactly a game changer. It's been on the market for 20 years.
 
+...
+
+[09;01] PAUL OFFIT, CHOP: But then I think also, with this bivalent vaccine, which has been as far as I'm concerned, just hopefully something we've learned from, where the notion was going to be better protecting against mild disease, better protecting against transmission, that hasn't been true at all. Nor would you have expected it.
+
+We just keep inadvertently saying, 'look, we got to do better, this is definitely it," when in fact we're doing great. 
+
+I mean if you if you've gotten three doses of the vaccine, or you've gotten two doses of the vaccine and a natural infection, and are less than 75 and otherwise healthy, I think you're probably good for years. We'll find out. But that would be the prediction, protection against severe disease.
+
 …
 
 [10;07] PAUL OFFIT, CHOP: I'd like to think that we are not going to keep chasing variants. I'd like to think that we're not going to be recommending a yearly vaccine, which I think also doesn't make sense. The flu model does not make sense for coronavirus. It doesn't. It's not a strain specific phenomenon. 
