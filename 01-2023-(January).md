@@ -2,7 +2,7 @@
 
 ## 01/10/2022
 
-### From an interview with the FDA's Peter Marks and JAMA
+### From an [interview](https://edhub.ama-assn.org/jn-learning/audio-player/18748030) with the FDA's Peter Marks and JAMA
 
 PETER MARKS, FDA [00:04:28]
 
