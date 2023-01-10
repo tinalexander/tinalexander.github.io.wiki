@@ -1,5 +1,15 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/10/2022
+
+### From an interview with the FDA's Peter Marks and JAMA
+
+PETER MARKS, FDA [00:04:28]
+
+We will probably focus on incremental modifications of these vaccines, at least for the next few years, because I do believe that by the time we have a fundamentally improved vaccine for COVID 19, it's probably a couple of years away. So right now, we will probably have incremental improvements on the current vaccines, first of all, by making sure we keep up with modifications that address the circulating strains, and then perhaps by seeing the development of vaccines that may try to address more constant regions of the virus and or try to engage more of the T cell arm of the immune system to give more robust immunity. 
+
+So those are probably what we will see in the meantime, while we wait for a more robust vaccine. The ability to develop a more effective vaccine that actually is really very good at preventing spread of the virus as well as, of course, then symptomatic disease, would be very much equivalent to where we're trying to head with the influenza vaccines. And it's taken-- it's been a decade or more since people have been trying to work on universal influenza vaccines in quite a diligent manner. And yet we still are not right around the corner from having those.
+
 ## 01/09/2022
 
 ### From a CDC spokesperson on XBB.1.5's growth projections
