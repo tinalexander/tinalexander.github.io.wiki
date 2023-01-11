@@ -1,6 +1,26 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
-## 01/10/2022
+## 01/11/2023
+
+### From a World Health Organization [press briefing](https://twitter.com/WHO/status/1613182884084318209) that mentioned XBB.1.5
+
+MARIA VAN KERKHOVE, WHO [00:20:23]
+
+So WHO  has just published or will be publishing in the next-- very, very shortly a risk assessment with advice from the technical advisory group for virus evolution, the TAG-VE, on XBB.1.5. This is one of more than 500 subvariants that WHO is currently tracking worldwide. XBB.1.5 is a further sub lineage of XBB, which you may have also heard about, which is a recombinant of BA.2 sub lineages. 
+
+We recently published this risk assessment online, which looks at all available data that we have on this particular variant, looking specifically at growth advantage, looking at immune escape, looking at severity, and making an assessment with available information to determine what we might expect in terms of its behavior and its circulation worldwide.
+
+So the technical advisory group met on the 5th of January, and we've had some subsequent meetings with colleagues from U.S. CDC where most of the sequences of XBB.1.5 have been identified, and based on its characteristics, it is part of Omicron, it is an incredibly transmissible variant like all of them are. It does have a growth advantage compared to other sublineages of Omicron, but the data that we have to assess XBB.1.5 is currently very limited and most of the information we have is from only one country, and that's the United States, and we're grateful for the information that they have been sharing with us. 
+
+So we do know from the available data that it does have a growth advantage. It does have similar properties of immune escape like we've seen with XBB. We don't yet have data on severity, and that is under assessment in the United States, but also elsewhere. The data that we're looking at is to determine whether or not there's a change in severity. There's no indication of an increase or severity or decrease of severity compared to other Omicron subvariants.
+
+...
+
+MIKE RYAN, WHO [00:37:07]
+
+With relation to the United States and XBB.1.5, I think you and the team have been involved in a risk assessment with colleagues on the U.S. side and published it today, the U.S. CDC. So there's been radical transparency on behalf of the United States in terms of engaging with WHO regarding the the the data and the impact of that data.
+
+## 01/10/2023
 
 ### From an [interview](https://edhub.ama-assn.org/jn-learning/audio-player/18748030) with the FDA's Peter Marks and JAMA
 
@@ -10,7 +30,7 @@ We will probably focus on incremental modifications of these vaccines, at least 
 
 So those are probably what we will see in the meantime, while we wait for a more robust vaccine. The ability to develop a more effective vaccine that actually is really very good at preventing spread of the virus as well as, of course, then symptomatic disease, would be very much equivalent to where we're trying to head with the influenza vaccines. And it's taken-- it's been a decade or more since people have been trying to work on universal influenza vaccines in quite a diligent manner. And yet we still are not right around the corner from having those.
 
-## 01/09/2022
+## 01/09/2023
 
 ### From a CDC spokesperson on XBB.1.5's growth projections
 
@@ -25,7 +45,7 @@ From: LINDMEIER, Christian
 <br>Thank you for your interest.
 <br>We are expecting the risk assessment coming out from the recent TAG-VE meeting in the next days, but I have nothing more concrete.
 
-## 01/05/2022
+## 01/05/2023
 
 ### From [figures](https://aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) released this week by the Administration for Strategic Preparedness and Response
 
@@ -340,7 +360,7 @@ But people are kind of carried away with the immediacy of this. I mean the fact 
 
 But also, a lot of people in those groups don't make a very good immune response. I mean, my 93 year old mother just got another dose of the vaccine. I don't think that does much for her. I think that what makes more sense for those groups, the people in those groups, is make sure that if you get an infection and you may well, take an antiviral in the first few days, and I don't think we emphasize that enough frankly.
 
-## 01/04/2022
+## 01/04/2023
 
 ### From a World Health Organization [press conference](https://www.who.int/news-room) discussing XBB.1.5
 
