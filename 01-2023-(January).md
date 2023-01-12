@@ -1,5 +1,63 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/12/2023
+
+### From CDC telebriefing on childhood routine vaccination rates
+
+GEORGINA PEACOCK, CDC [00:10:32]
+
+The second report shows that national coverage by age 24 months remains strong with most vaccines, and even increased among children born in 2018 and 2019, compared to those born in 2016 and 2017. 
+
+This analysis is based on data from the National Immunization Survey-Child, or NIS-Child. 
+
+While we continue to monitor the impact of the pandemic, we are encouraged that this report did not identify a national drop in vaccination coverage among children aged 24 months at the beginning of the pandemic. 
+
+However, these new findings also reveal persistent and in some cases, widening disparities in coverage. For example, the report found that coverage with the combined seven vaccine series for children living below poverty, or in rural areas, decreased by 4 to 5 percentage points during the pandemic. 
+
+The report also found the percentage of uninsured children not vaccinated by their second birthday was eight times that of privately insured children. 
+
+...
+
+GEORGINA PEACOCK, CDC [00:12:33]
+
+We believe there are multiple reasons for the declines in vaccination, and we are engaging in numerous strategies to address this. 
+
+We need parents, health care providers, schools, and communities to work together with us and state and local health departments to help reduce barriers, increase access, and strengthen vaccine confidence.
+
+To help address pandemic related declines in routine immunization, this week, CDC launched "Let's Rise" an initiative to equip partners and health care providers with actionable strategies, resources, and data to support getting all Americans back on schedule with their routine immunizations. 
+
+...
+
+GEORGINA PEACOCK, CDC [00:22:23]
+
+So I'll start out at a high level and then I'll hand it over to Dr. Stokely. So what we have seen over the last two years is a one percentage drop each year in that national coverage for the kindergarten assessment. This is the lowest that we've seen in the last decade. 
+
+And so that is something to be concerned about. Our Healthy People 2030 goals are to keep that at 95%, and we are below that. So I'll turn it over to Dr. Stokely to talk a little bit more about those trends. 
+
+SHANNON STOKLEY, CDC [00:22:59]
+
+Thanks. And so when we look at the data by state, we do see a wide variation in terms of change in vaccination coverage. 
+
+And so looking at MMR, or the measles mumps rubella vaccine, we see that can range from some-- the biggest drop in vaccination coverage was 5.4 percentage points. But then we also have states that had an increase in vaccination coverage, and one state, they had over a six percentage point increase in vaccination coverage. 
+
+So it's not that every state had a drop. You know, it did change from state to state. 
+
+GEORGINA PEACOCK, CDC [00:23:39]
+
+And the reason it's important for children entering kindergarten to have the MMR is because we know that, particularly measles, spreads very quickly as seen by two outbreaks that we had last year. 
+
+And so the important thing is that all children can be healthy at school and they aren't being exposed to diseases or vaccine preventable diseases in the school setting.
+
+...
+
+SHANNON STOKLEY, CDC [00:30:33]
+
+What was really interesting and what we found in this report is that we did see an increase in children who are attending school that had no documentation at all, meaning no documentation of vaccination, but also no documentation of an exemption. 
+
+And so many of these children are attending school under a policy that's considered a grace period, also called provisional enrollment. And this is allowing the family to have time to either get their paperwork submitted to the school, or if the child is in in the process of getting their vaccines, giving them enough time to complete all the vaccination series, because there's some time needed to complete the entire series. 
+
+What we're seeing is that there was an increase in those children who are attending school under those policies. So it's really not exemptions that are driving this decrease. I think it's more of a flexibility with the policies that the states may be enacting, because of the pandemic, or for other reasons. But really, I wouldn't say that exemptions are driving this decrease at this time. 
+
 ## 01/11/2023
 
 ### From a World Health Organization [press briefing](https://twitter.com/WHO/status/1613182884084318209) that mentioned XBB.1.5
