@@ -1,5 +1,19 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/13/2023
+
+### From a spokesperson for San Francisco International Airport on wastewater surveillance
+
+There’s no way to drill down by flight… wastewater is compiled from the international terminal over a 24-hour period. The goal here is to flag the emergence of new variants… the CDC could then employ other testing programs that focus on the origin.
+
+Doug Yakel 
+
+...
+
+Hi Alex: yes, we expect to have this in place with the CDC within the next month or two. We’ve already been doing this same process with UCSF for much of the pandemic.
+
+Doug Yakel 
+
 ## 01/12/2023
 
 ### From CDC telebriefing on childhood routine vaccination rates
