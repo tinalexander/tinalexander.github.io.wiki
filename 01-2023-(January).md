@@ -4,6 +4,22 @@
 
 ### From an interview with David Kessler [on "The Rachel Maddow Show"](https://www.youtube.com/watch?v=gvf0NeA7xOw)
 
+QUESTION [00:00:26]
+
+So talk to me about your decision to step down and the timing to do so now-- is the fact that you're leaving now linked to that expected end of the emergency declaration? Does it indicate that the White House is on a kind of new footing when it comes to COVID?
+
+DAVID KESSLER, HHS [00:00:45]
+
+No, I think the commitment is there. I've always believed in public service. I grew up in the generation that there was an obligation. It was a privilege to serve. But I also believe you come in and serve and there is a time to leave. 
+
+Let me assure you, there is a great team in place that you don't hear their names at all. You know, the Jason Roos, Kim Armstrong, Steve Cha, Julie Tierney, Lisa Barclay, they are there. They will stay there. And I assure you, this president is fully committed. He's made sure that we've had everything we needed to get us to this point. 
+
+It's been an historic accomplishment what this country collectively has done. You know, my thanks to my predecessors at Operation Warp Speed, never in the history of public health will we ever do what we just did. 660 million vaccines in arms, 13 million antivirals administered, 600 million doses donated. It just is an incredible accomplishment. 
+
+Where we are, the virus is not done with us yet. It will still evolve, but I think the chances are low, not nonexistent, but low that it will revert to the kind of mortality that we saw two years ago. To any skeptic, look at those pictures of China. One of the major reasons we don't look like that is because of the vaccines we have here.
+
+...
+
 QUESTION [00:05:00] 
 
 Dr. Kessler, in terms of those treatments, we've seen the monoclonal antibodies become less effective, or not effective at all as the virus has mutated. Should we have confidence that, as the virus continues to evolve globally, that we will continue to have antiviral treatments that help us? That reduce the hospitalization rates and keep people from dying once they do get infected?
