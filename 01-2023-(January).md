@@ -1,5 +1,16 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/17/2023
+
+### From the NIH RECOVER program on new trials "in the coming months"
+
+The clinical trials are expected to launch in the coming months. We can certainly alert you, but also know that the announcement will be posted on the RECOVER website. The trials are being designed to treat Long COVID symptoms described by patients as being most burdensome and most important to address. In addition, learnings from studies underway are considered for clinical interventions. The priorities being considered include:
+<br>· Viral persistence: When the virus stays in some people’s bodies.
+<br>· Autonomic dysfunction: Changes in ability to regulate heart rate, body temperature, breathing, digestion, and sensation.
+<br>· Sleep disturbances: Changes to sleep patterns or ability to sleep. 
+<br>· Cognitive Dysfunction: Trouble thinking clearly or brain fog. 
+<br>· Exercise intolerance/fatigue: Changes in a person’s activity and/or energy level.
+
 ## 01/13/2023
 
 ### From a spokesperson for San Francisco International Airport on wastewater surveillance
