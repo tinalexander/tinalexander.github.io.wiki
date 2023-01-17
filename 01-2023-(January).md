@@ -2,6 +2,13 @@
 
 ## 01/17/2023
 
+### From patient status metadata of two sequences in GISAID 
+
+Accession   ID | Collection date | Additional location information | Additional host information | Lineage
+-- | -- | -- | -- | --
+[EPI_ISL_16533841](https://www.epicov.org/epi3/epi_set/EPI_ISL_16533841?main=true) | 1/5/23 | Other: Seattle-Tacoma International Airport, Pooled AN swab | Traveler from China | CH.1.1.2
+[EPI_ISL_16533844](https://www.epicov.org/epi3/epi_set/EPI_ISL_16533844?main=true) | 1/5/23 | Other: Seattle-Tacoma International Airport, Pooled AN swab | Traveler from China | BQ.1.1.28
+
 ### From an interview with David Kessler [on "The Rachel Maddow Show"](https://www.youtube.com/watch?v=gvf0NeA7xOw)
 
 QUESTION [00:00:26]
