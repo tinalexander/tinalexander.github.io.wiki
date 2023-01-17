@@ -2,6 +2,16 @@
 
 ## 01/17/2023
 
+### From an interview with David Kessler [on "The Rachel Maddow Show"](https://www.youtube.com/watch?v=gvf0NeA7xOw)
+
+QUESTION [00:05:00] 
+
+Dr. Kessler, in terms of those treatments, we've seen the monoclonal antibodies become less effective, or not effective at all as the virus has mutated. Should we have confidence that, as the virus continues to evolve globally, that we will continue to have antiviral treatments that help us? That reduce the hospitalization rates and keep people from dying once they do get infected?
+
+DAVID KESSLER, HHS [00:05:23]
+
+We have a very effective treatment on the market. It's not perfect. And no doubt in my mind we have to do everything we can to get another antiviral as soon as we can, just to have it. There's no guarantees in this business. You and I lived through the antivirals changing the course of HIV. Yes, there's a great antiviral, Paxlovid, but we need to continue to make sure that that remains the case.
+
 ### From the NIH RECOVER program on new trials "in the coming months"
 
 The clinical trials are expected to launch in the coming months. We can certainly alert you, but also know that the announcement will be posted on the RECOVER website. The trials are being designed to treat Long COVID symptoms described by patients as being most burdensome and most important to address. In addition, learnings from studies underway are considered for clinical interventions. The priorities being considered include:
