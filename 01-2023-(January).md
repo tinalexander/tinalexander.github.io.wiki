@@ -1,5 +1,15 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/19/2023
+
+### From a CDC spokesperson about Canadian detection of polio in wastewater
+
+On December 23, 2022, Canada notified the Pan American Health Organization (PAHO) of a detection of vaccine-derived polio virus (VDPV2) in two wastewater samples collected in Canada in August. The polioviruses identified from the sample in Canada are genetically linked to the polioviruses identified from the single paralytic polio case reported in Rockland County, New York, in July 2022. CDC is assisting the investigation to help examine whether these poliovirus sequences have any linkages to other poliovirus detections. CDC will continue to work with Public Health Agency of Canada to investigate the linkages further. 
+
+Other than the single paralytic polio case identified in Rockland County, there are no known cases of paralytic polio in the United States or Canada right now. The risk to the public is low because most people are vaccinated against poliovirus during childhood. Access to clean water, good hand hygiene habits and modern sewage systems also help prevent viruses like poliovirus from spreading.   
+
+Widespread wastewater testing for poliovirus is not routinely recommended at this time. The best way to protect everyone from polio is to maintain high immunity against poliovirus in the population through vaccination. Adults who aren’t sure they received polio vaccine should speak with their healthcare providers to get up to date.
+
 ## 01/18/2023
 
 ### From my arithmetic on poverty guidelines [published by](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines) the Office of the Assistant Secretary for Planning and Evaluation
