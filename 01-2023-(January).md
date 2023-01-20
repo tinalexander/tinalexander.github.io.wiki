@@ -12,7 +12,7 @@ What we have seen this season has been almost all influenza A viruses, very, ver
 
 And typically, when we see seasons predominated by influenza A(H3N2) viruses, these tend to be associated with more severe epidemics and particularly have a greater impact on elderly compared to other influenza viruses. 
 
-Now, even though we haven't seen much influenza B activity nationally in the U.S. this season, we often do see a later peak and increase of influenza B viruses, after influenza viruses have peaked. So it's actually still unknown whether we're going to see an increase in influenza B viruses this season. 
+Now, even though we haven't seen much influenza B activity nationally in the U.S. this season, we often do see a later peak and increase of influenza B viruses, after influenza A viruses have peaked. So it's actually still unknown whether we're going to see an increase in influenza B viruses this season. 
 
 ...
 
