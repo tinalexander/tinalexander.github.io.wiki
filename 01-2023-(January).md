@@ -2,6 +2,59 @@
 
 ## 01/20/2023
 
+### From the CDC's Tim Uyeki at an Emory University [webinar](https://twitter.com/TheNETEC/status/1616086586415792133)
+
+TIM UYEKI, CDC [00:18:48]
+
+That doesn't mean that there's no influenza viruses circulating in the U.S. There certainly are. Just the level of activity has declined. But we do expect influenza viruses to continue to circulate in the U.S. for weeks to come. 
+
+What we have seen this season has been almost all influenza A viruses, very, very little influenza B viruses, and of the influenza A viruses, more than three quarters have been influenza A(H3N2)  viruses, with almost a quarter being influenza A(H1N1)pdm09 viruses. 
+
+And typically, when we see seasons predominated by influenza A(H3N2) viruses, these tend to be associated with more severe epidemics and particularly have a greater impact on elderly compared to other influenza viruses. 
+
+Now, even though we haven't seen much influenza B activity nationally in the U.S. this season, we often do see a later peak and increase of influenza B viruses, after influenza viruses have peaked. So it's actually still unknown whether we're going to see an increase in influenza B viruses this season. 
+
+...
+
+TIM UYEKI, CDC [00:37:49]
+
+This has really tailed off in probably the last five to seven years, but there have been still some sporadic cases, and I'll just highlight some cases that were reported to WHO last year. 
+
+The first case was a worker involved in culling poultry in the U.S. who experienced fatigue. This was someone in Colorado. The only symptom reported was fatigue. No other symptoms. We detected H5N1 virus in one respiratory specimen from this individual, but not from a second collected six days later. He was treated with oseltamivir and fully recovered. 
+
+It's really unclear to me if this represented true infection or more transient deposition of viral RNA. We were unable to isolate the virus from this individual.
+
+But last year there were also two poultry workers in Spain that were working-- that were associated with outbreaks of H5N1 in poultry. They were both asymptomatic. They are somewhat more convincing. And there was a prior case in 2020, that was identified in early 2021 from England. Also an asymptomatic person. 
+
+So I think asymptomatic infection is plausible, but to the extent it occurs is not clear. It's probably not that common, but it's unclear. 
+
+And then there was a fatal case in an adult who had poultry exposure in China. That was a fatal case in a relatively young adult. And there was a child in Vietnam who was critically ill, and H5N1 virus was detected. This child had poultry exposure, had consumed poultry that were sick and dead. It's likely this is H5N1 virus, but that has not been confirmed to date. 
+
+And then most recently, really in the last week, there was there was a child who was critically ill in Ecuador in a remote rural area, and H5N1 virus was detected in that child's respiratory specimens. 
+
+...
+
+
+TIM UYEKI, CDC [00:44:25]
+
+But in terms of the viruses circulating today, they all are descendants of a virus that was first identified in southern China from a goose in 1996. And these viruses have continued to evolve into different what we call clades and sub clades. And since 2020, a particular clade of highly pathogenic avian influenza A(H5N1) viruses are these clades 2.3, .4, .4B viruses, and they have spread via migratory birds in Africa, Asia and Europe. 
+
+And late in 2020 into-- sorry, late 2021, they spread to North America. And throughout 2022, and we have experienced a lot of poultry outbreaks in the U.S., a lot of wild bird detections, a wide range of of birds, including predatory birds, but also waterfowl.
+
+Of note, late 2022, there was spread to South America. So this is the first time ever H5N1 viruses have really spread into the Americas to cause poultry outbreaks and wild bird deaths. And somewhat concerning is that there's been transmission to mammals in a variety of terrestrial mammals, which are basically-- the most of them are predatory mammals. And it's thought that they have either been infected and experienced severe illness, and many of them have died, because of finding coming upon dead wild birds. And some some of these have probably consumed dead poultry, but most of it is probably wild birds. 
+
+And then there are also unfortunately, marine mammals have also been infected. It's not quite clear how they have been infected. Some of them could have consumed dead waterfowl. 
+
+...
+
+TIM UYEKI, CDC [00:58:16]
+
+Just to say a couple of things to highlight the fact that we've had all these outbreaks in poultry of highly pathogenic avian influenza A(H5N1) viruses, but only one individual in the U.S. that I mentioned who had H5N1 virus detected in a respiratory specimen. So CDC is-- really the states and local health departments that are leading this, but in terms of reports to CDC, we're following these, there have been more than 6,000 people who have had exposure to poultry, involved in culling poultry, and some of these people have been had either breaches or not wearing recommended personal protective equipment. 
+
+So more than 6,000 people followed, about 160 people to date who have, during this ten day period that have been followed, developed symptoms, and they've been tested, and only one individual has been found to have H5N1 virus. The others have had, not surprisingly, other common human respiratory viruses. 
+
+So I think the risk-- it appears that this virus that's circulating in birds, it's causing poultry outbreaks, it's killing birds, it's transmitting to some mammals, it appears to transmit really well in birds, but avian to human transmission appears to be very, very uncommon. But it has happened, and I highlighted some cases that have occurred in the last year. 
+
 ### From a spokesperson for the Centers for Medicare & Medicaid Services on COVID-19 vaccinations in nursing homes
 
 Access to safe, high quality health care is a top priority for the Centers for Medicare & Medicaid Services. CMS requires facilities to meet certain health and safety standards to be certified as a Medicare and Medicaid provider. This includes a requirement to offer residents the COVID-19 vaccines, including any boosters, and educate on their benefits. CMS alerted states to monitor the vaccination rates of their nursing homes by accessing the [list of every nursing home with recent resident and staff vaccination rates](https://urldefense.com/v3/__https://download.cms.gov/covid_nhsn/covid-19*20nursing*20home*20resident*20and*20staff*20vaccination*20rates.xlsx__;JSUlJSUlJQ!!CxwJSw!JnZo9jTgo3hWE0QiI-gwPdXq83GtVDDiyzlAfx-kkuvZbGNr5cOACKKeGNGwLVewKrrS8g6bXgQzrmudxe_5zp6u$) on the [CMS COVID-19 Nursing Home Data webpage](https://urldefense.com/v3/__https://data.cms.gov/covid-19/covid-19-nursing-home-data__;!!CxwJSw!JnZo9jTgo3hWE0QiI-gwPdXq83GtVDDiyzlAfx-kkuvZbGNr5cOACKKeGNGwLVewKrrS8g6bXgQzrmudxRZL3Fbk$). 
