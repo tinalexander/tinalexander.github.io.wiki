@@ -2,6 +2,12 @@
 
 ## 01/20/2023
 
+### From a spokesperson for the Centers for Medicare & Medicaid Services on COVID-19 vaccinations in nursing homes
+
+Access to safe, high quality health care is a top priority for the Centers for Medicare & Medicaid Services. CMS requires facilities to meet certain health and safety standards to be certified as a Medicare and Medicaid provider. This includes a requirement to offer residents the COVID-19 vaccines, including any boosters, and educate on their benefits. CMS alerted states to monitor the vaccination rates of their nursing homes by accessing the [list of every nursing home with recent resident and staff vaccination rates](https://urldefense.com/v3/__https://download.cms.gov/covid_nhsn/covid-19*20nursing*20home*20resident*20and*20staff*20vaccination*20rates.xlsx__;JSUlJSUlJQ!!CxwJSw!JnZo9jTgo3hWE0QiI-gwPdXq83GtVDDiyzlAfx-kkuvZbGNr5cOACKKeGNGwLVewKrrS8g6bXgQzrmudxe_5zp6u$) on the [CMS COVID-19 Nursing Home Data webpage](https://urldefense.com/v3/__https://data.cms.gov/covid-19/covid-19-nursing-home-data__;!!CxwJSw!JnZo9jTgo3hWE0QiI-gwPdXq83GtVDDiyzlAfx-kkuvZbGNr5cOACKKeGNGwLVewKrrS8g6bXgQzrmudxRZL3Fbk$). 
+
+Enforcement actions, including fines, follow an onsite survey and identification of deficiencies.  Sharing the list with states was to ensure they are aware of the vaccination rates in nursing homes to consider for potential investigation of compliance with the requirement to educate all residents and staff on the benefits of the vaccine, and offer to help them get vaccinated.  Because this is self-reported data, there may be instances where the zero percent vaccinated in a facility is an error. This is one of the reasons CMS has reminded state regulators to review their data. Any citations for noncompliance with this requirement can be researched by accessing the [CMS Quality, Certification & Oversight Reports](https://urldefense.com/v3/__https://qcor.cms.gov/index_new.jsp__;!!CxwJSw!JnZo9jTgo3hWE0QiI-gwPdXq83GtVDDiyzlAfx-kkuvZbGNr5cOACKKeGNGwLVewKrrS8g6bXgQzrmudxeLU2qTn$) webpage, selecting nursing homes, then the citation frequency report and selecting F-tag 0887 (in addition to any other criteria you’d like to view).
+
 ### From a spokesperson for the Public Health Agency of Canada on polio in wastewater
 
 _**Have any additional samples have since tested positive? When will it be possible to determine whether they are linked to detections in other countries?**_
