@@ -1,5 +1,33 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/20/2023
+
+### From a spokesperson for the Public Health Agency of Canada on polio in wastewater
+
+_**Have any additional samples have since tested positive? When will it be possible to determine whether they are linked to detections in other countries?**_
+
+The Public Health Agency of Canada (PHAC) works with public health authorities to investigate positive detections of vaccine-derived poliovirus (polio) in wastewater samples.
+
+PHAC’s National Microbiology Laboratory (NML) has tested wastewater samples collected from August 20 to November 9, 2022. Samples collected during this period all tested negative when they were first analyzed. The sampling sites were selected based on links with New York counties where polio was detected in the wastewater in Summer 2022.  
+
+Initial laboratory results from August 2022 that were at first negative for poliovirus were re-tested in December 2022 using an improved test that provided more sensitive results. Using the improved test, NML scientists detected vaccine-derived poliovirus in two samples collected between August 20 and August 30, 2022. Samples collected in September, October and November 2022 were negative for poliovirus. Additional wastewater testing will continue to monitor for signs of poliovirus using the improved test. The sequences are genetically linked to the viruses from the New York State outbreak. PHAC will continue to work with the impacted province and the U.S. Centers for Disease Control and Prevention to investigate the linkages further.
+
+PHAC will continue testing wastewater sites at high-risk locations in consultation with provincial public health authorities.
+
+A high-risk area is one where there are low vaccination rates for polio and/or areas for which there are epidemiological links to cases identified internationally.
+
+_**Does PHAC believe the samples are from travel-related cases?**_
+
+A vaccine-derived poliovirus detection in wastewater doesn’t necessarily mean there is local spread of polio. It can mean someone who travelled to an area where vaccine-derived poliovirus was present was infected and returned to Canada. Positive signals are immediately reported to local, provincial/territorial, and international public health authorities and a public health investigation is being conducted to determine:
+
+possible origin;
+vaccination coverage of the population contributing to the wastewater system; and
+presence of high-risk groups such as children under 5 or people who are not fully vaccinated.
+   
+The overall risk to people in Canada remains very low due to good sanitation and high polio vaccination rates as part of routine childhood vaccination (i.e., 92% for 3 doses or more among 2 year olds in 2019).
+
+PHAC is assisting public health authorities in determining if public health measures may be needed and may expand wastewater testing, if required. PHAC will continue to work closely with public health authorities to monitor the situation, and with global partners like the WHO.
+
 ## 01/19/2023
 
 ### From a CDC spokesperson about Canadian detection of polio in wastewater
