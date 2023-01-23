@@ -34,7 +34,7 @@ There will also be a manuscript presenting using the S-gene target. There was th
 
 NATALIE THORNBURG, CDC [00:21:18]
 
-We expect to have some updated guidance soon, but it's not been cleared yet and it's not on our website yet. But I can say, in summary, some of the changes that will be made are a greater emphasis on on the utility of using diagnostics for symptomatic patients and asymptomatic persons who have a known exposure to COVID-19, and de-emphasize the need for asymptomatic screening tests, to describe the limitations of some kinds of diagnostic tests, and talk through a little bit more detail on how to interpret test results. 
+We expect to have some updated guidance soon, but it's not been cleared yet and it's not on our website yet. But I can say, in summary, some of the changes that will be made are a greater emphasis on the utility of using diagnostics for symptomatic patients and asymptomatic persons who have a known exposure to COVID-19, and de-emphasize the need for asymptomatic screening tests, to describe the limitations of some kinds of diagnostic tests, and talk through a little bit more detail on how to interpret test results. 
 
 ...
 
