@@ -2,8 +2,17 @@
 
 ## 01/23/2023
 
-### From an IDSA [webinar](https://www.idsociety.org/multimedia/clinician-calls/cdcidsa-covid-19-clinician-call-variants-testing--treatment-the-latest/) on COVID-19 variants and testing with CDC officials
+### From a meeting of the Board of Scientific Counselors for the Center for Preparedness and Response
 
+DR HENRY WALKE, CDC [00:06:24]
+
+On the international front, we did implement over the holidays, pre-departure testing for travelers originating from China, Hong Kong, or Macau. We also increased the number of airports that are covered by our travel based genomic testing program, up to seven airports now. And this is really in response to increased community transmission in China of COVID, and our concern really of potentially emerging of a new COVID variant. 
+
+Certainly, pre-departure testing is leaky and won't prevent all new variants coming into the U.S. that we're trying to slow transmission there, and also trying to work with other countries to-- and including China to increase sequencing in China to better understand if any new variants are emerging. And we're also through our travel based genomic surveillance program sequencing any new positives. 
+
+Right now, all we're seeing really is Omicron variants or subvariants. So we continue-- this is an area that we're very active in. 
+
+### From an IDSA [webinar](https://www.idsociety.org/multimedia/clinician-calls/cdcidsa-covid-19-clinician-call-variants-testing--treatment-the-latest/) on COVID-19 variants and testing with CDC officials
 
 NATALIE THORNBURG, CDC [00:15:57]
 
