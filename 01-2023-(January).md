@@ -2,6 +2,16 @@
 
 ## 01/23/2023
 
+### From an [interview](https://boxcast.tv/view-embed/maine-calling-with-dr-nirav-d-shah-rsk1kh9yion4m6lrzssz) with Nirav Shah on "Maine Calling"
+
+DR NIRAV SHAH, CDC [00:03:40]
+
+But I'm excited about the challenge and I'm excited to work with Dr. Walensky and her team. My primary job will be to be her alter ego of a sort, to make sure that if she's tied up, the agency down there is still operating. 
+
+But that being said, there are certain areas where Dr. Walensky has asked me to focus: making sure the vast laboratories at the CDC are doing what they need to do to be prepared for the next pandemic, making sure that the data that the agency has are equally robust and ready to inform decision making, to say nothing of the work around communications, policymaking, and just keeping the lights on. 
+
+So there's a lot of work to be done. I'm excited about that next chapter, but I'm equally sad to be departing the Maine CDC.
+
 ### From a meeting of the Board of Scientific Counselors for the Center for Preparedness and Response
 
 DR HENRY WALKE, CDC [00:06:24]
