@@ -1,5 +1,111 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/23/2023
+
+### From an IDSA [webinar](https://www.idsociety.org/multimedia/clinician-calls/cdcidsa-covid-19-clinician-call-variants-testing--treatment-the-latest/) on COVID-19 variants and testing with CDC officials
+
+
+NATALIE THORNBURG, CDC [00:15:57]
+
+There's quite a bit of heterogeneity in the proportion of XBB.1.5 across the U.S. XBB.1.5 really evolved domestically. The first sequence was identified in the United States on October 22nd of 2022. It became predominant in the Northeast during the month of December and is already more than 80% of circulating viruses in regions one and region two. In other regions of the country, it's much lower in proportion, as low as about 10% of circulating viruses. However, it has been increasing in all regions for the last several weeks. Next slide. 
+
+So XBB.1.5 is currently the fastest growing lineage nationally. It's really the only lineage that's growing nationally. Its proportional doubling time is somewhere around three weeks, whereas last week's predicted doubling time was a little bit faster, at about 16 days. It's still predicted to be growing in every HHS region. 
+
+In this model, all other lineages have very slow, near zero, or decreasing growth rates nationally. BQ lineage viruses, which were predominant, are all decreasing in proportion. 
+
+...
+
+NATALIE THORNBURG, CDC [00:17:30]
+
+There's been some media attention on a lineage of Omicron called CH.1.1 this week because it's predicted to have a greater loss in neutralization in compared to XBB viruses. It's BA.2.75 sublineage and right now it is on the data tracker aggregated with its parental lineage. So it is aggregated with BA.2.75 viruses. It may have a more dramatic loss of neutralization than XBB viruses. And its weighted estimate is currently around 1%. We typically add viruses to the data tracker when the weighted estimate, not the modeled Nowcast estimate, but the weighted estimate reaches about 1%. And we are close to that threshold right now for the week ending December 31st. 
+
+However, nationally, it is not increasing in proportion. It is decreasing in proportion. There are a couple of regions where it has some very minor increases in growth, but it is really just above that zero threshold and we don't expect it to continue to increase proportionally. 
+
+...
+
+NATALIE THORNBURG, CDC [00:19:10]
+
+Currently there is no data indicating that infection with XBB.1.5 viruses lead to an increase in disease severity. Notably, we have a few upcoming MMWRs in the next few weeks. We have a work group, an interagency work group, called the SARS Interagency Work Group, or SIG, that does risk assessments of newly emerging lineages. We expect to publish in MMWR the framework of that risk assessment, and then present some preliminary data on XBB.1.5. It won't be a complete risk assessment, because these risk assessments are meant to be iterative. As we get more data, we can update the risk assessment to determine if a new lineage is high risk. 
+
+There will also be a manuscript presenting using the S-gene target. There was there was a test that, when Omicron first emerged, that could identify a deletion in the spike gene and we used a S-gene target failure, so a drop out of one of the targets to identify Omicron. The opposite can be done with XBB viruses. It's not just XBB.1.5, but all XBB, it's called S-gene target presence. And we can utilize that method to estimate the number of XBB viruses, and that method will be utilized in a third upcoming MMWR to present some very, very preliminary vaccine efficacy data. But it is very preliminary. And it's not-- it's not quite at least-- it's not quite as precise as more robust methods of vaccine efficacy. So we expect those to be published in MMWR in the next coming weeks. 
+
+...
+
+
+NATALIE THORNBURG, CDC [00:21:18]
+
+We expect to have some updated guidance soon, but it's not been cleared yet and it's not on our website yet. But I can say, in summary, some of the changes that will be made are a greater emphasis on on the utility of using diagnostics for symptomatic patients and asymptomatic persons who have a known exposure to COVID-19, and de-emphasize the need for asymptomatic screening tests, to describe the limitations of some kinds of diagnostic tests, and talk through a little bit more detail on how to interpret test results. 
+
+...
+
+NATALIE THORNBURG, CDC [00:24:33]
+
+Rapid antigen tests detect viral protein. They use antibodies to detect viral protein. They may be either point of care, that we use it in our homes, or they may be point of care in a clinician's office, or or they can be used at home. They are less sensitive than nucleic acid amplification tests, but their specificity is very high. Virus has to replicate enough for a lot of protein to be made to be to be detected. And that means that a person can have delayed positivity. 
+
+So you've probably been hearing a lot of anecdotes, when someone gets symptoms, and they test on a rapid antigen test at home, and then they're negative and then they go positive with a rapid antigen test a couple a couple of days later. And that's because they just haven't made enough viral protein to be detected by these less sensitive tests for those first couple of days. 
+
+People can also test positive, not for an extended period of time, the same way as nucleic acid amplification tests, but they can test positive a little bit beyond their infectious period. So people can test positive by these rapid at home antigen test really for up to three weeks, sometimes even four weeks, being a little bit beyond the infectious period, but it's not quite as dramatic as nucleic acid amplification tests. 
+
+Next slide. So these are some of the current pages that are on CDC and they still remain fairly accurate, even though we're updating to really try to emphasize the importance of using tests for symptomatic and after exposures. 
+
+...
+
+QUESTION [00:39:55]
+
+Are anything notable about the symptomatology in individuals who have this variant, subvariant, or that we've heard about with the CH.1.1?
+
+NATALIE THORNBURG, CDC[00:40:06]
+
+No, it seems like the symptoms are like all other Omicron-- there's really been nothing remarkable about any Omicron lineage virus thus far.
+
+QUESTION [00:40:16]
+
+So in terms of length of infectivity as well, or contagiousness too?
+
+NATALIE THORNBURG, CDC [00:40:21]
+
+Well, I would say it's probably it's probably too early to know that. But as far as any descriptive changes in symptoms, severity, nothing seems to be different thus far.
+
+...
+
+QUESTION [00:42:58]
+
+Does that mean it's going to change the advice for the public around if you're going to attend a gathering to test asymptomatically? Or would it change anything, or will it be changing anything for health care providers or patients, in terms of coming in before procedures or admit to hospital?
+
+NATALIE THORNBURG, CDC [00:43:17]
+
+Yeah, I really can't speak to those specifics, but I really think we're moving towards a direction of saying testing is really important when someone is symptomatic, or when you've had a known exposure, and really deemphasizing the need for screening tests in many in many contexts-- many, but not all contexts.
+
+QUESTION [00:43:38]
+
+Okay. So we don't know about the hospital based? You can't speak today to whether or not new admits or pre-procedure testing for asymptomatic individuals is set to change, is that correct?
+
+NATALIE THORNBURG, CDC [00:43:51]
+
+Not yet. Not yet. But I hope soon that we'll be able to share that.
+
+...
+
+NATALIE THORNBURG, CDC [00:44:27]
+
+So our best you know, our best proxy for contagiousness is a little bit artificial. It's really recovery of like culturable virus in a laboratory setting. And it's not exactly the same thing as person to person transmission, but it's our best. If we recover culturable virus, that means they are shedding live virus. 
+
+So there's no indication that healthy people with healthy immune systems shed virus, shed culturable virus, beyond day eight, nine, ten. Really the peak shedding of live virus is right around symptom onset, the first couple of days, and then it declines over those first couple of days. 
+
+And I can say-- and I'll post in the Q&A, I'll post a link to some of our older papers, that our ability to recover live virus tends to precede going negative on a rapid antigen test by a couple of days. So it's not a perfect proxy. It's okay, the rapid antigen test on the tail end of an infection, but someone really can continue to test positive on rapid antigen test a bit longer than they are shedding culturable virus. 
+
+...
+
+DR PRAGNA PATEL, CDC [01:40:35]
+
+So just to quickly summarize, COVID-19 rebound is likely a natural disease process, occurs regardless of vaccination and treatment status, and corresponds with a robust immune response. 
+
+Persons on treatment may be at higher risk for rebound, given the drug pressure that suppresses the viral RNA replication, and when it is removed, the virus could reactivate. And this has been seen with other viruses, such as HIV. 
+
+Ascertainment bias is also possible, given the fact that persons on treatment are much more closely monitored than persons that are not on treatment. 
+
+And it is possible that viral rebound occurs in persons on treatment because they are at high risk of severe disease, and may have host factors that contribute. Risk factors for rebound seem to be somewhat similar to risk factors for severe disease, but little is known currently, and more studies are needed. 
+
 ## 01/20/2023
 
 ### From the CDC's Tim Uyeki at an Emory University [webinar](https://twitter.com/TheNETEC/status/1616086586415792133)
