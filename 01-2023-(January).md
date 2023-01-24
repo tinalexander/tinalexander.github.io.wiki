@@ -2,6 +2,22 @@
 
 ## 01/24/2023
 
+### From a [webinar](https://www.nationalacademies.org/event/01-24-2023/one-health-approach-for-effective-biodefense-and-global-health-security) on One Health hosted by the National Academies
+
+CYRIL GAY, USDA [00:24:19]
+
+So one of the things that that makes this outbreak different today is that we had a phenomenon where we had a virus from wild birds that actually adapted to poultry, like chicken. So even though it's still within the avian families, those viruses in fact adapt and change genetically when they infect different birds and bird species. 
+
+And this is important, because the phenomenon that we face now is something that really never occurred before, where now this chicken-adapted high pathogen avian influenza went back and then spilled back over to wild birds, where now we have wild birds being the source of virus that are now indiscriminately the source of infection across the United States, which is a very different perspective than what we saw in 2014 to 2015. So now we have a different phenomenon. Wild birds, in this particular virus, it's even more infectious. 
+
+And one thing that I would like to leave with you is, yes, we do have vaccines and they're being discussed. But for agriculture, they haven't been used because of concern about trade. Because if we start vaccinating our poultry, and we may not be able to differentiate birds that are infected with the virus versus those that are vaccinated. And thereby, when we have to put our documents together that we submit to the World Organization for Animal Health so that we can declare that we are free of the disease, then it's much more difficult to do. And we have continued restrictions on the trade of our poultry products. 
+
+And for those that may not know, the United States is one of the biggest producers of poultry product. We produce over 9 billion chicken meat annually in the United States and export a significant amount of poultry products. 
+
+So as they let out all of this information, I'd like you to think about, you know, what would happen if suddenly this virus evolved to be a zoonotic virus. As we know, this has occurred in the past where we had these, excuse me-- these H5N1 viruses in Asia that spilled over to people, where these viruses were extremely dangerous and actually caused a high mortality rate. 
+
+Now, we've been fortunate historically in that this particular virus did not achieve effective human to human transmission. So what about what about if these events occurred? So what's the message that I'm trying to leave you here is that everyone has a concern, in all of the agencies that are working within the National Biodefense Strategy, that USDA at the moment does their job and does their very best to actually control this current outbreak so that we don't have further expansion transmission of this particular virus, and so that we can eradicate it, and so that we can mitigate the effects of this particular disease outbreak. 
+
 ### From a [meeting](https://www.hhs.gov/ash/advisory-committees/paccarb/meetings/upcoming-meetings/index.html) of the Presidential Advisory Council on Combating Antibiotic-Resistant Bacteria
 
 DR ARJUN SRINIVASAN, CDC [02:09:58]
