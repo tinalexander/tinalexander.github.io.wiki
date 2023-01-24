@@ -2,6 +2,14 @@
 
 ## 01/24/2023
 
+### From the Los Angeles County Department of Public Health on COVID deaths
+
+We are still waiting to see the proposed changes from CDC and the state. 
+We do plan to align with any changes in the federal definition of qualifying COVID deaths.
+
+Hayley
+Los Angeles County Department of Public Health
+
 ### Details on CDC reorganization from someone who attended the event
 
 * The first major change is a move away from the Community of Practice structure; going forward, the vast majority of our organizations will report into the Immediate Office of the Director (IOD), breaking down barriers across the agency and ensuring our work links together with our shared vision and goals.  
