@@ -2,6 +2,22 @@
 
 ## 01/24/2023
 
+### From a [meeting](https://www.hhs.gov/ash/advisory-committees/paccarb/meetings/upcoming-meetings/index.html) of the Presidential Advisory Council on Combating Antibiotic-Resistant Bacteria
+
+DR ARJUN SRINIVASAN, CDC [02:09:58]
+
+And I'll just build on what I think that, very briefly, the data gap I think is going to improve dramatically with the new reporting requirement for the antibiotic use and resistance data into NHSN starting in 2024. It will give us required reporting from every hospital, which will include both the isolates that are obtained on admission, as well as isolates that are obtained after the person is in-- patient is in the hospital. 
+
+So we will have a lot more information and data from about 5,000 hospitals that will be coming in, and I think that will really help. And all of that information, of course, will be accessible to state health departments as well. So we're not just going to be the ones to see it. They'll see it at the state and local levels too.
+
+...
+
+DR ARJUN SRINIVASAN, CDC [02:41:21]
+
+We have a quite a modeling team now in our division that is focused on a variety of things. They've been doing a lot of COVID modeling, but their bread and butter is AMR modeling, right? All the early CRE modeling, all of that work came out of that group. And that group has very, very strong connections to the Center for Forecasting and Analytics. So I think you will continue to see growing use of modeling in in AMR work. 
+
+CDC does have-- we have an expert group called the MInD collaborative. So we now have a funded external group of modeling experts who are focused on infectious diseases modeling, particularly AMR focused modeling. So I think there's a lot of good work that has come out of that group and that will continue to come that group.
+
 ### From a CDC NCHS spokesperson on COVID-19 death tallies
 
 NCHS is not planning to issue new guidance on counting COVID deaths … at least not with regard to those based on death certificates.  We are not aware of any changes with regard to case reporting either.
