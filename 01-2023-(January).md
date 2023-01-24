@@ -2,6 +2,28 @@
 
 ## 01/24/2023
 
+### Details on CDC reorganization from someone who attended the event
+
+* The first major change is a move away from the Community of Practice structure; going forward, the vast majority of our organizations will report into the Immediate Office of the Director (IOD), breaking down barriers across the agency and ensuring our work links together with our shared vision and goals.  
+* We are consolidating the public health infrastructure and workforce activities of Center for Center for Surveillance, Epidemiology, and Laboratory Services (CSELS) and Center for State, Tribal, Local, and Territorial Support (CSTLTS) into one, new National Center for State, Tribal, Local, and Territorial Public Health Infrastructure and Workforce. This new center will enable us to better engage with our jurisdictions and public health partners and to lead the nation in workforce development, and working together, build the public health system necessary for the future. 
+* We are creating a new Office of Health Equity, which will help us weave equity into all the work we do across CDC and improve accountability on our shared equity goals. This office will report to the IOD and include the work of OMHHE and the many other important health equity efforts that are currently active at CDC, including [CORE](https://urldefense.com/v3/__https://www.cdc.gov/healthequity/core/index.html__;!!CxwJSw!JCDr4jY_xBqL4S2HsfwYHm19OlveXG2nQEm5Cialkz4Y2LQ-Yw1l9nHVEzqAJpJrOY-cKbIycQ$). 
+* The Office of Science (OS) and Office of Laboratory Science and Safety (OLSS) will report directly to the IOD, elevating and emphasizing the importance of our scientific work. It is critical that excellence and timeliness in science cut across all our efforts and that we have agency-wide visibility and accountability for maintaining the highest standards. MMWR and Community Guide will move into OS; laboratory quality, infectious disease clinical laboratory improvement activities, and the CSELS Division of Laboratory Systems will move into OLSS. 
+* We will create the Office of Public Health Data, Surveillance, and Technology as we continue to move forward our all-of-agency Data Modernization Initiative and build the data infrastructure necessary to connect all levels of public health with the critical data needed for action. Data functions from CSELS will move into this new office.  
+* A new leadership position – the director for External Affairs – will be created in the Office of the Chief of Staff (OCS) to strengthen our relationships across government, academia, non-profits, and the business community, helping outside organizations navigate and partner with CDC. 
+* The Center for Preparedness and response (CPR) will be renamed the Office of Readiness and Response, creating a centralized office to promote accountability and excellence for all readiness and response efforts. The Center for Forecasting and Outbreak Analytics will report to the director of this new office. 
+ 
+As we realign and organize for improved operations and accountability, we will strive to ensure that our leaders are best able to support these new functions. A new, centralized leadership team of multi-disciplinary experts will reside in the IOD, serve in key lanes of work to support CDC, and provide day-to-day supervision over our organizational units, as well as manage urgent priorities.  This new leadership team includes: 
+
+* Director, CDC/ATSDR 
+* Principal Deputy Director  
+* Deputy Director for Science and Program/Chief Medical Officer 
+* Deputy Director for Policy, Communications, and Legislative Affairs/Chief Strategy Officer  
+* Deputy Director for Global Health  
+* Chief Operating Officer  
+* Chief of Staff 
+ 
+These changes will improve efficiency, speed decision-making, and strengthen the communication of scientific information to the American public, ensuring CDC’s science reaches the public in an understandable, accessible, and implementable manner as quickly as possible.
+
 ### From a [webinar](https://www.nationalacademies.org/event/01-24-2023/one-health-approach-for-effective-biodefense-and-global-health-security) on One Health hosted by the National Academies
 
 CYRIL GAY, USDA [00:24:19]
