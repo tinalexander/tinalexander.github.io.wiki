@@ -1,5 +1,13 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/24/2023
+
+### From a CDC NCHS spokesperson on COVID-19 death tallies
+
+NCHS is not planning to issue new guidance on counting COVID deaths … at least not with regard to those based on death certificates.  We are not aware of any changes with regard to case reporting either.
+
+Brian
+
 ## 01/23/2023
 
 ### From an [interview](https://boxcast.tv/view-embed/maine-calling-with-dr-nirav-d-shah-rsk1kh9yion4m6lrzssz) with Nirav Shah on "Maine Calling"
