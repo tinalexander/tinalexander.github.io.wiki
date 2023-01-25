@@ -2,6 +2,18 @@
 
 ## 01/25/2023
 
+### From a CDC [COCA call](https://emergency.cdc.gov/coca/calls/2023/callinfo_012423.asp) on testing and treatment for COVID-19
+
+DR PRAGNA PATEL, CDC [00:08:47]
+
+So because Evusheld is unlikely to be active against certain subvariants which are now circulating with a high prevalence in the U.S., the CDC is emphasizing steps that immunocompromised persons and their contacts can take to protect themselves. Next slide. 
+
+So now that we no longer have Evusheld, we want to reiterate that COVID-19 vaccination remains the most effective way to prevent SARS-CoV-2 infection, associated serious illness, hospitalization and death. In persons who are immunocompromised as well as their household members and close contacts should stay up to date with their COVID 19 vaccination, including the updated bivalent booster, when they are eligible. 
+
+Prevention measures such as wearing high quality well-fitting masks, maintaining physical distance from others, improving indoor ventilation, practicing frequent hand washing, and developing a COVID care plan should also be considered. The care plan should include prompt testing at the onset of COVID 19 symptoms and rapid access to antivirals if SARS-CoV-2 infection is detected. 
+
+CDC will be releasing an MMWR on Friday summarizing this information in more detail. 
+
 ### From a CDC media call on vaccine effectiveness MMWRs
 
 12:03:12 PM     BRENDAN JACKSON, CDC: You all know well that the Omicron variant XBB.1.5 has attracted a lot of attention in recent weeks as it grew rapidly in the U.S. and until recently, the U.S. has been the only country with a sizable presence of this variant. Lab studies have shown that neutralizing antibody titers have been lower against this variant, than against other recent variants, especially among those who received only the monovalent and not the updated COVID 19 vaccine, raising questions about how well our vaccines will work against it. 
