@@ -1,5 +1,45 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/25/2023
+
+### From a CDC media call on vaccine effectiveness MMWRs
+
+12:03:12 PM     BRENDAN JACKSON, CDC: You all know well that the Omicron variant XBB.1.5 has attracted a lot of attention in recent weeks as it grew rapidly in the U.S. and until recently, the U.S. has been the only country with a sizable presence of this variant. Lab studies have shown that neutralizing antibody titers have been lower against this variant, than against other recent variants, especially among those who received only the monovalent and not the updated COVID 19 vaccine, raising questions about how well our vaccines will work against it. 
+
+In the first MMWR, Dr. Link Gelles and others used the national pharmacy testing program for SARS-CoV-2, known as Increasing Community Access to Testing or ICATT to estimate the effectiveness of COVID 19 vaccines against illness caused by Omicron XBB compared to BA.5 related variants. That is, it's comparing XBB.1.5 and the other XBBs versus the previous variants that we were seeing before. And this, the time period was from December 1st of last year to January 13th of this year. 
+
+It's important to note that the study did not use whole genome sequencing to classify these variants since the data were not available that quickly, but instead used a sort of a quirk of PCR testing described in the second report. 
+
+So bottom line, from this first MMWR is that we did not see reduced vaccine protection against symptomatic illness for XBB and XBB.1.5 compared with those other recent BA.5 variants, quite reassuring. People who received the updated or bivalent COVID vaccines had higher levels of protection than those who received only the previous vaccines with only the monovalents. 
+
+...
+
+12:05:14 PM     BRENDAN JACKSON, CDC:  Now, in addition to the MMWRs, CDC is going to be updating our rates of COVID 19 cases and deaths by vaccination status, our web page on the COVID Data Tracker today, which will show that the updated COVID vaccine also reduces the risk of death by COVID 19 by nearly 13 fold compared to those who were unvaccinated. 
+
+In those same data, it's also going to show that people who have the updated booster, the updated vaccine, had over two fold lower rates of death compared with vaccinated people who had not received an updated vaccine. 
+
+...
+
+12:07:51 PM     RUTH LINK-GELLES, CDC:  So to answer your first question, I think for vaccine effectiveness, it's important to think of it as really a population number. It's hard to interpret it as an individual's risk because every individual is different, their immune system is different, their past history of prior infection is different. They may have underlying conditions that put them at more or less risk of COVID 19 disease. 
+
+And so for all of those reasons, I would think about it more as a population number. And so you could interpret it as, for example, that it cuts your risk of symptomatic infection in about half at the population level. 
+
+...
+
+12:18:14 PM     RUTH LINK-GELLES, CDC: So previous infection is one of those things that's a little bit hard to measure because people could have completely undiagnosed infection or could have had an at home test that was never reported. So in this study, we did ask people if they had had a previous infection, but what we found is only about a third of them reported a previous infection, which we know is an underestimate from serology data in the U.S., which shows that well over half of adults have had a previous infection. 
+
+And so because of that, we didn't feel it was appropriate to rely on that that information to adjust these estimates. If anything, that under ascertainment of previous infection probably makes the vaccine look on paper worse than it actually is. So if anything, these estimates that we're publishing are probably underestimates of how well that vaccine is protecting. But it is difficult to measure, for the reasons I mentioned.
+
+...
+
+12:20:11 PM     RUTH LINK-GELLES, CDC:  All of these data inform our understanding of how well the vaccines are working. So the neutralizing antibody data is often the first information that we have, because it can be done relatively quickly and with very few people. 
+
+So, often, the neutralizing antibody studies are looking at a dozen or a couple of dozen people for vaccine effectiveness. So looking at that real world protection, that clinical protection against real disease, we need a lot more people. So you'll see in the paper that some of the some of the analyses had thousands or even tens of thousands of people included in them. And so it just takes longer to get that information, which is why the neutralizing antibody data comes out first and then take it a step further, it takes even longer to get information on more severe disease. 
+
+So I think each of these-- each of the information, the neutralizing antibody data, the symptomatic infection data and the hospitalization data all help inform our understanding. And the neutralizing antibody data can give us a signal of why we might want to be concerned and dig more deeply. And then in in turn, the symptomatic infection data can also give us a signal to dig more deeply or reassure us. 
+
+In this case, I think the symptomatic infection data has so far been relatively reassuring that the vaccines are continuing to work, even with the signal picked up in the neutralizing antibody data. But of course, the vaccines were designed and the vaccination programs goal is really to prevent severe disease and hospitalization. So that's what we'll be looking at in the coming months.
+
 ## 01/24/2023
 
 ### From the Los Angeles County Department of Public Health on COVID deaths
