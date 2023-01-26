@@ -1,5 +1,129 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/26/2023
+
+From a [meeting](https://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-january-26-2023-meeting-announcement) of the FDA's Vaccines and Related Biological Products Advisory Committee
+
+8:54:39 AM     DAVID KASLOW, FDA: It is an honor to join the 178th meeting of VRBPAC for the first time as director of OVRR. And as Dr. Marks noted, this is a consequential meeting to determine if we've reached a point in the pandemic that allows for simplifying the use of current COVID 19 vaccines, and if it is the moment to implement a more routine approach to periodically updating the strain composition of these vaccines. 
+
+...
+
+9:00:44 AM     DAVID KASLOW, FDA: Most of the general U.S. population have been sufficiently exposed to spike protein, either to infection, vaccination or both, such that a single dose of a COVID-19 vaccine would induce or restore vaccine effectiveness. As you will see, some preliminary age based data that suggest which age groups might fit into this category. 
+
+As with the influenza immunization schedule, it is also possible that some risk based adjustments to the immunization schedule may be necessary. It could be that more than one dose is needed for high risk older adults, persons with compromised immunity, and young children who have not yet been completely immunized. 
+
+At this time, those risk based adjustments remain to be determined. Next slide.
+
+...
+
+9:20:24 AM     HEATHER SCOBIE, CDC: This is seroprevalence data reflecting categories of vaccine and infection history among U.S. adult blood donors overall on the left, and by age group on the right, for two surveys conducted in the first and second quarters of 2022. 
+
+As expected, increasing proportions of vaccine induced immunity only, in blue, and both vaccine and infection induced immunity, in green, were observed in older age groups, while higher proportions of infection induced immunity only, in yellow, were observed in younger adult age groups. 
+
+During the second quarter survey, as shown in slightly darker shades, proportions of adults with both infection vaccine and infection induced immunity increased across all age groups. I note that the most recent data presented here are for June 2022. Next slide. 
+
+...
+
+9:21:37 AM     HEATHER SCOBIE, CDC: This is pediatrics seroprevalence data from a national survey of commercial laboratory specimens by age group from March to December 2022, including new unpublished data. 
+
+On the left is infection induced seroprevalence, which was noticeably lower for children ages 6 to 11 months in light blue, and children ages 12 to 23 months in green, than in older age groups. On the right is combined seroprevalence for infection and vaccine induced immunity, which was higher overall. 
+
+However, combined seroprevalence was still lower for infants just 6 to 11 months and children ages 12 to 23 months. Next slide.  
+
+...
+
+9:27:54 AM     HEATHER SCOBIE, CDC: One, in terms of the regional variation, those graphs can be viewed by-- or charts with the maps can be viewed by week, if you're interested in regional variation, on the COVID-- CDC's COVID data tracker. 
+
+But early on, before Delta became the predominant circulating lineage, we did observe regional circulation of a few lineages, but never kind of reached predominance in the United States. An example maybe like Epsilon, which was circulating on the West Coast. But since then, what we observed is that if a variant has some sort of advantage, that it's generally taken over and swept across the country no matter where it's first detected. 
+
+And I think there's reasonable suspicion that that will probably occur with XBB.1.5 as well. So it's more or less just a matter of time, but I guess time will tell. 
+
+We're in, of course, a new era with variants, with this so-called variant soup. We don't have a great term for it, but it's a collection of BA.5 and BA.4 and BA.2 related lineages. And as I noted, they often just differ by one or two amino acids from each other, which has been one reason where we where we haven't for a while had a clear kind of winner in terms of selective advantage. 
+
+But it's seeming like, with XBB.1.5, we're at that place now.
+
+...
+
+9:30:40 AM     HEATHER SCOBIE, CDC: Home test results are definitely not incorporated into genomic surveillance at this point. There's no framework for testing those home test specimens for sequencing. 
+
+There are efforts to make like Make My Test Count, which is an effort by-- a government effort where you can report your home test results, and there are-- there's a website, and I believe you can see the results through that website. And CDC is working to make that-- those data available publicly. 
+
+I know that's either imminent or has already posted. 
+
+But that's a separate issue in terms of making those data available, as part of surveillance and validating whether they work as a surveillance measure that we can follow over time. But you're right in that in pointing out that that framework isn't included in terms of what we have currently for genomic sequencing, which is limited to swabs.
+
+...
+
+9:32:08 AM     HEATHER SCOBIE, CDC:  Well, if you're worried-- people who do home tests in general are not-- they're either before the point of care seeking or they have less severe cases, or they're doing asymptomatic screening for whatever reason because of contact. So if we were worried about catching all of those people and what's circulating among those more mild cases, I would say we have a problem. 
+
+But I guess I don't think that that's a problem that we're only focused on swabs, which are generally for people either seeking care because of more severe illness or because they need to confirm that their -- the test they ran at home is correct. 
+
+So I don't think that it's a problem that we're not catching them in genomic surveillance.
+
+...
+
+9:51:31 AM     RUTH LINK-GELLES, CDC: Additionally, we have not seen substantial evidence of waning so far, but only had stable estimates three months after receipt of the bivalent dose due to case counts and timing of vaccine authorization. 
+
+And so we'll continue to monitor potential waning throughout the spring. Next slide. 
+
+...
+
+10:16:40 AM   NICOLA KLEIN, VACCINE SAFETY DATALINK: So here is a summary of the findings of ischemic stroke following bivalent Pfizer COVID 19 mRNA booster vaccination in persons aged 65 or older. 
+
+So we have a statistical signal that has persisted for seven weeks. I will say that data from just a couple of days ago, it has attenuated substantially, and actually did not take that signal. This past week, for the first time, the rate ratio had slowly attenuated from 1.92 to 1.47. This continued to be seen until just a couple of days ago. 
+
+Additional signal investigation analysis, we found temporal clustering evaluation of a significant cluster left at 22 days after vaccination. Supplemental analyses using unboosted concurrent comparators show rate ratio of 1.07. That's not statistically significant. 
+
+In a small subset of charts reviewed, most confirmed cases had COVID induced or high dose or adjuvanted flu vaccine. Analyses evaluating a high dose or adjuvanted flu vaccine showed a rate ratio of two that was significant. A separate analysis, which are not shown here, did not detect an elevated rate ratio for stroke after (inaudible) data not shown. 
+
+And then finally, excuse me, can you go back one more? -- a supplemental analysis suggests comparison interval of 22 to 42 day rates were lower than expected. Next slide. 
+
+So there are some additional considerations to think about with these data. So there are small numbers of strokes, imprecise rate ratios, which limits analyses. We had reduced follow up time after Moderna boosters, due to distribution delays, and concomitant flu analyses were limited by small numbers. 
+
+It's difficult to interpret the temporal clustering during risk and comparison intervals. There's also possible unmeasured confounding. Results may have been influenced by confounders that vary over time. And importantly, do early adopters of bivalent booster vaccines have a greater risk of cardiovascular events? However, the same trend has not been observed for acute myocardial infarctions. And it's difficult to-- it's very challenging to assess the potential impacts of differential vaccine availability after the EUAs, there being so much more Pfizer and Moderna being available, and then the possible roles of SARS-CoV-2 infection before the booster dose.
+
+The background incidence of SARS-CoV-2 infection was rapidly changing during bivalent booster uptake and just to-- a word on analysis that we did, which excluded cases of the COVID 19 diagnosis or positive test for the prior 30 days. So that was our case definition. However, asymptomatic infections and antigen tests are not consistently documented in our EHR, which is not unique to VSD, but that is what's happened in the landscape of COVID. 
+
+However, when we did chart reviews, we did not find recent SARS-CoV-2 infection exposure evidence. Next slide.
+
+...
+
+10:20:40 AM     TOM SHIMABUKURO, CDC: So to sum up, we'll continue to monitor weekly and explore potential data related explanations for the statistical signal in VSD. We'll consider expanding chart reviews to all VSD sites, and we'll consult with other surveillance systems to better understand the possible role of concomitant high dose or adjuvanted flu vaccination with COVID 19 vaccination, and the possible decreased rate of stroke in the 3 to 6 weeks following vaccination. Next slide. 
+
+Just want to reinforce that CDC continues to recommend that everyone eligible for a COVID 19 mRNA bivalent booster or a flu vaccine get vaccinated. And CDC and FDA are engaged in epidemiologic analysis regarding co-administration of COVID 19 mRNA bivalent booster and flu vaccines.
+
+...
+
+10:27:35 AM     TOM SHIMABUKURO, CDC: And I think that fairly shortly there will be an opportunity to present these findings, in the context of a benefit risk assessment at an ACIP meeting.
+
+...
+
+10:39:12 AM     RICHARD FORSHEE, FDA: Because of the results that have been presented from the CDC and VSD analyses, we have done further exploration as to-- into other datasets, looking for information on the potential safety risk of ischemic stroke. 
+
+So far, the data that we have seen suggest the absence of a safety risk for the bivalent boosters in age 65 years and older. There have been no excess reports of stroke from VAERS. I've just reported on what we found in our CMS sequential analysis, showing no increased risk of stroke. The Veterans Affairs database has also done a preliminary run, and did not find an increase in stroke. We contacted a number of our international regulatory or regulatory agencies and various countries in Europe, as well as Israel, who have indicated no increased risk of stroke in their surveillance systems. We also contacted Pfizer and they consulted their global safety database and they did not see any increase or signal for the ischemic stroke in their systems. 
+
+In any case, because of the information that we have seen, we at FDA have launched a formal epidemiological study, and we're working on the protocol right now, to study, in particular, the concomitant administration of a high dose or adjuvanted influenza vaccines, and the COVID 19 bivalent vaccine, in order to prepare for this potential vaccine co-administration in the 2023-2024 season. 
+
+...
+
+11:17:13 AM     JOHN BEIGEL, NIH: Without a doubt. And just to bring it back, you can see at the very bottom, and I didn't highlight it and we started in March and at that time we had the BA.1. So that was how we constructed the trial. And we did add a stage four, which is wildtype BA.1 versus wildtype BA.4/5. 
+
+We're just starting to get that data and that the n that we had was really small, so we chose actually not to present that, because I think that's way too speculative at this juncture. 
+
+...
+
+11:53:33 AM     DARIN EDWARDS, MODERNA: Moderna continuously monitors four emerging variants and classifies variants based on the incorporation of immune evading mutations and on the measured growth dynamics of these emerging variants. For those that meet our pre-specified criteria, preclinical mRNA materials are prepared and key manufacturing steps are initiated as soon as possible to prepare for the possibility of vaccine update requests from health agencies. 
+
+An example of this process is our preparation for three currently circulating variants, which we began in early fall of 2022. These efforts are performed to allow for expedited delivery of new vaccines, should they be requested. 
+
+An example of the benefits of this ongoing effort was seen in Moderna's rapid development of the BA.4/5 booster vaccine. The BA.4/5 booster bivalent vaccine preparation had begun in spring 2022, based on our epidemiological monitoring and variant risk assessment efforts. Subsequent to the FDA's request for a BA.4/5 bivalent vaccine in June of 2022, pre-clinical evaluations were completed and large scale manufacturing batches were prepared. 
+
+This rapid development and evaluation enabled authorization in late August and initial vaccine supply was subsequently released. This also highlights Moderna's preparation for an annual vaccine selection process and our ability to respond quickly for an off cycle update, should an immune evading variant emerge.
+
+Moderna's ongoing monitoring and variant response effort has enabled the development and evaluation of more than 19 monovalent and bivalent vaccine compositions. In addition, through our real time monitoring efforts, we have started our development and evaluation process for three recently emerged variants: XBB.1, BQ.1.1, and BN.1. 
+
+In our preclinical evaluation of these new variant vaccines, we're not only assessing monovalent and bivalent vaccines, but also novel bivalent combinations. Those that include the original strain, and also those that do not. These novel bivalent compositions are listed.
+
 ## 01/25/2023
 
 ### From a CDC [COCA call](https://emergency.cdc.gov/coca/calls/2023/callinfo_012423.asp) on testing and treatment for COVID-19
