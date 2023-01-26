@@ -2,7 +2,7 @@
 
 ## 01/26/2023
 
-###From a [meeting](https://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-january-26-2023-meeting-announcement) of the FDA's Vaccines and Related Biological Products Advisory Committee
+### From a [meeting](https://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-january-26-2023-meeting-announcement) of the FDA's Vaccines and Related Biological Products Advisory Committee
 
 8:54:39 AM     DAVID KASLOW, FDA: It is an honor to join the 178th meeting of VRBPAC for the first time as director of OVRR. And as Dr. Marks noted, this is a consequential meeting to determine if we've reached a point in the pandemic that allows for simplifying the use of current COVID 19 vaccines, and if it is the moment to implement a more routine approach to periodically updating the strain composition of these vaccines. 
 
