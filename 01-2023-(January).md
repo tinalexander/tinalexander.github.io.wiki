@@ -1,5 +1,59 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/27/2023
+
+### From a [press briefing](https://www.youtube.com/watch?v=_66UJNa-0Lg) hosted by the FDA on new blood donor guidance
+
+10:58:52 AM     QUESTION: Just have a one quick question, so if you have had vaginal sex with a new partner, in the last three months, you are eligible to donate? But if you have had anal sex with new partner in the last three months, you are not eligible? Is that a correct interpretation of the new guidance?
+
+10:59:22 AM     PETER MARKS, FDA: That is a correct interpretation and that has to do with the risk of exchanging blood that goes with vaginal intercourse versus anal intercourse, whether it's a man or a woman. It's gender inclusive, essentially, because anal sex is associated with a higher risk of exchange of blood.
+
+...
+
+11:01:13 AM     PETER MARKS, FDA: So this is simply a matter of following the data that we have at this time, which is that we know that people who take PrEP, at least at this point with our knowledge of PrEP, that if you look at the population overall taking PrEP, there's a certain risk currently of contracting HIV. It's about 1 in 100 person years with current PrEP regimens, about 1 in 100 or 0.5 in 100 depending on which PrEP regimen. And so that's for all comers. 
+
+So until we can better sort out, who is of lower risk in that in that group taking PrEP, we need to put this this donor deferral in place for PrEP. That's not to say that we won't continue to look at this and try to refine things further. It's just that, ultimately, as we move forward, we have to maintain the current safety of the blood supply.
+
+And moving forward, as we're doing now, this may not be the final resting place of where we end up, but it allows us to move forward and to at least make a leap forward to allow some men who are not taking PrEP to donate. 
+
+And the ADVANCE study, by the way, showed that there is a significant fraction of men who have sex only with one partner who should be able to donate.
+
+...
+
+11:03:31 AM     PETER MARKS, FDA: So, there are certain things that we have to do right now, from practical perspectives. In our blood donor rooms, it gets very complicated if we have to worry about insertive and receptive anal sex. At some point, we may be able to get there, but right now, I think again this is a first step in the right direction.
+
+And I think trying to sort out the risks here, and trying to make sure that we don't increase risk by having things clear, will be challenging. This is a great first step, I think, in getting in the right direction. 
+
+...
+
+11:04:56 AM     QUESTION: Thanks for taking my question. Sort of following on the previous two questions, what is the data that prevents you from considering narrower criteria, like heterosexual couples or protected sex? Why were those things that you couldn't caveat here? 
+
+11:04:56 AM     PETER MARKS, FDA: So thanks. Great question.
+
+Unfortunately, condom use is something that is, A, less than perfect, but even when used properly, unfortunately, because of the nature of anal intercourse, the condom failure rate is about one percent-- one to two percent in some studies. And so protected intercourse is, at least at this point in time, from what we have in terms of data, it does not meet the standards for what will help us feel comfortable that we're preventing the risk of transmission. So that's the issue there. 
+
+We've tried to look at the various permutations of what we could do, and that's what the ADVANCE study did, and at this point the simplest thing that we could implement, which has been implemented in Canada and the United Kingdom, so this policy now is fully consistent with the deferrals in Canada and England. In England and in Canada, I think the deferral for PrEP use is a month longer, or four months, but regardless, we're very consistent now with other countries who have moved forward and advanced their policies.
+
+...
+
+11:11:44 AM     PETER MARKS, FDA: Thanks so much for that question. So, there is obviously, once these are draft recommendations, once they go final, they will need to be implemented in the donor history questionnaire, which in many places is an electronic questionnaire. 
+
+So we are hoping, as we go through this comment period, to work with the blood collectors to get them primed to start making the modifications necessary to move to this individual risk assessment. And we've already started that outreach and we've had very good receptivity. 
+
+I think the the blood collectors, the major blood collectors, many of them were involved in the ADVANCE study, and so they are ready and waiting to start to be ready to make these changes. 
+
+I would not anticipate the same type of delay that we saw after our change from the indefinite to the 12 months deferral, which took some time in some cases with this change. I hope there is a very minimal, if any, delay from when the guidance goes final to when people are able to donate.
+
+...
+
+11:14:01 AM     PETER MARKS, FDA: So I'd like this-- I'd like it to send the message that we are moving now to an inclusive policy for blood donation that is as inclusive as it can be. That we will continue to work to try to make sure that we have policies that allow everyone who wants to donate blood to be able to donate blood, within what the science allows, to make sure that the blood supply remains safe. 
+
+And so I think this is a really a significant step forward. It puts us in line with the other countries in the world that have moved to the most inclusive policies that could be supported by the available science.
+
+...
+
+11:14:55 AM     ROBERT CALIFF, FDA: And I'd just add that donating blood is one of several really important symbolic methods of demonstrating one's caring for other people. So we want to make that available to everyone possible, in the context of a safe blood supply, since as we all know, blood is life-saving and essential and almost all of us will need blood products at one time or another as we go through life.
+
 ## 01/26/2023
 
 ### From a [meeting](https://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-january-26-2023-meeting-announcement) of the FDA's Vaccines and Related Biological Products Advisory Committee
