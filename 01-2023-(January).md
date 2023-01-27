@@ -420,7 +420,7 @@ So we will have a lot more information and data from about 5,000 hospitals that 
 
 DR ARJUN SRINIVASAN, CDC [02:41:21]
 
-We have a quite a modeling team now in our division that is focused on a variety of things. They've been doing a lot of COVID modeling, but their bread and butter is AMR modeling, right? All the early CRE modeling, all of that work came out of that group. And that group has very, very strong connections to the Center for Forecasting and Analytics. So I think you will continue to see growing use of modeling in in AMR work. 
+We have a quite a modeling team now in our division that is focused on a variety of things. They've been doing a lot of COVID modeling, but their bread and butter is AMR modeling, right? All the early CRE modeling, all of that work came out of that group. And that group has very, very strong connections to the Center for Forecasting and Analytics. So I think you will continue to see growing use of modeling in AMR work. 
 
 CDC does have-- we have an expert group called the MInD collaborative. So we now have a funded external group of modeling experts who are focused on infectious diseases modeling, particularly AMR focused modeling. So I think there's a lot of good work that has come out of that group and that will continue to come that group.
 
