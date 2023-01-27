@@ -74,7 +74,7 @@ So we have a statistical signal that has persisted for seven weeks. I will say t
 
 Additional signal investigation analysis, we found temporal clustering evaluation of a significant cluster left at 22 days after vaccination. Supplemental analyses using unboosted concurrent comparators show rate ratio of 1.07. That's not statistically significant. 
 
-In a small subset of charts reviewed, most confirmed cases had COVID induced or high dose or adjuvanted flu vaccine. Analyses evaluating a high dose or adjuvanted flu vaccine showed a rate ratio of two that was significant. A separate analysis, which are not shown here, did not detect an elevated rate ratio for stroke after (inaudible) data not shown. 
+In a small subset of charts reviewed, most confirmed cases had coadministered high dose or adjuvanted flu vaccine. Analyses evaluating a high dose or adjuvanted flu vaccine showed a rate ratio of two that was significant. A separate analysis, which are not shown here, did not detect an elevated rate ratio for stroke after (inaudible) data not shown. 
 
 And then finally, excuse me, can you go back one more? -- a supplemental analysis suggests comparison interval of 22 to 42 day rates were lower than expected. Next slide. 
 
