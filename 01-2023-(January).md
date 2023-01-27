@@ -124,6 +124,190 @@ Moderna's ongoing monitoring and variant response effort has enabled the develop
 
 In our preclinical evaluation of these new variant vaccines, we're not only assessing monovalent and bivalent vaccines, but also novel bivalent combinations. Those that include the original strain, and also those that do not. These novel bivalent compositions are listed.
 
+...
+
+12:02:03 PM     RITUPARNA DAS, MODERNA: Yes, and I can-- we can bring up the slide for the the immunogenicity of the monovalent BA.1 vaccine arm as well as the bivalent arm. And this is all in the preprint that was posted yesterday. But you see the-- so on the-- on the left part of the slide is the monovalent, the purple is that BA.1 only. And on the right side of the slide is the BA.1 bivalent, and you see those geometric mean titer ratios on the bottom. And so they each have an individual-- they are each randomized to their respective original vaccine. 
+
+And so you see the geometric mean titer ratios on the bottom are very similar, 1.7 and 1.5. But if you look at the-- well, yes, here we go. But if you look at the original strain data here, the responses to the ancestral strain, you do see that there seems to be some benefit for the bivalent vaccine there. The geometric mean ratio is 0.8 versus 1.0. 
+
+Now, whether this-- in our other studies, we have shown that using a bivalent, you can perhaps diversify the immune response that you get in order to kind of try to prepare or be closer to the ongoing evolution. And perhaps this gets at that benefit for the bivalent.
+
+...
+
+12:28:09 PM     KENA SWANSON, PFIZER: For the second question on two versus three doses, so the ongoing pediatric study evaluating the primary series is evaluating what-- we will have data generated after the second dose, as well as three doses of the bivalent vaccine. 
+
+And knowing that as the variants change, it's a moving target, and the current dose level for the original vaccine in the pediatric population is three micrograms, but we also want to understand as you're changing these vaccines, do they perform the same way? 
+
+So there is also a dose ranging component within that primary series portion of the pediatric study.
+
+HAYLEY GANS, VRBPAC: And it includes higher doses?
+
+KENA SWANSON, PFIZER: Yes.
+
+...
+
+12:30:41 PM     BILL FALSTITCH, PFIZER: On the first question, could the 100 day timeline be similar if we had, let's say, more than two components to the vaccine? Yes, it could be. We have the production capability to enable that, in a similar roughly 100 day timeline. 
+
+And then as to the second portion of the question, if the U.S. makes a decision in June, would that bind the world to a similar decision? (crosstalk) answer is not not necessarily, so as Dr. Swanson mentioned, this past year we we delivered BA.4/5 bivalent to the U.S., we delivered (crosstalk) a BA.1 bivalent elsewhere in the world. It was on separate decision cycles, and we were able to manage that with no concerns and fulfill all the global demand. So we could be flexible like that again if we needed to. 
+
+...
+
+1:02:04 PM     BRUCE GELLIN, VRBPAC: Just to clarify about the timing of production, you are asking for end of first quarter decision for a six month production, is that right?
+
+FILIP DUBOVSKY, NOVAVAX: That's right. I think very much like you see with other complex biologicals, that's the time frame that required for us to bring adequate vaccine to the market. 
+
+Now, a couple of points. I'd also ask for the ability to antigenically match strain, and that could certainly accelerate our time frame. And then just like the other sponsors, we make these things all the time, and if something new comes up, crops up, we start manufacturing. 
+
+So depending on how far we are along that manufacturing process, that time frame could be shortened. But if you give us a strain we haven't worked on, it is a six month time period from providing that sequence to delivering product.
+
+...
+
+2:47:55 PM     JERRY WEIR, FDA:  Now, there were several reasons why in June we did not consider and we collectively, the FDA and the VRBPAC, did not consider the recommendation for a bivalent vaccine for the primary series. One reason was, of course, there was very little data to help us decide whether it was applicable for a primary series. There was nothing at the time that we-- that we could turn to. 
+
+There was also some data at that time that made us wonder whether-- that was in the literature that suggested that Omicron might not be as immunogenic as earlier strains, and therefore not lead to as good of a cross-reactive antibody response as earlier strains. 
+
+Now we know a lot more, and it turns out that's probably not that important because that crossreactivity to earlier strains, well those earlier strains simply don't exist. And it doesn't seem to hold true for later derivatives of Omicron. 
+
+And finally, there was probably a consensus to move conservatively at that time in June, and the WHO had not recommend it changing the primary series. And I think the committee felt more comfortable taking a conservative approach and making the recommendation only for booster strains. 
+
+But we know a lot more now, as I've already said, right now, we've we've evaluated these booster vaccines containing these bivalent vaccines, and the available immunogenicity and effective date effectiveness data support the use of these COVID 19 vaccines, bivalent vaccines, for booster vaccination. I think the data is pretty clear. 
+
+We also have now recent preclinical and clinical data that indicate the use of bivalent vaccines will improve the antibody responses against Omicron variants when used in either naive animals or as a primary series vaccine in young children, respectively. 
+
+I've listed the first two references, listed are preclinical studies from Moderna and Pfizer, BA.4 and BA.5 bivalent vaccines in naive animals. These have been come out in print in the last few months. And then you heard earlier today Moderna's data for a study of a bivalent vaccine containing a BA.1 component when used as primary series of vaccine in young children. 
+
+So I think the data is pretty reassuring and support this alignment of a primary series and booster vaccine composition. 
+
+...
+
+2:52:28 PM     JERRY WEIR, FDA: We recognize that additional data needed to pursue a simplified periodic vaccination strategy may be needed. It may include a better understanding of age based rates of virus exposure and vaccination and identification of risk groups that would benefit from an alternate immunization strategy. 
+
+One example of a proposed simplification of vaccination strategy is shown in this slide, and we can use this as a starting point for discussion, which we will get to in a few minutes. 
+
+...
+
+2:54:57 PM     JERRY WEIR, FDA:  A tentative framework for addressing future COVID 19 vaccine strain composition was proposed back in April. The committee had a vigorous discussion about this. 
+
+Since that time, and since our June meeting, manufacturers have requested additional details and clarity about the process for updating the strain composition of COVID 19 vaccines. 
+
+Specifically, they have asked about timing, process, and methodology for making a strain composition recommendation, and the data package needed for manufacturers for authorization or licensure.
+
+...
+
+2:56:31 PM     JERRY WEIR, FDA: We threw this out as a placeholder, as a possibility for sometime in the late spring. The goal of that meeting, of course, would be to review the current situation, to reassess where we are with current vaccines, how well they're covering, how well they're doing, and decide if improvement is needed at all for benefit of the object. 
+
+Of course, before anyone says anything, the goal is not to chase variants. None of us think that's that realistic. But I think our experience so far with the bivalent vaccines that we have do indicate that we can continue to make improvements to the vaccine. And that would be the goal of these meetings is to get together, ask ourselves can we make improvement and decide what is feasible? 
+
+Of course, the emergence of a more pathogenic escape virus in the context of a public health emergency would prompt an ad hoc meeting of the VRBPAC. We have done that previously for influenza, for example, in the 2009 pandemic, if that were to happen again, I think we've shown that we can be flexible and we would be prepared to respond as needed if something like that happened. 
+
+...
+
+3:06:28 PM     JERRY WEIR, FDA: I can give you an opinion, but that's all. First of all, I think this is exactly the sort of thing that we would discuss at the next VRBPAC where we talk about a strain composition. 
+
+I think it would be a debate worth having. In fact, it'll probably be needed. We will need to have it of whether we should continue something like a bivalent vaccine containing a strain that hasn't existed in three years, versus trying to tailor it more. I don't know the answer. 
+
+My gut feeling, which-- I mean, my gut doesn't produce the data, but my gut feeling is that a monovalent would have been a little better now than the bivalent, but I think there were reasons why we chose the bivalent, which were pretty good at the time.
+
+But to answer the real question, where are we headed? I don't know. 
+
+I think we evaluate the data, what we have at the time, we feel like we need to make a new recommendation, and we make the best choice that we can. If that's a bivalent, maybe that's what we do. If it's a monovalent, that's what we do. But I think we just follow the data we have.
+
+...
+
+3:09:32 PM     ARCHANA CHATTERJEE, VRBPAC: So the first one is actually pretty simple, which is, Dr. Weir you talked about the different manufacturers and the timelines and all of that, and them updating the vaccines. What if a manufacturer decided not to update its vaccine? Would the FDA then withdraw the EUA or licensure of that particular product that they were using, or has that-- is that not a topic that has been discussed so far?
+
+3:10:12 PM     JERRY WEIR, FDA: Oh, it's probably not a topic that I can give you a definitive answer on today. It's not one that we haven't thought about. I-- we would have to have a serious internal discussion about how to approach that. 
+
+...
+
+3:35:43 PM     PETER MARKS, FDA: We're starting to see some seasonality, as was just now noted by Dr. Jones, and I think we also see the potential advantages to the winter seasonality with a fall campaign, because when do we have to worry about the worst overwhelming of the hospitals? It will be when we have influenza, RSV, and potentially COVID at the same time. 
+
+And the advantage of this also is that, if we can see influenza vaccine and the COVID 19 vaccines occurring at the same visit, again, it facilitates a vaccination program that may lead to more people getting vaccinated and being protected and reducing the amount of disease we see. 
+
+So I think that the overall-- this seems like a reasonable way to go. 
+
+...
+
+3:36:47 PM     PETER MARKS, FDA: We're very much of the mind that we would like to work with our global partners, including WHO and other regulatory agencies, to make sure we're well coordinated here. It's just a matter that not every regulatory agency and WHO are not perhaps at the same place right at this very moment. 
+
+But ultimately, we totally understand the need to have global surveillance cover-- global coverage of these variants, and ultimately good coordination with all of our partners.
+
+...
+
+3:37:41 PM     JERRY WEIR, FDA: One thing I will add is that the WHO does have a group that monitors variants and at least occasionally makes recommendations. They don't have a set schedule for when they do this. 
+ 
+About six months ago, they did invite us to join that. And I think that-- and we enthusiastically accepted, although it's still in the works to for it to happen. But we will clearly participate in that if we can work it out. 
+
+You're right, though, that unlike flu, the global distribution of variants is more variable. And that's one reason I mentioned in my slides, I like that website that's called co-variants because you can click on every country and you can actually see in real time how this differs. 
+
+So going forward, it is still challenging. Variants don't sweep across the world quite uniform like they do like they seem to with influenza. But yes, we'll continue to work with our partners throughout the world as best we can.
+
+ But our primary responsibility is what's best for the U.S. market, and that's where our focus will be.
+
+...
+
+3:47:44 PM     AMANDA COHN, CDC: I have one question for the companies specifically. I was wondering if you guys could talk a little bit more about immunization in very young children, and if you guys are planning or thinking about doing anything like different schedules and different lengths between doses to align more, in the long term, with our routine immunization schedule? Or if it would be an advantage of having some spacing-- some better spacing between the doses to allow for better T Cell responses. 
+
+3:48:09 PM     RITUPARNA DAS, MODERNA: Yes, maybe I'll take it first. So we do have a study called BabyCOVE. It is going to be-- it started enrolling and we're dose ranging right now. It's in infants 3 to 5 months of age. And we are using that eight week interval to try to align with a kind of a routine pediatric vaccinations schedule. And so we're we're going to select a dose and then we'll get into the placebo controlled part of the study.
+
+3:48:47 PM     KENA SWANSON, PFIZER:  So we are also evaluating in children six months to less than five years of age, both the current dose regimen for the three microgram bivalent vaccine, but also extended intervals. You know, we started in-- at the early days of the pandemic with that original schedule. So we're further studying the longer intervals to see if there's any impact on the immunity as well.
+
+...
+
+3:58:52 PM     MARK SAWYER, VRBPAC: Whether the 100 day timeline projected from RNA, from strain selection to product delivery would hold up, if we need single dose vials?
+
+4:00:20 PM     RITUPARNA DAS, MODERNA: Sure I can take it first from Moderna. We certainly hear you. And we are moving towards single dose vials and prefilled syringes just to facilitate just that. And we do think we can achieve that in the timeline outlined.
+
+4:00:40 PM     KENA SWANSON, PFIZER: Maybe I'll take it next. So Dr. Swanson here. So similarly, we'll be transitioning from the multi-dose vial to the single dose vial going forward, and can support that with the future vaccine updates.
+
+4:00:52 PM     FILIP DUBOVSKY, NOVAVAX: It's a similar situation. We're heading to a unit dose vial, and we're aiming to get to a pre-filled syringe shortly after that.
+
+...
+
+4:03:04 PM     JERRY WEIR, FDA: One of the reasons we asked the manufacturers to come to this meeting was to tell us how much time they need. So actually, I heard something today that I hadn't heard before today, and that was exactly how much time a protein based manufacturer would need. 
+
+We may have to go back and rethink this as far as the timing. As I said earlier, I put this out there as a placeholder. We would say-- we had an n of one this past year. We did it in June. It seemed to work okay. 
+
+But I think, Dr. McInnes, we're all just going to have to maintain flexibility. You're right. There's not-- there's not a good-- there's not a good pattern yet. There's this-- there's this pattern. And I think we'll just do that. We will look at this and we'll try to be flexible. We'll try to work with manufacturers to keep and get as many manufacturers on the market as we can, because you and I have been through flu for I don't know how many years. 
+
+I mean, having options is important and you never know which one you're going to need. So we'll continue to do this. I think, you know, we'll be flexible and we'll work with them as best we can.
+
+...
+
+4:22:41 PM     MELINDA WHARTON, CDC: I am supportive of this question. 
+
+I do think there are some data gaps that it will be good to get more information on. I'm glad that there's more information expected about optimal dosage for children. And there are some questions about different dosages for, say, the primary series and booster for the Moderna vaccine for adults. 
+
+There's some-- there's some unanswered questions and some things to work out. But I think this is absolutely the right thing to do for the program. It will make things simpler. And I know how we ended up this way, but I think this is a good decision to make and I'm supportive of it.
+
+...
+
+4:54:01 PM     PETER MARKS, FDA: I just wanted to make a correction here. We meant-- we don't mean to limit you to thinking about a two dose series. We wanted to just note that a multiple dose series, as an example, it could be two doses, but that some might have questions about whether it would be more than that, and that in those with compromised immune-- I think the main major issue is the concept was if you had documented COVID 19 or if you've been vaccinated previously, you would just need one dose versus others who might have multiple doses.
+
+...
+
+5:07:07 PM     PETER MARKS, FDA: We hear that loud and clear. And in fact, part of the idea of harmonizing things here is to hopefully engage other sponsors to come in and have a variety of different platforms that might be able to be used. 
+
+And we also are obviously looking forward to seeing potential platforms come in that might be improvements on the current generation of vaccines.
+
+...
+
+5:10:34 PM     ERIC RUBIN, VRBPAC: I'm also going to be supportive, as Dr. Chatterjee is, we don't know what's going to happen. 
+
+I think there is evidence that we've seen that there is at least a slight advantage for the Omicron, the better matched Omicron strains that we're using now, our antigens that we're using now, and it may be a bigger bang for the buck as these variants become more and more distant, which is certainly what's going on right now with the XBB strains and the other BA.2s. 
+
+I think we want to do it and we're not going to know how often to do it. I think it's quite reasonable to think about another one for the fall. I think that's a very good idea. And there is a limit to how often we can change. But I think that for step one, that would be okay. It's hard to say that it's going to be annual at this point.
+
+...
+
+5:25:42 PM     STANLEY PERLMAN, VRBPAC: So I think there's a general agreement that updating the vaccine composition is good and that whether it comes to being once a year or how it actually pans out, that we need to have as much information as we can. So we need to have information about how the vaccine is working, epidemiology of the vaccine. We need to keep learning about efficacy, as I just said. 
+
+I think we as we said in the first discussion point, we need to have more information still about T cell and B cell and non neutralizing antibody responses so that we can really understand what we're doing and the combination of different strategies, whether it be protein based or mucosal based. 
+
+I was also something to consider, probably not for the fall of 2023, but maybe-- maybe for the mixing of the RNA and protein vaccine to something we will need to address then or should address there. 
+
+So I think that that's most of what I would cover. I don't know if anyone wants to add anything to that. So if not.
+
 ## 01/25/2023
 
 ### From a CDC [COCA call](https://emergency.cdc.gov/coca/calls/2023/callinfo_012423.asp) on testing and treatment for COVID-19
