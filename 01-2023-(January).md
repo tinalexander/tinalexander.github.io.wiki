@@ -4,6 +4,18 @@
 
 ### From the director's remarks at a [meeting](https://www.niaid.nih.gov/about/niaid-council-agenda) of the NIAID council 
 
+DR. HUGH AUCHINCLOSS, NIH [00:00:14]
+
+We're meeting virtually today as we plan to do every January council, regardless of COVID status. I would be very pleased if, when it comes to May, if a new permanent director could make the decision then about whether we meet in person. 
+
+...
+
+DR. HUGH AUCHINCLOSS, NIH[00:05:52]
+
+Now you should know that there is a global search underway to find a replacement for Dr. Fauci as the institute director. The announcement went out on November 16th. The closing date was theoretically January 17th, but in fact, applications will be accepted until the position is filled. But January 17th was the time at which the search committee can begin reviewing the applications and is beginning to do interviews. So the process is underway. 
+
+...
+
 DR. HUGH AUCHINCLOSS, NIH [00:09:03]
 
 Now, I mentioned Greg Folkers earlier, and this is a picture of him. As I say, he worked directly for Dr. Fauci for 25 years. And Laurie Doepel also was in federal service for over 30 years and is a gifted editor and writer who has been working with Dr. Fauci for many years now on the scripts of many of his remarks and some of his papers. 
