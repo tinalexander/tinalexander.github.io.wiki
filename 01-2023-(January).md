@@ -1,5 +1,33 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/30/2023
+
+### From the director's remarks at a [meeting](https://www.niaid.nih.gov/about/niaid-council-agenda) of the NIAID council 
+
+DR. HUGH AUCHINCLOSS, NIH [00:09:03]
+
+Now, I mentioned Greg Folkers earlier, and this is a picture of him. As I say, he worked directly for Dr. Fauci for 25 years. And Laurie Doepel also was in federal service for over 30 years and is a gifted editor and writer who has been working with Dr. Fauci for many years now on the scripts of many of his remarks and some of his papers. 
+
+The two of them have both agreed to come back as contractors, partly working for NIAID, but probably spending more of their time actually working still for Dr. Fauci in his private capacity. 
+
+...
+
+DR. HUGH AUCHINCLOSS, NIH [00:31:26]
+
+So clearly there need to be innovative approaches to induce broad durable protection against coronaviruses, not only those we know, but we don't know yet, which leads to our effort to develop next generation vaccines. 
+
+Our first main effort is to develop a pan coronavirus vaccine. And in 2021, we actually went ahead and awarded seven awards to centers to develop a pan coronavirus vaccine. And at least one of those centers we expect to begin clinical trials in the very near future. 
+
+The other area of major interest is mucosal vaccines, with the aim of preventing infection, not just severe disease, so that we can block the transmission of this virus that seems so transmissible. This is not necessarily going to be as easy. 
+
+...
+
+DR. HUGH AUCHINCLOSS, NIH [00:33:43]
+
+There are candidate mucosal vaccines that are moving towards clinical trials, some of-- all of which, I believe, have been supported in part by NIAID. This one from St Louis and this one from our own intramural program. 
+
+But we have worked hard to stress to the funding agencies downtown that this is not going to be a repeat of Operation Warp Speed, where we have success in a less than one year time. This is a longer term effort that we are undertaking. 
+
 ## 01/27/2023
 
 ### From a [press briefing](https://www.youtube.com/watch?v=_66UJNa-0Lg) hosted by the FDA on new blood donor guidance
