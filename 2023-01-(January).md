@@ -1,5 +1,47 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 01/31/2023
+
+### From a Pfizer [earnings call](https://investors.pfizer.com/Investors/Events--Presentations/event-details/2023/Pfizer-Quarterly-Corporate-Performance--Fourth-Quarter-2022-2023-nJDGrlED8j/default.aspx) for investors
+
+MIKAEL DOLSTEN, PFIZER [00:43:24]
+
+I think it actually offers an opportunity when you have the breadth to have a pipeline with different platforms. We think that the COVID flu, which contains six components, and we have made a real good progress in enrolling the study and will start to share our data in the near future, but by itself, of course, a fast track forward pending data, but for the use of a potential triple vaccine, rather than adding up more and more mRNA with the current technology, that we have seen can lead to reactogenicity limitation and less tolerability, we think this flexibility to add on a protein may give you the perfect balance between efficacy and tolerability.
+
+ALBERT BOURLA, PFIZER [00:44:15]
+
+Thank you, Mikael. And also, as you know, we are mastering multiple technologies in vaccines, so we are using fit for purpose here. Every time we feel that the technology appropriate for the problem we're trying to solve, we apply this technology. Flu and COVID, they are speed is of essence, because there are variants that are coming. So mRNA is ideal position to address this challenge. With RSV, the virus is not changing that often. So a protein approach that has a premium tolerability profile, almost like placebo was when we saw the data, the responses of the vaccine arm compared to the placebo arm were very difficult to separate with very, very high efficacy, in our case. I think it's the best way to move forward. It has the benefit of having multiple approaches and multiple technologies.
+
+...
+
+ALBERT BOURLA, PFIZER [01:21:39] 
+
+If there is an end of emergency, we don't think that will have any impact on current EUAs. It will have an impact on issuing new EUAs. But I don't think that anything changes in the way that, emergency or not, whether inventories will be managed or the access that patients will have in any of these treatments.
+
+...
+
+QUESTION [01:24:02]
+
+And then just on the flu COVID combo, if we assume you have positive flu phase three data in the second half of the year, positive phase one, combo data in the first half, would you expect to move a combo into phase three? Or is there a possibility you will not need a a full phase three combo study to proceed to filing an approval? 
+
+...
+
+MIKAEL DOLSTEN, PFIZER [01:25:08]
+
+We expect that you need a phase three that is based on immunogenicity and safety, and not a large long trial based on events. So we think we can complete that fast. And if anyone can do it first, it's we. So that's very high on our list. Currently pending data to move with lightspeed in.
+
+...
+
+QUESTION [01:26:11]
+
+Following commercial approval, the withdrawal of the EUA, will pharmacist's prescribing remain intact? 
+
+...
+
+ALBERT BOURLA, PFIZER [01:26:50]
+
+And the first one is, I don't know, on the-- if the the pharmacists will-- it's very unlikely, I think, but I don't know. We don't have it in our assumptions right now. 
+
 ## 01/30/2023
 
 ### From the director's remarks at a [meeting](https://www.niaid.nih.gov/about/niaid-council-agenda) of the NIAID council 
