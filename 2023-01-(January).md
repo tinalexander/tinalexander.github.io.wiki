@@ -2,6 +2,39 @@
 
 ## 01/31/2023
 
+### From a FDA [press briefing](https://www.youtube.com/watch?v=tpbjQ1NUfRE) on changes to the human foods program
+
+1:14:08 PM     JANET WOODCOCK, FDA: Now we've already started taking the necessary steps to move this proposal forward. I'm spearheading an implementation and change management group that's focused on developing detailed plans to ensure the successful execution of this program. We look forward to sharing further details next month, and in the future, on our progress as we initiate this agency's proposals in close coordination with internal and external stakeholders, while also ensuring we meet our labor obligations. 
+
+...
+
+1:17:32 PM     ROBERT CALIFF, FDA: Well, we're really working on that now, and we don't have anything new to say today. But you're well aware, I think, probably based on your question, that we've got new authorities on cosmetics, which we had sought for a long time to help that industry produce the highest quality product. And so now we have to figure out exactly where in the system it will fit. 
+
+I still love Dr. Woodcock's quote from one of the discussions we were having yesterday. I think 100% of people do agree that cosmetics are not food. So we need to find the right home and we're working on it under the guidance of our new chief science officer, Dr. Bumpus, who just joined us from Hopkins. Dietary supplements is a whole different kettle of fish that we can discuss at a later time, but I assure you will be working on that.
+
+...
+
+1:22:06 PM     QUESTION: I'm wondering if any of the proposed plans and restructuring include the reassignment or firing of anyone who was involved in the FDA breakdowns around infant formula. And if not, I'm just wondering if we should expect in the coming months, anyone to be either reassigned or fired.
+
+1:22:37 PM     ROBERT CALIFF, FDA: I'm surprised by the way that question was asked, but I guess you have the right to ask it. We are-- in the reconfiguration that we're doing, no one's going to lose a job because there's a lot more work to do than the number of people that we have. We've already made changes in leadership, as you know, as things evolve in a program. But the short answer is no one's going to be reassigned or fired because of the infant formula situation. 
+
+1:23:20 PM     JANET WOODCOCK, FDA: We issued a complete report on that. And that was a systems problem, not an individual problem. And so the system fixes that we are putting in place, both the information technology support as well as many of the changes, will address all the different issues from consumer complaints. We do not have, right now, a front end for consumers, a single front end to come through. We are addressing that and so forth all down the line. So-- but I wouldn't say-- we are not considering, after we looked into that carefully, an individual failure. This was a failure of the systems that we had, to the extent there was a failure, to provide the information to the right people at the right time.
+
+1:24:17 PM     ROBERT CALIFF, FDA: And I would just-- one last comment on this, where there could have been better performance, that's reflected in the performance evaluation system, that employee-- and of course, that's confidential information between supervisors and employees. 
+
+...
+
+1:27:01 PM     ROBERT CALIFF, FDA: One press article quoted me as saying, what I did say, which is that we are looking for a barking cat here. We're looking for an unusual person who can really deal with the complexity of the foods enterprise spanning all the way from human nutrition to infant formula all the way up to bacteria and safety on the farm and everything in between. This person is also going to need to be a leader because change is hard in any circumstance and we have a lot of great people, but there'll be a lot of work to make the changes, and this person will have to have a feel for the operational issues that are involved. 
+
+But I can already tell you, as you might imagine, I've been talking with a lot of people over the last three months, and there are highly qualified people who would be interested in the job. And if you know of anybody, let us know. Jobs will be open very shortly, including other executive jobs in the system. 
+
+...
+
+1:34:40 PM     JANET WOODCOCK, FDA: Well, efficiencies, for example-- and we're going to do these changes across the board, not just with the foods program, vis a vis ORA. The particular difference in, for ORA and foods, is in the state partnership area. But as far as inspections and investigations and so on, this will be across the board with all the programs. For the last year, for example, we've transitioned-- we're building a workflow management system that will join the centers for the first time in ORA so that they'll be calling, ordering inspections, carrying out the inspections, and then eventually dealing with the back end of the inspections, potential compliance actions and so forth, on the same platform. Right now, they're siloed. And so there's like 11 different ways that centers can order inspections to ORA through SharePoint or emails and so forth, Excel spreadsheets. So we are modernizing that infrastructure. 
+
+And at the same time then, we will change the business rules about how that all works, how the planning for inspection goes, how the compliance function is carried out, but it'll be brought together by IT that join those, all those programs. So that's one example. We're also building a centralized inventory of all establishments, pulling together all the different inventories that reside all over the agency, and making it a single source of truth. Here's a facility, it makes these products owned by this company, which has these other establishments and so on. So we're trying to build a modern system that will bring everyone together. So that's just one example. But yes, it will go across all the different programs. So the ORA is dealing with a unified system of interaction with its customers.
+
+
 ### From a Pfizer [earnings call](https://investors.pfizer.com/Investors/Events--Presentations/event-details/2023/Pfizer-Quarterly-Corporate-Performance--Fourth-Quarter-2022-2023-nJDGrlED8j/default.aspx) for investors
 
 MIKAEL DOLSTEN, PFIZER [00:43:24]
