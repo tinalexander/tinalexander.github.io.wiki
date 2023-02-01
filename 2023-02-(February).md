@@ -2,6 +2,16 @@
 
 ## 02/01/2023
 
+### From a [meeting](https://www.ninds.nih.gov/news-events/events/national-advisory-council-nandsc-meeting-february-2023) of the National Advisory Neurological Disorders and Stroke Council
+
+WALTER KOROSHETZ, NINDS [00:31:20] 
+
+I want to talk a little bit about a problem that occurred at the neuroscience research center. As those who may know, it's fantastic institute here on the NIH campus, home for 85 laboratories, 800 scientists, all in this-- in these buildings that cross-collaboration. But just before Christmas, we had two catastrophic floods. 
+
+These are just some of the horrible pictures, the water came pouring down from the really the roof of the building and top areas of the building and flooded all the laboratories below, causing really catastrophic damage to supplies, equipment. The labs that were badly affected are still not open. 
+
+A lot of work going on in terms of remediation of the flood damage and then developing a sense of the equipment and supply damages that NINDS will have to reimburse. 18 of the labs that were damaged were NINDS labs.
+
 ### From a Pfizer executive at a FDA VRBPAC meeting [last month](https://youtu.be/ZjULNuSYfd0?t=13875)
 
 KENA SWANSON, PFIZER [03:51:14]
