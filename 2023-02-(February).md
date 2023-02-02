@@ -2,6 +2,10 @@
 
 ## 02/02/2023
 
+### From Venkatesh Global Pharma (venkatesh@global-pharma.com)
+
+Global Pharma is fully cooperating with US Federal authorities, and is continuing to investigate this matter, but thus far we have not determined whether our manufacturing facility is the source of the contamination. Nevertheless, out of an abundance of caution, we are recalling the products at issue
+
 ### From ASPR's weekly tally of Paxlovid courses administered
 
 Date | Cumulative | Increase | % Change
