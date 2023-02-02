@@ -2,6 +2,12 @@
 
 ## 02/02/2023
 
+### From a CDC spokesperson about the outbreak linked to EzriCare's product
+
+Eye drops were obtained through Amazon and Walmart; some patients received eye drops while inpatient or during outpatient care visits.
+<br>CDC is now aware that at least 5 of the 11 patients with eye infection had vision loss.
+<br>Martha Sharan
+
 ### From a monthly [ZOHU call](https://www.cdc.gov/onehealth/zohu/2023/february.html) by the CDC
 
 NICOLE NEMETH, UNIVERSITY OF GEORGIA [00:21:05]
