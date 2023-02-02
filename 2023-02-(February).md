@@ -2,6 +2,18 @@
 
 ## 02/02/2023
 
+### From ASPR's weekly tally of Paxlovid courses administered
+
+Date | Cumulative | Increase | Percent Change
+-- | -- | -- | --
+[29-Jan-23](https://web.archive.org/web/20230202172407/https://aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 7,819,232 | 211,302 | 80%
+[22-Jan-23](https://web.archive.org/web/20230127135604/https://aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 7,607,930 | 117,419 | -34%
+[15-Jan-23](https://web.archive.org/web/20230119171936/https://aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 7,490,511 | 178,547 | -18%
+[8-Jan-23](https://web.archive.org/web/20230112131705/https://aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 7,311,964 | 217,363 | -12%
+[1-Jan-23](https://web.archive.org/web/20230105143901/https://aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 7,094,601 | 246,039 | 4%
+25-Dec-22 | 6,848,562 | 236,255 |  
+18-Dec-22 | 6,612,307 |   |  
+
 ### From a CDC spokesperson about the outbreak linked to EzriCare's product
 
 Eye drops were obtained through Amazon and Walmart; some patients received eye drops while inpatient or during outpatient care visits.
