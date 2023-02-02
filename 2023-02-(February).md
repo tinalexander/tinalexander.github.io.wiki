@@ -1,5 +1,37 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 02/02/2023
+
+### From a monthly [ZOHU call](https://www.cdc.gov/onehealth/zohu/2023/february.html) by the CDC
+
+NICOLE NEMETH, UNIVERSITY OF GEORGIA [00:21:05]
+
+The last kind of interesting scenario I wanted to show you is these black vultures, which more-- so more in the eastern U.S. but black vultures had been dying in the hundreds and thousands probably. 
+
+And they-- something interesting happened with them, because they were probably consuming dead waterfowl at the beginning, but they're in these roosts with hundreds of birds, and once the vultures themselves started getting it from waterfowl consumption, they started dying and eating each other, because they're not very discriminatory in that regard. 
+
+And they just maintained this cycle that perpetuated, without really any outside influence or force, or virus introduction into these roosts or these groups of vultures. 
+
+...
+
+NICOLE NEMETH, UNIVERSITY OF GEORGIA [00:22:25]
+
+I just wanted to mention Florida Wildlife Commission's efforts. And they have tried to remove carcasses. It became logistically unfeasible, because there were so many. They also educated people, put a lot of messaging out, limit access to these affected areas. They cordoned off areas, as you can see in the top picture. They warned people not to handle live or dead birds. 
+
+The human aspect was really difficult there, because people wanted to help these sick birds, so they wanted to pick them, bring them into their houses. So that was tough. And they had to say, please don't, let nature to take their course so to speak. And they asked rehabilitators to euthanize upon arrival any suspects. So they came to conclusion that really information sharing is key. The lower picture is an incinerator, right on site, trying to keep up with the carcasses. 
+
+But suffice to say, so many efforts have gone in to try to figure out what we can do about managing it in the environment. And that is very difficult, if not impossible. 
+
+...
+
+NICOLE NEMETH, UNIVERSITY OF GEORGIA [00:49:43]
+
+One thing I would suggest is in order to know, you know, if there are where these birds are dying off and if it's due to high path, you know, I would probably if you're going to be out more remote or quiet environment the time, contact your state wildlife agency possibly to get that information. And I mean--
+
+On a practical standpoint, I know this kind of goes without saying, but if I was in an area where I saw multiple birds, dead and dying, I probably myself would avoid contact with the water where you're submerging yourself and it's in contact with your mucous membranes. 
+
+But in general, I would tell you, the avian influenza experts I have talked to have said, pretty emphatically, that water doesn't as much-- the environmental kind of exposure route doesn't pose as much as a risk to humans as it is more a risk to poultry or wild birds, who may be in contact with water. And that may be a matter of kind of duration and extent of contact. 
+
 ## 02/01/2023
 
 ### From a [meeting](https://www.ninds.nih.gov/news-events/events/national-advisory-council-nandsc-meeting-february-2023) of the National Advisory Neurological Disorders and Stroke Council
