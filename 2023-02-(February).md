@@ -2,6 +2,88 @@
 
 ## 02/02/2023
 
+### From a grand rounds [webinar](https://medicine.ucsf.edu/events/department-medicine-grand-rounds-21) hosted by UCSF's Department of Medicine
+
+ASHISH JHA, WHITE HOUSE [00:12:06]
+
+The public health emergency created a whole bunch of, we sort of talk about as flexibilities, another way of saying waivers, regulation, sub regulations, a bunch of things. 
+
+And I'll give you an example. For instance, under normal circumstances, if a hospital says we're going to go set up beds in our parking lot and take care of Medicare patients, usually Medicare doesn't look super favorably on that. Right? And they're like, okay, you really got to justify what you're doing here. But in April of 2020, if you did that, or May of 2020, you did that, we wanted that to be super easy for people, because you were doing in the middle of a crisis. You needed to be able to set up those beds in a parking lot. And so that was a flexibility that Medicare gave hospitals. 
+
+The question is, do we want to give that flexibility forever? So like in 2025, a hospital says we're going to set up some beds in the parking lot, maybe not. There is a time when you want to say, okay, that flexibility needs to go away if you want to set up beds in a parking lot, you've got to come back and justify it a little bit more than you did in the middle of the of the worst days of the pandemic.
+
+So there are a whole lot of these, and there are literally dozens and dozens of rules on paperwork to what kinds of how doctors and nurses can cross state lines, so those things we-- again, the feeling inside this administration was like, those are not things we need to continue forever. There were some flexibilities that turned out to be great like a lot of the telemedicine stuff, and nobody has any interest in going back to 2019 and undoing those. 
+
+So the idea was, we want to keep some of these things, and some of these things, we want to go back to normal ways of functioning. So the public health emergency had to end. But we wanted to make sure that some of the stuff got preserved. 
+
+...
+
+ASHISH JHA, WHITE HOUSE [00:20:24]
+
+Now, Congress hasn't funded COVID for over a year. You've heard me complain about that. It has made our job much, much harder. It means that we're going to stock out at some point. That we're going to run out of of vaccines and treatments and we have to move towards a more kind of regular way of delivering vaccines and treatments. 
+
+And when is that going to happen? And that is going to depend on our stocks, it's working with all the payers and providers. All I can say, because I literally don't know, we don't have the specific dates, is that it's going to happen sometime over the summer into early fall. And you'll see that transition and we'll kind of give people as much notice as we can possibly give. 
+
+What happens then? So let's say it's November of 23. By that time, both vaccines and treatments should be in the kind of regular health care market. Remember the Affordable Care Act, preventive services are free, vaccines are preventive services. Anybody with insurance, public or private, is going to get vaccines for free. 
+
+I can come back and talk about the uninsured in a second.
+
+Treatments are going to go through like the way people get them, the way they get other medicines. We're really committed. I'm personally super committed, to making sure that there are relatively low-- as low as possible out-of-pocket costs for consumers. I think that's really, really important. And we're going to do a bunch of things to try to really limit those costs for consumers. I think that's important. 
+
+And then we are creating a whole separate set of efforts for the uninsured, because the uninsured, of course, will not be able to get vaccines for free and treatments for free under the regular insurance system, by definition. Right? They're uninsured. And so we're we're working on a plan on that. 
+
+But none of that needs to be implemented like next month, because first the PHE doesn't until May. But even after that, this stuff will be available for the uninsured and for everybody else for a while. So at some point over the summer into fall, you'll see that transition. 
+
+...
+
+ASHISH JHA, WHITE HOUSE [00:22:15]
+
+Let's talk about testing, because it's a bit more complicated. Obviously, there are free at home tests that we've been sending out through the USPS. We had a rule that through the public health emergency, everybody could go buy a test per person per month. That does come to an end with a public health emergency. 
+
+And I will tell you that it is my hope that every insurance company will continue to cover COVID tests. Beyond that, we can't compel them. We could compel them during a public health emergency, but we can't compel them. But these are relatively small costs. I think it's really important for people to be able to access COVID tests. So there's a lot of work going there. 
+
+But my very strong hope, it's the right thing to do, that insurance companies will just continue covering it. And so people will continue to have access. But there's a lot of work to be done to to make sure that happens.
+
+QUESTION [00:23:05]
+
+It sounds like (crosstalk) no, I actually just-- your ability to use sort of the bully pulpit you mentioned, we want the cost to the consumer of Paxlovid, for example, not to all of a sudden get jacked up to something that's unaffordable. And sort of a similar thing about the testing, after the PHE ends. What levers do you have other than just that, you're a very persuasive guy, but what what levers do you have to make Aetna do something or to make Pfizer do something?
+
+ASHISH JHA, WHITE HOUSE [00:23:34]
+
+You don't think my charm alone will do it?
+
+QUESTION [00:23:36]
+
+I think it'd probably gets you 80% of the way there.
+
+ASHISH JHA, WHITE HOUSE [00:23:40]
+
+Look, we're we're really exploring a lot of that. Like, there is obviously, there are kind of generally levers. But I think like PHE for testing was very clear. We could-- we could just put in a rule and people would just do that. 
+
+So this is one where it's going to be working with insurance companies, working with payers, providers, reminding people that for the last two years the U.S. government has paid for all of this with taxpayer money. And that has been a boon for insurance companies that haven't had to pay for any of this stuff. And it's also about talking to the manufacturers about prices. So there's just a lot of work ahead.
+
+But let me just be very clear that we're very committed to making sure that, when it comes to for consumers, the costs are low. And that is the goal, that is the value. And there's a lot of work we're going to do to try to make that happen.
+
+...
+
+ASHISH JHA, WHITE HOUSE [00:35:52]
+
+We need better therapeutics that are more long lasting. Like the monoclonal antibodies have been amazing, but they keep running out every few months, because the virus changes. The science behind monoclonal antibodies that really target more conserved regions of the virus, that are going to give you kind of longer term play, is getting better and better, and we think that needs to develop. And then the two types of vaccines, both mucosal and pan-sarbecovirus vaccines, are really important areas of investment. 
+
+Frustrating that Congress did not come through on that. We have been talking internally, the president is very committed to moving this agenda forward. So we are now looking at across the administration saying, where do we have resources, what can we pull together? 
+
+We have got to do this. I just feel like it's unacceptable for us not to get moving on this, but it is just made dramatically harder by the fact that Congress continues to not fund it.
+
+...
+
+ASHISH JHA, WHITE HOUSE [00:44:12]
+
+On a personal level, what do I do? Do I dine? I do indoor dining. I've gone out to dinner with my wife on weekends and kids. I travel back and forth to Boston every weekend and I will put on a mask when I get to the airport, certainly as I'm boarding and on the airplane. And that's just because the jetways are pretty packed. There's a lot of people getting on and off. And people, you know it's interesting, because people ask, I get people who don't want to wear a mask. And I'm like, this-- I have not gotten COVID so far. I didn't get the flu this winter. I feel very lucky. And maybe some of the stuff I'm doing is helping. 
+
+I did end up getting a cold earlier. Yeah, I was kind of miserable for a few days. I feel like if I can avoid respiratory infections, I'm happy to avoid them. And if I have to, like if I put on a mask traveling, it just does not feel like a particular burden to me. So I do that. 
+
+But I feel like I live my life pretty close to normal to where I was in 2019, with some modest modifications.
+
 ### From Venkatesh Global Pharma (venkatesh@global-pharma.com)
 
 Global Pharma is fully cooperating with US Federal authorities, and is continuing to investigate this matter, but thus far we have not determined whether our manufacturing facility is the source of the contamination. Nevertheless, out of an abundance of caution, we are recalling the products at issue
