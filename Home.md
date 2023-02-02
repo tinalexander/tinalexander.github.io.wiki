@@ -6,4 +6,4 @@ I initially copied them over into markdown files in a [repository](https://githu
 
 While I try my best to be accurate, there are typos, misheard quotes, and other errors that I haven't noticed. Time codes won't always align to the media I've linked to.
 
-Please don't hesitate to reach out with any questions or concerns! The best way to get in touch is by email: [TinA@CBSNews.com](mailto:TinA@CBSNews.com)
+Please don't hesitate to reach out with any questions or concerns! The best way to get in touch is by email ([TinA@CBSNews.com](mailto:TinA@CBSNews.com)) or phone (+1 202-381-7107).
