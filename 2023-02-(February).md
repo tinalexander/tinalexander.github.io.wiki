@@ -4,7 +4,7 @@
 
 ### From ASPR's weekly tally of Paxlovid courses administered
 
-Date | Cumulative | Increase | Percent Change
+Date | Cumulative | Increase | % Change
 -- | -- | -- | --
 [29-Jan-23](https://web.archive.org/web/20230202172407/https://aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 7,819,232 | 211,302 | 80%
 [22-Jan-23](https://web.archive.org/web/20230127135604/https://aspr.hhs.gov/COVID-19/Therapeutics/orders/Pages/default.aspx) | 7,607,930 | 117,419 | -34%
