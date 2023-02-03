@@ -2,6 +2,12 @@
 
 ## 02/03/2023
 
+### From a spokesperson for the Washington State Department of Health
+
+We just got corrected information from our partners - the person who died was a Snohomish County resident, not King County, an adult male. The person tested positive for Pseudomonas aeruginosa, and had used artificial tears, but public health investigators have not confirmed that he used the EzriCare drops. Because of privacy laws, we can’t share more details about the case.
+
+Roberto Bonaccorso
+
 ### From a press call with USDA on school meals nutrition proposals
 
 12:48:00 PM     TOM VILSACK, USDA: As I outlined, the four critical areas: on milk, essentially providing options for consideration in terms of access to no fat, unflavored, and flavored milk, and low fat flavored milk. On sodium, gradual reduction in both breakfast and lunch offerings phased in over a period of time, using small reductions, multiple times, which is consistent with the FDA's guidelines and guidance. 
