@@ -1,5 +1,71 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 02/03/2023
+
+### From a session on measles at the National Vaccine Advisory Committee
+
+DR MYSHEIKA ROBERTS, COLUMBUS PUBLIC HEALTH [00:54:05]
+
+So as I told you, a lot of our cases were on the younger side. So you see here the age breakdown of our cases, as well as the sex and gender breakdown. A little more than half were male, but 72% of our cases were under the age of two. But what's most notable is 71% of our cases were age eligible-- were age eligible for the vaccine, yet they had not been vaccinated. 
+
+And that takes me to the next slide, where you will see that the vaccination rates, to no surprise to many of you, that the majority of our cases were unvaccinated or had received one dose. In one case, we have yet to be able to confirm the vaccine status. So that basically means that the parents said I think my child was vaccinated, at least got one dose maybe, but we haven't been able to verify that through the vaccine registry in the state of Ohio or any medical records. 
+
+So 94% of our cases were unvaccinated, and that's pretty concerning. 
+
+I mentioned earlier about the hospitalization, and I also want to tell you that about 52% of our cases, even though the hospitalization rate was 43%, 52% of our cases had some complications from measles. So that would include otitis media, diarrhea or pneumonia. 
+
+...
+
+DR MYSHEIKA ROBERTS, COLUMBUS PUBLIC HEALTH [00:56:53]
+
+So this just shows you the rash onset date. And the good news, as we stand right now, there have been no confirmed cases with a rash onset onset date since Christmas Eve. So December 24th was the last noted rash onset. So that's really good news. And I'll take the next slide. 
+
+Again, just reiterating that the last rash onset date was December 24th. So as of today, and this slide was made a few days ago, as of today, we are 40 days since the last rash onset and we need to go two incubation periods for measles, which is 21 days, we need to do that twice before we can say that this community wide outbreak is over.
+
+So that if that stands true, February 4th, which is Saturday, if we get to the end of Saturday and have no more cases, we have gone two incubation periods and we can say that this outbreak is over, per CDC guidelines of meeting the end of an outbreak. So we're holding tight and hoping that that stands true. 
+
+...
+
+DR MYSHEIKA ROBERTS, COLUMBUS PUBLIC HEALTH [01:01:31]
+
+If you recall, when this first case was reported to us in November that was community acquired, we were also nationally, as well as right here in Columbus, having a significant RSV increase or outbreak. And so some of our initial cases, we believe, were misclassified. So we were able to go back. 
+
+Many of our pediatricians or providers had never seen measles. I myself have never seen measles, except for in a textbook. And so a lot of education to providers as well as what to look for and to raise the red flag that this is now happening in our community, and we need to be more critical about who, what we're doing, and what we're seeing. 
+
+...
+
+DR MYSHEIKA ROBERTS, COLUMBUS PUBLIC HEALTH [01:03:32]
+
+So we have the second largest Somali population here in central Ohio, second to Minneapolis. And we know, we've had experience with that community, that they are very reluctant about the MMR vaccine because of misinformation that they have been given. So that's why you saw one of our flyers, we did go to an Islamic temple to provide some education. And we have been working with the imams and trying to make sure that we get the correct information to this community. 
+
+We also have a group of anti-vaxxers. I believe strongly this has nothing to do with COVID 19. There's a lot of question and concern that, did we see an increase of unvaccinated individuals with MMR because of the pandemic and people not being able to get in to get vaccinated? 
+
+I really don't think that the pandemic had anything to do with our vaccine coverage or low vaccine coverage for MMR. I really think it was the thought and beliefs of certain populations, pre-pandemic, that continued on to the post pandemic phase.
+
+...
+
+DR MYSHEIKA ROBERTS, COLUMBUS PUBLIC HEALTH [01:04:45]
+
+Sure, absolutely. We have been and I-- ICS since the beginning of this-- since the beginning of this outbreak, and the last reported number is we've spent about $250,000 on response.
+
+...
+
+DR MYSHEIKA ROBERTS, COLUMBUS PUBLIC HEALTH [01:05:37]
+
+What we were able to identify, particularly with the help of the epi-aid team, is that the majority of our cases were concentrated in one geographic region of our community. And others who were-- became cases were exposed, usually in a health care setting or in a child care setting. So we did have some individuals who did not live in that geographic region who became cases because they were exposed in a health care setting. 
+
+So working with our state health department and with the CDC, we were trying to be as strategic as possible to not say that everyone in our community should get their second dose early or even get their first dose early. But really trying to concentrate it into that geographic region of our community. 
+
+And so, again, we worked with health care providers in that part of town to really try to educate them. But we did finally make a decision probably in early December that, if a parent came in and wanted to get their child, their 11 month old vaccinated, they could get it done early. Or if they wanted to get their child vaccinated with a second dose after they'd already received a first dose, they could. 
+
+But per CDC guidance, that was an additional dose that would not count as the first dose. It would count as a pre-dose, so to speak. And so they would still need another dose. When they became one years of age, they would still need a second dose between 4 to 6 years of age. So we had to explain that to not only the providers but also the parents.
+
+...
+
+DR MYSHEIKA ROBERTS, COLUMBUS PUBLIC HEALTH [01:09:16]
+
+I remember and I can't remember what year it was, but a few years ago when Minneapolis had a significant measles outbreak and we were bracing ourselves here and providing education, and the anti-vaxxers were, as the same time we were providing education to the Somali community, the anti-vaxxers were providing their information to the Somali community.
+
 ## 02/02/2023
 
 ### From a statement by Novavax
