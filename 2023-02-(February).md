@@ -4,7 +4,7 @@
 
 ### From a press call with USDA on school meals nutrition proposals
 
-12:48:00 PM     TOM VILSACK, FDA: As I outlined, the four critical areas: on milk, essentially providing options for consideration in terms of access to no fat, unflavored, and flavored milk, and low fat flavored milk. On sodium, gradual reduction in both breakfast and lunch offerings phased in over a period of time, using small reductions, multiple times, which is consistent with the FDA's guidelines and guidance. 
+12:48:00 PM     TOM VILSACK, USDA: As I outlined, the four critical areas: on milk, essentially providing options for consideration in terms of access to no fat, unflavored, and flavored milk, and low fat flavored milk. On sodium, gradual reduction in both breakfast and lunch offerings phased in over a period of time, using small reductions, multiple times, which is consistent with the FDA's guidelines and guidance. 
 
 On sugar, for the first time, focusing on a standard on added sugars. Phasing in that approach as well. Importantly, building on what already exists in the marketplace, products that are currently being used in our child and adult care food programs, so that we can encourage participation in this. 
 
