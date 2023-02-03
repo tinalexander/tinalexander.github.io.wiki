@@ -2,6 +2,56 @@
 
 ## 02/03/2023
 
+### From a press call with USDA on school meals nutrition proposals
+
+12:48:00 PM     TOM VILSACK, FDA: As I outlined, the four critical areas: on milk, essentially providing options for consideration in terms of access to no fat, unflavored, and flavored milk, and low fat flavored milk. On sodium, gradual reduction in both breakfast and lunch offerings phased in over a period of time, using small reductions, multiple times, which is consistent with the FDA's guidelines and guidance. 
+
+On sugar, for the first time, focusing on a standard on added sugars. Phasing in that approach as well. Importantly, building on what already exists in the marketplace, products that are currently being used in our child and adult care food programs, so that we can encourage participation in this. 
+
+Whole grains, basically prioritizing and continuing to prioritize whole grains, with some flexibility as well for nonwhite grain options. Obviously, we'll continue to promote fruits and vegetables in nutrition-- nutritious eating. 
+
+Also in this rule is that is a acknowledgment of the important role of developing a greater connection between local and regional providers and the schools that they can potentially serve. We have a local and regional food purchasing agreement system in place, 77 agreements across the country, where we are trying to work out ways in which we can encourage more local and regional suppliers. We think that's an important consideration and certainly something that we're going to continue to look at ways that-- where we can be supportive. 
+
+...
+
+12:56:01 PM     STACY DEAN, USDA:  With respect to the added sugars, as of starting in school year 25-26, we have a phase in here. So phase one is we're proposing to setting product specific added sugar limits in foods, the foods that we know to be the leading sources of added sugar, and that would include grain based desserts, breakfast cereals, yogurt, flavored milk. 
+
+These are also food items where we know there are a lot there's a lot of choice with respect to the product and added sugar. And the standards that we're putting forward are similar or akin to what we've already done in the child and adult care feeding program where they've been able to adapt. So we know there's a lot of ability to move there. 
+
+Then another two years later, in school year 27-28, the rule proposes to limit added sugars to school meals to be no more than 10% of the calories per week on average. School lunch is pretty close to that right now. So just want to offer a minor correction to what you said, is that we think that's around 11%. School breakfast is a little higher. And so that's where we'll probably see most of the change. 
+
+And this is just one of the areas we got overwhelming input from pediatricians and public health professionals out of concern that there's just too much sugar in kids diets. And of course, it's one of the big changes off of the last dietary guidelines.
+
+...
+
+12:57:26 PM     TOM VILSACK, USDA: An important point that I want to emphasize, as Stacy just mentioned, is it's not as if the people who work for the Food and Nutrition Service at USDA are in a room and are sort of concocting these standards based on what they individually think might work. 
+
+This is really based on what the experts, the people that understand nutrition, understand diet, understand the correlation between what we eat and some of the challenges that many of us face in terms of of weight-related chronic diseases and so forth, these experts have come up with a set of dietary guidelines and recommendations relative to the meals that our youngsters should have. And based on that information, and then basically looking at ways in which those recommendations can be phased in in a way that is acceptable, is how we come up with these standards. And I think it's important for people to understand the foundation of these standards is what the experts in this particular field say it ought to be. 
+
+And then number two, I want to really, really enforce the notion that this is, in some cases, not necessarily new product development. These products already exist in market. They're already being made available to consumers, and they're already being utilized in some of our nutrition programs. 
+
+To the extent that it does require potential reformulation, we're sensitive to that, which is why the second component of the Healthy Meals Initiative, we launched the first, and announced the first component today with the grants to small schools and so forth. The second component is basically providing resources for those who say give us some resources so we can work on reformulation. So we are trying to respond to the need for additional resources in that space.
+
+...
+
+1:01:18 PM     TOM VILSACK, USDA: Let's back up and just basically remind folks that these don't start until after we get comments under the proposed rule that is being announced today, make whatever changes or modifications may result as a result of those-- that input, and then they don't go into effect until the beginning of the 24-25 school year. So we're talking about a bit of a distance here before we even begin this process. 
+
+And when we begin it, we don't necessarily begin and require compliance with every standard on that during that school year. So in terms of product availability, the expectation is and will be, that over a period of time products will continue to be available, products will expand in terms of their availability, and new products will be developed. So that's number one. 
+
+Number two, the reason why we have the grant program is to give those small schools and rural schools, who believe that they may be faced with a problem or today are faced with a problem, a little breathing room to be able to to deal with being able to access or additional costs that may be associated. 
+
+In addition to the resources that we're making available, I just want to remind folks that there are a tremendous amount of unspent dollars that were provided to states and their educational accounts as a result of the pandemic that are unspent. And the Department of Education has given permission for those unspent state dollars to be utilized by school nutrition officials for the purpose of continuing to improve school nutrition. So if it's cost, that's an issue, I would strongly encourage the school districts that are concerned to make sure that they're checking on the availability of those resources because they may find that they're leaving money on the table here. 
+
+That's number three, is the Healthy Meals initiative, which I mentioned earlier, which is the Department of Agriculture basically providing tens of millions of dollars on the table to say, hey, if you need additional resources to reformulate to come up with new products, we want to be a partner with you. We want to help. So there are multiple ways in which we think we can be of assistance. 
+
+We have also pointed out that that as issues arise, the Department of Agriculture has been willing to work as a as a good partner, a solid partner in the utilization of resources that we have to be able to purchase certain items through the Commodity Credit Corporation. We've done $2 billion of purchases during the recent last couple of years to assist school districts. So there are a lot of options here. 
+
+But I think we want to make sure that we that folks recognize this doesn't go into effect tomorrow. It doesn't go into effect this year. It's going to be a while before it goes into effect, and then it's going to be several years before the full impact of it goes into effect. 
+
+And, you know, frankly, there will be some folks, I suspect, who will say, gosh, you need to accelerate this. All right? And so the way I've explained it to many people is, well, it's like Goldilocks. Some people are going to say it's too hot. Some people are going to say it's too cold. And the challenge is to make sure that we're complying with dietary guidelines and the science, and at the same time trying to be helpful on the real world implications of all this. 
+
+But at the end of the day, it's about 15.3 million kids eating school breakfast that needs to be nutritious and 29.6 million children do have to have a decent lunch. And the fact is that we are faced with some serious issues from health care, national security, economic competitiveness, educational achievement and equity that need to be addressed.
+
 ### From a session on measles at a National Vaccine Advisory Committee [meeting](https://www.hhs.gov/vaccines/nvac/meetings/2023/02-02/index.html)
 
 DR MYSHEIKA ROBERTS, COLUMBUS PUBLIC HEALTH [00:54:05]
