@@ -76,6 +76,18 @@ We have got to do this. I just feel like it's unacceptable for us not to get mov
 
 ...
 
+ASHISH JHA, WHITE HOUSE [00:42:52]
+
+So I can talk a little bit about what we do here at the White House. We've lean pretty heavily in on testing. I end up getting tested, maybe not every day, but majority of the days. Kind of simple rapid antigen tests. I have to get a test before I see any of the principals, the president, the vice president, first lady and gentlemen. 
+
+We have done-- we've had a lot of large gatherings, a lot of celebrations, a lot of events at the White House over the holidays in January. Everybody gets a test before those large gatherings, so they can be pretty packed. And we have done pretty careful tracking, have not seen outbreaks come out of those large gatherings. 
+
+And so I have become really convinced. I was pretty convinced beforehand, but feel even more confident, that testing before large gatherings are very powerful way of making sure that you don't get big superspreader events. Not perfect, but very, very good. 
+
+So that sort of-- kind of-- and so my testing regime is a little bit odd by the fact that we just do a lot of testing here. And I think it's great, by the way, that like-- I think testing should be widely available and certainly right now, like people can still go out and get eight tests per person per month. And as I said, so testing availability is and continues to be an important thing. 
+
+...
+
 ASHISH JHA, WHITE HOUSE [00:44:12]
 
 On a personal level, what do I do? Do I dine? I do indoor dining. I've gone out to dinner with my wife on weekends and kids. I travel back and forth to Boston every weekend and I will put on a mask when I get to the airport, certainly as I'm boarding and on the airplane. And that's just because the jetways are pretty packed. There's a lot of people getting on and off. And people, you know it's interesting, because people ask, I get people who don't want to wear a mask. And I'm like, this-- I have not gotten COVID so far. I didn't get the flu this winter. I feel very lucky. And maybe some of the stuff I'm doing is helping. 
