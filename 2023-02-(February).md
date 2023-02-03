@@ -2,6 +2,14 @@
 
 ## 02/02/2023
 
+### From a statement by Novavax
+
+In protecting public health, it is not uncommon for more vaccine doses to be made available than are ultimately used before reaching their expiration date. This is the case during the COVID-19 pandemic, which by its nature, has been unpredictable. Novavax’ COVID-19 vaccine, adjuvanted has a 9-month shelf life at the time of manufacture, which is comparable to other COVID-19 vaccines. 
+
+We are in active conversations with the government to ensure continuity of access to our vaccine. In the meantime, as with all vaccines, doses already in market are available for administration until the date of expiry. To find locations where the Novavax vaccine is currently available, visit [vaccines.gov](https://vaccines.gov).
+
+Novavax’ protein-based COVID-19 vaccine is an important part of the public health strategy to provide a diverse vaccine portfolio. We are committed to continuing to deliver our vaccine and collaborating with local, regional and global officials to ensure vaccines are available when and where they’re needed.
+
 ### From a grand rounds [webinar](https://medicine.ucsf.edu/events/department-medicine-grand-rounds-21) hosted by UCSF's Department of Medicine
 
 ASHISH JHA, WHITE HOUSE [00:12:06]
