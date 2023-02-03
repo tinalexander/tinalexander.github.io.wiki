@@ -2,7 +2,7 @@
 
 ## 02/03/2023
 
-### From a session on measles at the National Vaccine Advisory Committee
+### From a session on measles at a National Vaccine Advisory Committee [meeting](https://www.hhs.gov/vaccines/nvac/meetings/2023/02-02/index.html)
 
 DR MYSHEIKA ROBERTS, COLUMBUS PUBLIC HEALTH [00:54:05]
 
