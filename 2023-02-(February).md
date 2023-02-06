@@ -4,6 +4,12 @@
 
 ## 02/04/2023
 
+### From a statement by Steve Danehy, spokesperson for Pfizer:
+
+The U.S. Government has purchased PAXLOVID from Pfizer and it is currently making it available under Emergency Use Authorization to patients at no charge.
+
+We’ll share updates when we have them, but to date we have not set a list price for PAXLOVID in the U.S.
+
 ### From a statement by Kelly Wroblewski, director of infectious diseases at APHL
 
 “Fortunately, we understand that the 564 declaration which includes the EUA pathway at FDA is remaining at least for now.
