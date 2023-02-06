@@ -4,6 +4,14 @@
 
 ## 02/04/2023
 
+### From a statement by a spokesperson for CDC's NCHS
+
+There are currently no planned changes to how COVID-19 mortality data are collected or reported.
+
+Regards,
+
+Bert Kelly
+
 ### From a statement by Mark Parkinson, president and CEO of AHCA/NCAL
 
 The PHE may be ending, but there is more work to do to address the challenges spurred by the pandemic. Long term care is now facing a historic labor and economic crisis, and we need meaningful, supportive solutions that will help us rebuild. We look forward to working with the Administration and Congress to develop solutions that will invest in our caregivers and protect access to care for vulnerable seniors.
