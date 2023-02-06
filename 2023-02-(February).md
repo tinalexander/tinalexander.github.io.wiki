@@ -4,6 +4,78 @@
 
 ## 02/04/2023
 
+### From an interview with Anne Zink, president of ASTHO
+
+[01;01] ANNE ZINK, ASTHO: I'm Dr. Anne Zink. I am the chief medical officer for the state of Alaska. I've been serving in this role since prior to the pandemic. So I started in July of 2019 and have been in the role throughout the pandemic and then had the honor of taking the job as the president of ASTHO. So I represent all the states and territories to partners, to federal agencies, and others since September of 2022. 
+
+And then currently serving the role. And just for a little bit of background, I also clinically practice emergency medicine still. So I continue to see patients regularly, which does inform some of my perspective.
+
+...
+
+[03;07] ANNE ZINK, ASTHO: There continues to be a lot of conversation with us as well as many federal agencies on how we can make sure that Americans still have access to vaccines treatments and testing moving forward. 
+
+I do not suspect an immediate cliff with the kind of quote unwinding of the public health emergency, and I think that's important for people to know and I think it's important for people to follow the best guidance for themselves regarding things like vaccinations. So if they're eligible to get a COVID-19 booster, I would get a COVID-19 booster. I wouldn't, worry about you know, well what if i get it now? And what's going to happen in the fall? We still have a lot of COVID circulating. That's still a great time to get it. 
+
+And then we're continuing to work with the federal government, what that looks like. But there's a lot of details in that that need to be sorted out. So I think that provides a lot of anxiety for the states as our planning can be-- it can take a while for states to pivot in the way that we do things. And so that's part of the reason why we have to have really close communication with the federal government in this space, it's critically important. 
+
+...
+
+[04;33] ANNE ZINK, ASTHO: From a public health perspective, my teams are very much thinking about: how do we make sure that people who are uninsured still have access to testing? How are we going to make sure that they still have access to treatment? How do we communicate effectively about the risk benefit? How can we make sure that data that has been shared during the public health emergency continues to be shared? 
+
+CMS has made some changes already regarding hospital data but there's other data sharing agreements that are tied to the public health emergency and making sure that that continues, so that we can give situational awareness to our hospitals and to communities and individuals about what this. 
+
+...
+
+[05;10] ANNE ZINK, ASTHO: So for Medicaid, for example, the continuous eligibility that has been ongoing during the public health-- during the COVID pandemic, that process of unwinding that and redetermining eligibility has begun. Every state is working on a plan on what that looks like. 
+
+And there's a real risk that many Americans who are currently insured with Medicaid may lose their coverage, just in the churning of this redetermination process. So making sure that there's really clear communication between beneficiaries, those who support them, states and then things like the private marketplace.
+
+...
+
+[07;54] ANNE ZINK, ASTHO: So a lot happened in the background under the public health emergency that states and the federal government are having to find ways to unwind and take lessons learned. Build those into the regular parts of the system, but then also just trying to be really cognizant and mindful of not having people fall between the gaps, not losing coverage, not having access, and I think that's where all of our concern is with this much change in the system. There's real risk of potentially people losing that coverage or access to services.
+
+...
+
+[09;28] ANNE ZINK, ASTHO: I think the reality is that the authorities to share data really relies within the states, not within the federal government and the current structure. And so, there are not mechanisms to force or to employ that data sharing without it potentially being tied to funding. And state health departments are tired, and they're exhausted. And we're all looking at fairly large financial cliffs, at the end of the 2023-2024 budget cycle as a lot of the COVID funding has and will be wrapping up, without having been able to rebuild a lot of the systems that we would hope to have in place so that people could have the information that they hope to have that, they need to have, regarding COVID or other infectious diseases. 
+
+...
+
+[11;22] ANNE ZINK, ASTHO: I think there's a lot of talk about it. And we just need to action as many of those things as possible. And I think the impetus from the public health emergency just increases that need to solidify and formalize some more of these data sharing agreements now, before the public health emergency ends, or as soon as possible.
+
+...
+
+[11;59] ANNE ZINK, ASTHO: So for things like syndromic surveillance, depending on the states agreement with CDC, they may be sharing what showing up in the emergency departments, or they may not be sharing what's happening in the emergency departments with the CDC. 
+
+So if we start to have a lot of hospitals being very overwhelmed, it can be very helpful to understand why that's happening. And to provide information to a community.
+
+...
+
+[13;29] ANNE ZINK, ASTHO: I've got our state's syndromic surveillance data but if I don't have the other states also reporting their data to the CDC in that space, it limits me and my ability to learn from the other states, and provide my learning to them as well, so that we can best collaborate together. 
+
+I think that's one of the beauties of our democracy is that all of these states do do things slightly differently but they get to learn from and share that. But if we don't have a mechanism to share that learning and information, as well as kind of what is that overall burden, it becomes very hard to learn. 
+
+So just the hospital data would be an example recently that we were very much relying on other states sharing their syndromic data to make programmatic changes for what we were doing in a state level.
+
+...
+
+[14;35] ANNE ZINK, ASTHO: Most states have a children's vaccine program that they have a degree of a template for, but most states that is related just children. So that makes COVID harder particularly because we see COVID hitting adults more than it hits kids. And so our vaccine for children programs don't perfectly apply there. 
+
+Some states have adult programs or some states have taken their children's program and extended it beyond that to try to better meet the needs of adults needing vaccines, including flu, and there's a lot of conversation about what does that look like from a state perspective.
+
+...
+
+[16;08] ANNE ZINK, ASTHO: We're trying to figure out what that means for COVID, but not knowing how much it will cost, when it's going to be on the private market, those details matter in our systems to being able to respond to this. 
+
+So unfortunately, states tend to have a very limited window to be able to ask for funds or to change the way the programs are set up, and that's right now during the legislative session and so not knowing how much is this going to cost, when is this exactly, when are we going to run out, what is it going to look like for the fall, is going to make planning for this harder. And under the public health emergency, we didn't have to worry about that because we got free vaccine from the federal government and then we could just roll it out. But if we have to switch to the private marketplace, we really have to switch our purchasing, our distribution, and that takes a long time, from a state perspective. That takes like a year or sometimes more. And so, what does that look like from the fall? I think that it's-- the lead time and path that it takes a public entity to pivot is really, really hard and it's because we are using public dollars and we owe it to the public to be very clear and transparent where those are spent, but the legislation decides how that's spent. 
+
+But I can't even tell the legislature right now who's meeting what I might need for the fall because it's unclear what that's going to look like in the marketplace. So those are those are the things that keep me up at night. It's like, I don't know how to plan for our system now, because I'm not sure what the private sector is going to look like come the fall, because we know that the public health emergency is changing but what the private market is going to do is still unclear still.
+
+...
+
+[18;22] ANNE ZINK, ASTHO: I think that this public health emergency, COVID, has just really highlighted the need for really good public health response, rapid public health response, and really good increased surveillance of what is happening for the population health. 
+
+And I'm hopeful that we can build that into our normal health care systems so that we don't have to rely so much on all of these changes that happen during the public health emergency, so our next challenge, we've got systems built to be able to respond, rather than having to all these exceptions that we had to do during this last public health emergency.
+
 ### From a statement by Steve Danehy, spokesperson for Pfizer
 
 The U.S. Government has purchased PAXLOVID from Pfizer and it is currently making it available under Emergency Use Authorization to patients at no charge.
