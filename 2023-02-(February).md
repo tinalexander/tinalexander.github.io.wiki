@@ -4,6 +4,70 @@
 
 ## 02/04/2023
 
+### From an interview with Steven Pearson, president of ICER
+
+[00;52] STEVEN PEARSON, ICER: So we're an independent non-partisan review institute, and we look at the evidence on the clinical effectiveness and the cost effectiveness of treatments, drugs, and other things. And our methods help us kind of identify what would be a fair price, as it aligns with the benefits that are provided to patients. 
+
+So something that provides a big benefit would merit a high price. Something that just provides a smaller benefits merits something smaller. 
+
+ANd we put these out into the public domain with without any governmental requirement that they be used, but because I think they come from an independent group whose work has been trusted, our work is used by the VA, by private insurers, by Medicaid, and others as well.
+
+...
+
+[01;53] STEVEN PEARSON, ICER: That's a question, because technically, they don't-- the government doesn't have any power, after it moves outside of the initial contract. The VA can negotiate, and Medicaid can kind of negotiate, but they all have to cover it because there really aren't a lot of good options for patients who are in the outpatient setting, who are at high risk. 
+
+So they don't have that much leverage. They can't walk away from the table. But they do use our reports to often give them a kind of a benchmark against which to consider what a fair price would be. And then they go into the negotiating room with Pfizer and something happens. 
+
+And in this case, it is hard to know what will happen because it's expected that the price will be higher than what they received from the government's contract and the question is how much higher.
+
+...
+
+[04;01] STEVEN PEARSON, ICER: And what changes through time is what that risk is, because when Delta was around, more people who got it ended up in the hospital with a higher risk of dying than we're seeing now with Omicron and its variants. 
+
+So in a sense, the relative value of taking Paxlovid is reduced today, compared to what it was back then, and you're never 100% sure which direction it will be in five or six months. 
+
+But the other thing that's changed is more Americans have had the vaccine and have had an infection-- and/or have had an infection. So in a sense they're also kind of more protected, at the same time that the variant is a little bit less serious. 
+
+So when we initially said what a fair price would be for Paxlovid, linked to its benefits, we said it was in the neighborhood of $3,500 which is a fair amount for something that you only need to take for a few days, but the risk was pretty serious. And it's still serious but it's reduced. So now when we redid our calculations, it came out more in the range of around, $500 to 900.
+
+...
+
+[08;28] STEVEN PEARSON, ICER: We've been doing this now for about seven years and over the entire range of drugs we've looked at, about 25 to 30 percent of the time, we find that the drugs in the market is in the range that we would consider to be a fair value-based price. And that means it's 75 percent of the time, it's not. And sometimes it's close and sometimes it's miles away where you would need an 80 to 90 percent discount to get close to a value-based price. 
+
+So our system really isn't, in some ways, really set up well to get the price aligned to the value, given the distortions in our drug pricing system. But, still sometimes that we do find that price aligns well. 
+
+Interestingly, the price that the government paid during the last couple years for Paxlovid is right basically at the bottom end, actually, with the range that we today, say, would be fair. 
+
+So the government's price through those years has been $530 for a course of treatment. And our finding, I think you know from our report, was $563 to 906 to be precise, but you can see that it's pretty close.
+
+...
+
+[09;44] STEVEN PEARSON, ICER: There's been talk that the vaccine that you know Pfizer makes and that Moderna makes, that they've talked about increasing that price four times or five times from what they've charged the government. 
+
+So people have been wondering, what will happen with the price of Paxlovid? Will it be four to five times higher? And again, our most recent update suggests that it shouldn't be. It could be a little bit higher but certainly not four to five times.
+
+...
+
+[10;51] STEVEN PEARSON, ICER: They're in an interesting position. They have almost a monopoly. There's another drug called molnupiravir, but it's not as effective. And so in a way, they have a monopoly, certainly on the most effective treatment option. And that gives them a lot of negotiating power. 
+
+How do they want to use that? Will the health plans, private ones, be able to walk away from the table if they want $5,000, 10,000 dollars? Would they be able to say no? 
+
+The way our system generally works is that, what the health plans would do is to say, well, if you're going to charge a lot more than we think is fair, we're basically going to try to reduce its use by creating tough criteria that patients have to get through in order to get a prescription covered. So they might create some hurdles that doctors and patients would have to go through. 
+
+So, in some ways, we really don't want that, we want people to be able to get rapid access if they are at high risk and really can benefit from this treatment. So, everybody would hope to shoot for a price that is both a value, but also in the near term affordable.
+
+I don't know how that dynamic will play out, but that's I think one of the things that you should in your article, obviously this is a good time to talk about it, because it's negotiations are ongoing right now, they're doing it in advance of this happening later this year, so we will know relatively soon. 
+
+But the dynamic-- most of the cards are in Pfizer's hands, and the question is, how will they play it so that patients, do have great access to this drug?
+
+...
+
+[12;38] STEVEN PEARSON, ICER: One of the interesting things is that this kind of issue, where we think about a private insurance company sitting down with a drug maker and the drug maker has a drug that everybody wants to have available through insurance, this happens every single day with every single drug basically. 
+
+And so the dynamics that we're witnessing around the power struggle, if you will, over the pricing and availability plays out in cancer drugs, and asthma drugs, diabetes drugs. And so, this is something that we, as a country, should realize happens every day and the same problems and opportunities, perhaps apply. 
+
+But it's obviously a great importance with the pandemic, but it's important to patients every single day. 
+
 ### From an interview with Anne Zink, president of ASTHO
 
 [01;01] ANNE ZINK, ASTHO: I'm Dr. Anne Zink. I am the chief medical officer for the state of Alaska. I've been serving in this role since prior to the pandemic. So I started in July of 2019 and have been in the role throughout the pandemic and then had the honor of taking the job as the president of ASTHO. So I represent all the states and territories to partners, to federal agencies, and others since September of 2022. 
