@@ -1,5 +1,23 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 02/06/2023
+
+## 02/04/2023
+
+### From a statement by Mark Parkinson, president and CEO of AHCA/NCAL
+
+The PHE may be ending, but there is more work to do to address the challenges spurred by the pandemic. Long term care is now facing a historic labor and economic crisis, and we need meaningful, supportive solutions that will help us rebuild. We look forward to working with the Administration and Congress to develop solutions that will invest in our caregivers and protect access to care for vulnerable seniors.
+
+### From a statement by Hannah Walden, a spokesperson for A4A:
+
+The safety and wellbeing of the traveling public and employees is the top priority of U.S. airlines, and we continuously rely on science and data to guide decisions. More than 2 million people each day are choosing to fly. Science has routinely demonstrated that the air on an airplane is as clean as – if not cleaner than – restaurants, grocery stores and even some hospitals.
+
+### From a statement by Stacey Hughes, executive vice president of AHA:
+
+While the country may be entering a new phase of the fight against COVID-19, hospitals and their caregivers continue to navigate a host of weighty challenges including workforce shortages and financial pressures, cost increases for equipment and drugs, disrupted supply chains and sicker patients. These issues will require continued attention and investment from the federal government.
+
+The decision to sunset the PHE is a testament to the progress we have made, but that progress should not end with the PHE. We should preserve many of the best care innovations that served us well during the pandemic, like expanded use of telehealth and the development of hospital at home programs. We will work with the Administration to build on the lessons learned from the COVID-19 pandemic, beginning with our strong urging that many of the COVID-19 PHE flexibilities be made permanent.  
+
 ## 02/03/2023
 
 ### From a spokesperson for the Washington State Department of Health
