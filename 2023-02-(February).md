@@ -4,6 +4,14 @@
 
 ## 02/04/2023
 
+### From a statement by Kelly Wroblewski, director of infectious diseases at APHL
+
+“Fortunately, we understand that the 564 declaration which includes the EUA pathway at FDA is remaining at least for now.
+
+“The other change that may have an impact is changes to insurance coverage for both home tests and potentially for lab-based tests (with private insurers). This may lead to some shifting of where individuals seek testing and, in some cases, which labs offer testing.
+
+“There was also a relaxation in some rules around CLIA certification of laboratories and which labs could perform testing. I am not clear on how many labs took advantage of the relaxation in those rules or if those labs are still being used. If there is an impact, I don’t think it would be very large.”
+
 ### From a statement by a spokesperson for CDC's NCHS
 
 There are currently no planned changes to how COVID-19 mortality data are collected or reported.
