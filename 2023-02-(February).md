@@ -4,7 +4,7 @@
 
 ## 02/04/2023
 
-### From a statement by Steve Danehy, spokesperson for Pfizer:
+### From a statement by Steve Danehy, spokesperson for Pfizer
 
 The U.S. Government has purchased PAXLOVID from Pfizer and it is currently making it available under Emergency Use Authorization to patients at no charge.
 
