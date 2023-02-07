@@ -2,6 +2,16 @@
 
 ## 02/06/2023
 
+### From a statement by Mike Stepien of USDA on bird flu vaccines
+
+Currently, the United States has not authorized the use of highly pathogenic avian influenza (HPAI) vaccination but there are several avian influenza vaccines that are licensed by USDA Animal and Plant Health Inspection Service (APHIS) Center for Veterinary Biologics (CVB).  However, the efficacy of these vaccines against the prevailing HPAI strain is unknown and they are currently not being used in the United States.
+
+The animal vaccine approval process entails 20 discrete stages that begin with feasibility work by the manufacturer and culminates with product label submission and review. General timeframes are 2.5-3 years, however in emergency situations manufacturers may expedite development, resulting in a shortened timeframe to licensure. It is important to note that for live, genetically modified organisms, National Environmental Policy Act requirements can add from 9 months to 1 year to the approval process timeline.
+
+APHIS believes we must consider as many approaches as possible to protect against and respond to HPAI, including vaccination of vulnerable bird populations. The decision to proceed with vaccination is complex, and many factors must be considered before implementing a vaccination strategy. APHIS has initiated discussions with and are soliciting input from many different industry stakeholders that would be impacted by a vaccination strategy for U.S. poultry.
+
+APHIS also continues to coordinate with CDC on matters related to human health.
+
 ## 02/04/2023
 
 ### From an interview with Steven Pearson, president of ICER
