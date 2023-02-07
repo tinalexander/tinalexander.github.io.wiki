@@ -2,6 +2,14 @@
 
 ## 02/06/2023
 
+### From a statement by Rebekah Pajak, a Walgreens spokesperson
+
+We’re committed to working closely with the federal government, states, manufacturers and private insurers to ensure consistent access and care for all individuals as the federal government adjusts the public health emergency related to the COVID-19 pandemic. As a convenient partner and trusted resource for all health and wellness needs, Walgreens pharmacy teams will continue to provide our patients with the services they rely on to keep them safe and healthy – including COVID-19 vaccinations, tests and treatments.
+
+### From a statement by Matt Blanchette, a CVS Pharmacy spokesperson
+
+Yes, we plan to continue offering FDA authorized OTC Covid-19 tests, lab testing performed at the drive-thru and rapid-result testing following the expiration of the PHE.
+
 ### From a statement by Merck on bird flu vaccines for animal health
 
 It is important to note that one of the most effective ways to prevent avian flu outbreak at farms is strong biosecurity measures.
