@@ -68,7 +68,7 @@ So people have been wondering, what will happen with the price of Paxlovid? Will
 
 [10;51] STEVEN PEARSON, ICER: They're in an interesting position. They have almost a monopoly. There's another drug called molnupiravir, but it's not as effective. And so in a way, they have a monopoly, certainly on the most effective treatment option. And that gives them a lot of negotiating power. 
 
-How do they want to use that? Will the health plans, private ones, be able to walk away from the table if Pfizer wants $,000, 10,000 dollars? Would they be able to say no? 
+How do they want to use that? Will the health plans, private ones, be able to walk away from the table if Pfizer wants 5,000, 10,000 dollars? Would they be able to say no? 
 
 The way our system generally works is that, what the health plans would do is to say, well, if you're going to charge a lot more than we think is fair, we're basically going to try to reduce its use by creating tough criteria that patients have to get through in order to get a prescription covered. So they might create some hurdles that doctors and patients would have to go through. 
 
