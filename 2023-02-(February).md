@@ -2,6 +2,14 @@
 
 ## 02/06/2023
 
+### From a statement by Merck on bird flu vaccines for animal health
+
+It is important to note that one of the most effective ways to prevent avian flu outbreak at farms is strong biosecurity measures.
+
+Our current portfolio consists of vaccines for the H5 and H9 strains. We  test each vaccine against local strains on a case-by-case basis in a particular market, and the effectiveness of the vaccine depends on the specific field strain. Even if the field strains look similar, we are obligated to test to each one to ensure the vaccines meet stringent efficacy requirements before they can be used. 
+
+At Merck Animal Health we do not disclose our pipeline, but we can share that we have an extensive, ongoing research program that is focused on discovering and developing vaccines that are DIVA (differentiating infected from vaccinated) and address the holistic issues associated with avian influenza, including clinical efficacy and the prevention of viral shedding. 
+
 ### From a statement by Mike Stepien of USDA on bird flu vaccines
 
 Currently, the United States has not authorized the use of highly pathogenic avian influenza (HPAI) vaccination but there are several avian influenza vaccines that are licensed by USDA Animal and Plant Health Inspection Service (APHIS) Center for Veterinary Biologics (CVB).  However, the efficacy of these vaccines against the prevailing HPAI strain is unknown and they are currently not being used in the United States.
