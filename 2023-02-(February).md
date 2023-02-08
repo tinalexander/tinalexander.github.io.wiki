@@ -2,6 +2,10 @@
 
 ## 02/08/2023
 
+### From Brian Spencer, a spokesperson for the Colorado Department of Public Health and Environment
+
+There were 28 cases of invasive group A strep in children under the age of 18 years old reported in Colorado during 2022, but official and final case numbers may change as additional information is collected. A majority of the cases in 2022 were reported during November and December. We continued to see some cases reported during January 2023, but far fewer than in previous months, possibly due to the decrease in respiratory illnesses like COVID-19, flu, and RSV that can contribute to group A strep infections. 
+
 ### From a statement by a CMS spokesperson about COVID-19 
 
 Here is our response, on background, attributable to the Centers for Medicare & Medicaid Services (CMS) or a CMS spokesperson:
