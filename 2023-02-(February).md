@@ -2,6 +2,434 @@
 
 ## 02/08/2023
 
+### From a [hearing](https://twitter.com/HouseCommerce/status/1623334158016602114) by the House Energy and Commerce Committee
+
+10:04:33 AM     REP MORGAN GRIFFITH: The NIH has been reluctant to answer our inquiries on issues such as EcoHealth withholding data, potentially double billing the federal government, and missing laboratory notebooks and electronic files that were supposed to be delivered to the NIH by EcoHealth. 
+
+This process does not have to be confrontational. Republican leaders have sent a similar letter to entities such as Boston University about an experiment involving a hybrid COVID virus that attracted press attention. Boston University fully cooperated, sending a written response letter directly addressing the questions, producing about 2000 pages of documents and providing a briefing to bipartisan staff. 
+
+In contrast, the NIH has not provided a satisfactory or complete response. This is not acceptable. Let me be clear. It is not acceptable to stonewall any member of Congress with oversight authority, whether that member be a Democrat or be a Republican, whether that member be in the minority or in the majority. The people of America entrust us to find the answers and to provide oversight of the federal government. 
+
+...
+
+10:20:51 AM      REP CATHY MCMORRIS RODGERS: Director Walensky and the Centers for Disease Control and Prevention. Your guidance was used by the federal government to justify mandates that have more parents questioning routine vaccination. Your guidance, influenced by teachers unions, kept schools closed. Your guidance, using unreliable studies, was used to justify mask mandates on our on our kids. 
+
+We know these weren't decisions based upon best science and data from around the world. And now our children are paying the price. Academically, they've been set back for years. Emotionally, they're living-- we are living through the most severe youth mental health crisis we've seen. And physically cases of type two diabetes and obesity in children has surged. 
+
+Dr. Walensky, the CDC does not need more authority. It needs robust oversight. It's always operated without a congressional authorization. And it's going to change. 
+
+...
+
+10:22:01 AM     REP CATHY MCMORRIS RODGERS: Finally, regarding Assistant Secretary Dawn O'Connell's absence. I understand why she's not here today, and I extend my deepest sympathies, condolences to her and her family. 
+
+However, the Administration for Strategic Preparedness and Response is the top official in public health emergencies. ASPR's job is to be prepared. So it's unacceptable that another leader from the administration wasn't prepared to be here today and the assistant secretary's place. There are no excuses, especially given the enormous amounts of resources and responsibilities we've allocated to ASPR over the years. 
+
+...
+
+10:34:42 AM     DR LAWRENCE TABAK, NIH: RECOVER is following a large cohort of children and adults at various stages of recovery from SARS-CoV-2 infection over time, to gather data that will help us fill knowledge gaps such as understanding what makes some people but not others, vulnerable to long COVID. 
+
+The program will also launch clinical trials in the coming months to evaluate whether certain interventions help improve outcomes for people with various long COVID symptoms. 
+
+The information gained from this initiative will help those whose lives have been upended by the lingering effects of COVID 19. 
+
+...
+
+10:36:18 AM     DR ROCHELLE WALENSKY, CDC: Thanks to 670 million vaccines administered in the United States and the work of those at CDC and thousands of federal, state, local and private sector partners, and because of the more than 100 million infections, Americans have endured and survived. We have built a wall of immunity and expanded the tools available to decrease the risk of severe disease and death from COVID 19. 
+
+This past week, hospital admissions and deaths are down both nearly 9% from the previous week. Though we have made remarkable progress, we also had nearly 3,500 deaths from COVID 19 in the last week. These are our family members, our neighbors and friends and colleagues. Their deaths are tragic and make it clear that we have more work ahead.
+
+...
+
+10:38:12 AM     DR ROCHELLE WALENSKY, CDC: Two weeks ago, I announced a reorganization to reduce bureaucracy, break down silos, promote public health capabilities, and increase accountability. This strengthens the foundation of the agency to tackle our focus areas. 
+
+But we know that moving boxes around alone will not modernize CDC. We are equally focused on how we do our work on our systems and processes internally.
+
+For example, we reduced internal scientific review times by 50% and are publishing our science and data faster. We were the first in the world to produce and share data showing real world performance of the Jynneos vaccine against mpox. 
+
+We're investing in accessibility and communications, fostering clearer public health communications by rebooting the front door to CDC, streamlining content to make it easier for American people to find what they need. 
+
+And we've established a CDC ready responder program to better prepare CDC's workforce to engage at a moment's notice to future health threats, no matter where they work at CDC, and to sustain that engagement throughout a response.
+
+...
+
+10:46:08 AM      REP MORGAN GRIFFITH: We received responses from other agencies, such as the CDC, to our letters. It appears there was a standing policy at the NIH to disregard letters from the minority members of this committee. Is that true? Yes or no?
+
+DR LAWRENCE TABAK, NIH: No.
+
+REP MORGAN GRIFFITH: So it's just incompetence that caused 14 letters to go basically unanswered? I'll take that as a given. 
+
+...
+
+10:47:58 AM     REP MORGAN GRIFFITH: Even though the NIH suspended EcoHealth's grants in July of 2020, before our COVID 19 inquiries began over grant noncompliance concerns, and later it was found that EcoHealth did not follow important grant terms, the NIH subsequently gave a new grant to EcoHealth in September 2022. 
+
+Why would you allow a company who breached their contract with the NIH and failed to comply with some important reporting requirements to get more of the American taxpayer dollars?
+
+DR LAWRENCE TABAK, NIH: We follow process. They were put under advisement of these deficiencies. They have been working with us to correct them, and that's why we proceeded.
+
+REP MORGAN GRIFFITH: But they can't correct the information that they didn't require their partners at the Wuhan lab to give them to give you three years later. 
+
+So we don't have the information that we learned last week was important in determining both the origins and how to treat those origins at an early date. They failed in a major respect. How can that possibly now comply with your processes?
+
+DR LAWRENCE TABAK, NIH: And we have corrected with them their administrative shortfalls and continue to work with them. We are unable to disbar an organization that--
+
+REP MORGAN GRIFFITH: So do you want authority from Congress to be able to disbar an organization that breaches their contract and fails to get us information from a subcontractor that may have had vital information in helping us to respond to the COVID 19 outbreak?
+
+DR LAWRENCE TABAK, NIH: The shortcomings of the Wuhan Institute of Virology have been noted in the GAO report, as you know.
+
+REP MORGAN GRIFFITH: I know.
+
+DR LAWRENCE TABAK, NIH: And they recommend that disbarment be considered. And this is something that, you know, we will of course--
+
+REP MORGAN GRIFFITH: Do you need new authority from us to disbar?
+
+DR LAWRENCE TABAK, NIH: We do not disbar that. The disbarment official sits in HHS.
+
+...
+
+11:04:44 AM     REP ANNA ESHOO: The Congress appropriated a billion dollars to NIH to study Long COVID. Patients have been waiting, and they've been more than patient since December of 2019. And I think the effort is called RECOVER, and it's to research potential treatments. 
+
+Where is that? How close are you to coming out with what's needed for those that have been waiting a long time?
+
+DR LAWRENCE TABAK, NIH: We have put together a national cohort of patients at different stages of infection with COVID 19 and those who have already reported that they suffer from long COVID--
+
+REP ANNA ESHOO: I'm familiar with that. And I want to know how close you are--
+
+DR LAWRENCE TABAK, NIH: We're within the next few months to launch the first interventional trials. The reason it has taken the time it has is because we wanted to build a large enough cohort of patients so that we would actually get actionable answers.
+
+REP ANNA ESHOO: So it took from 2019 to now to get the cohort?
+
+DR LAWRENCE TABAK, NIH: And indeed it has, because--
+
+REP ANNA ESHOO: How many are in it? How many are participating in it?
+
+DR LAWRENCE TABAK, NIH: I'd have to get back to you with specific numbers, but please appreciate that as the virus evolved, so too has long COVID.
+
+REP ANNA ESHOO: Exactly. That's why I'm asking--
+
+DR LAWRENCE TABAK, NIH: And that's why we need to continue to build a cohort that's representative of the disease so that the answers that we get with our interventional trials will have some actionable.
+
+...
+
+11:05:39 AM      REP ANNA ESHOO I think the public and certainly members of Congress became all too familiar with advisory committees during it, and that impacts your work. But I think that it also added to the confusion of the American people. 
+
+Advisory is exactly that. It's advisory. And I have to say that I found it troubling. It seemed to me that there was a lack of balance between the ultimate decision maker and an advisory committee. 
+
+So can you, first of all, do you think that there should be some streamlining of these advisory committees? And really make them more practical?
+
+DR ROBERT CALIFF, FDA: Thank you for that question. I actually chaired an FDA advisory committee for some period of time back in the good old days. 
+
+REP ANNA ESHOO: There you go.
+
+DR ROBERT CALIFF, FDA: I think advisory-- it's like democracy. It's messy. And I think advisory committees are critical. The FDA full time staff need to interact with outside experts in a structured manner. 
+
+But you're right, they are advisory. They're not decision making. Our regulatory decisions are made by full time civil servants who don't have a conflict of interest financially and whose mission is preserving and protecting public health. We are looking across the FDA right now at what we can do. 
+
+Streamline is one word. I would say to optimize the use of advisory committees. They're so important, whether it's food, tobacco or rare diseases, for example, we need to have that kind of input. So it's critical. We need to make it better.
+
+DR ROCHELLE WALENSKY, CDC: I don't have much to add to that except to say that there is incredible value in the independent expert opinion of non-governmental officials who are very well recognized across the country in their field of vaccine that we have, and our Advisory Committee on Immunization Practices. 
+
+I agree they are messy. They have been challenging during this-- 
+
+REP ANNA ESHOO: So are you looking to change anything? 
+
+DR ROCHELLE WALENSKY, CDC: We are reviewing the advisory committee processes. Yes. 
+
+However, I do think that there is an important component of our Advisory Committee on Immunization Practices that has been steadfast through all of vaccines. Certainly, it's been in the spotlight during COVID 19 vaccines. But there are many pediatric vaccines that have been reviewed carefully through this committee.
+
+...
+
+11:12:54 AM     REP CATHY MCMORRIS RODGERS: I continue to hear concerns about the FDA having virtual meetings. And especially for innovators and others that have some amazing breakthroughs, being told by the FDA that you can only meet through us through Zoom, or not even through Zoom. I had one. Can we meet through Zoom? You have to be-- have written correspondence. You know, this slows down approvals for everything from flu tests to novel vaccines. 
+
+So I would just like to ask when is everybody going to be back to work, or what percentage of employees are back to work, five days a week? What percentage of meetings are via Zoom?
+
+DR ROBERT CALIFF, FDA: Hundred percent of our employees have been at work every day since the beginning of the pandemic and will continue to do so, in fact, working in the.
+
+REP CATHY MCMORRIS RODGERS: In the office?
+
+DR ROBERT CALIFF, FDA: Many of our employees aren't in the office to begin with. We have inspectors. We have people reviewing data. We have 200 locations around the country. 
+
+I would also add we have now added back in-person meetings. They are being scheduled. Interestingly, when I've said, would you like all in-person meetings, the industry by and large has said we sort of like both, because the ability to have a meeting on the spot via Zoom is superior to trying to get a bunch of people to Silver Spring.
+
+...
+
+11:16:39 AM      DR LAWRENCE TABAK, NIH: The specific effects on us are modest. We will have to work with our grant community for the slight changes that they will have to address when the PHE is over. 
+
+DR ROBERT CALIFF, FDA: Our effects are also a little modest because our EUAs are independent of the public health emergency, so we can keep them going as long as we need to. We've been preparing the industry since day one to be ready for the transition. We'll put a federal register notice out about exactly how to make the transition, as these products go to routine use, and no longer used on an emergency basis.
+
+...
+
+11:17:16 AM     DR ROCHELLE WALENSKY, CDC: I'd like to be clear that we plan to address this emergency and work towards the safety and security of all Americans 24/7, regardless of whether there's a public health emergency in place. 
+
+It is the case that when the public health emergency comes down, we lose some of our ability to see the data. We will lose testing data that we have, as part of the public health emergency. We will lose other data as well. 
+
+And we're actively working right now to set up data use agreements so that we will have the data that we need in the absence of those authorities so that we can see the data and be able to present them back to the American people. 
+
+Finally, we do not in this country have a Vaccines for Adults program. We don't have a vaccine program for the uninsured adult as we do for children. And so it would be really helpful, and we're working now, to see how we can ensure that uninsured adults will get vaccinated.
+
+...
+
+11:22:08 AM     REP MICHAEL BURGESS: I do have a couple of questions. You know, we got a big OIG report the other day, and it generated a lot of interest. Some questions have come up from that. Let me just ask you, roughly, how many awards does the National Institute of Health issue every year?
+
+DR LAWRENCE TABAK, NIH: About 55,000.
+
+REP MICHAEL BURGESS: So that's a lot.
+
+In the report, in the OIG report, they obviously discuss there the potential risk associated with research being performed under EcoHealth awards. NIH did not effectively monitor or take timely action to address EcoHealth's compliance with some requirements. 
+
+These costs included salaries exceeding the NIH salary cap, employee bonuses, travel costs, tuition costs, indirect costs. This audit covered all three NIH awards to EcoHealth between 2014 2021 and found $89,171 in allowable costs. That's in one grant. And you just said, how many grants do you administer?
+
+DR LAWRENCE TABAK, NIH: We-- about 55,000 a year.
+
+REP MICHAEL BURGESS: So 89,000 multiplied by 55,000 is a lot. Are you taking steps to tighten this process up so we don't have 55,000 OIG reports down the road?
+
+DR LAWRENCE TABAK, NIH: So certainly this is an outlier and the--
+
+REP MICHAEL BURGESS: Dr Tabak, with all due respect, we're not sure because we didn't know about the outlier status of the current OIG report.
+
+DR LAWRENCE TABAK, NIH: I take your point. We accepted all of the OIG recommendations and we are working to redress each of them. We now have modified our systems to prevent some of these missteps from occurring.
+
+...
+
+11:45:49 AM     DR ROBERT CALIFF, FDA: I appreciate your bringing this up. I couldn't agree with you more that there's a lot of work to do on the supply chain. So I'd also point out it's not just an FDA issue. It's really an interaction of FDA and industry and other parts of government. And in addition, we are thanks to the omnibus bill, now we have additional hiring authority in these areas to bring on more people. And we're hard at work in doing it. 
+
+Our numbers of inspections are growing daily now, and we're catching up to what was lost during the pandemic, and particularly in China. As you know, this has been a big issue because of lack of access to entry into China until very recently. 
+
+So we're glad to provide you with the numbers. And also we'll have a lot to discuss about how to make this better. It is a global supply chain. It's fragile. The only industry where we're not seeing supply chain problems is tobacco, as far as I know, which is not exactly the way I'd like to see it.
+
+...
+
+11:53:02 AM     REP BILL JOHNSON: In the American Rescue Plan passed almost unilaterally by our Democrat colleagues, it included a staggering $47.8 billion of new spending for, quote, activities to detect, diagnose, trace and monitor SARS-CoV-2 and COVID 19 infections and related strategies to mitigate the spread of COVID 19. 
+
+In addition, that law provided CDC one billion for, quote, vaccine confidence activities. 
+
+Would you say the one billion for vaccine confidence activities was successful in building confidence in the vaccines?
+
+DR ROCHELLE WALENSKY, CDC: Thank you for that question. I think that what we don't know is what would have happened in the absence of those--
+
+REP BILL JOHNSON: I know,  but do you think it helped in instilling confidence?
+
+DR ROCHELLE WALENSKY, CDC: I absolutely know that we have been using those resources to--
+
+REP BILL JOHNSON: But did you-- did it improve the confidence level of the public? That's what I'm asking you.
+
+DR ROCHELLE WALENSKY, CDC: Compared to where it otherwise would have been in the absence of it. Yes. 
+
+REP BILL JOHNSON: Okay. Well I'm not sure that we got our money's worth, because in my district, people tell me not only are they losing confidence in the COVID vaccines, but now, other more proven vaccines as well. We're going backwards.
+
+...
+
+11:56:14 AM     REP BILL JOHNSON: Is it fair to say that the CDC has, through grants, technical assistance and research, spent billions of dollars over the course of the COVID 19 pandemic on supporting contact tracing activities?
+
+DR ROCHELLE WALENSKY, CDC: Again, I don't know the specific number off the top of my head, but I would-- what I would say is it's contact tracing, mitigation, testing, outreach--
+
+REP BILL JOHNSON: That's been allocated, though, right? Contact tracing billions has been allocated and approved to the CDC for that purpose.
+
+DR ROCHELLE WALENSKY, CDC: I would need to get back to you specifically on the line item--
+
+REP BILL JOHNSON: What is your contact tracing staff doing now?
+
+DR ROCHELLE WALENSKY, CDC: Well, I'm not sure that we have contact tracing specific staff.
+
+REP BILL JOHNSON: That answers my next question.
+
+DR ROCHELLE WALENSKY, CDC: I do want to say, though, that we had 25 people deployed-- 2,500 people deployed who had into our response, who had--
+
+REP BILL JOHNSON: Well, you kind of answered my my next question. I asked this because I was surprised to find out that as of last Friday, the CDC's contact tracing website hasn't been updated since February of 2022, during the Omicron surge. 
+
+The CDC has not changed or updated its guidance in a year. Adding insult to injury, there is a notice on the contact tracing web page stating that, quote, CDC is reviewing this page to align with updated guidance. This notice has been on the website since August 11th, 2022. This means the CDC contact tracing guidance has been undergoing alignment for 181 days. 
+
+And, Mr. Chairman, I would ask unanimous consent to put these website documents into the record. 
+
+So when we talk about CDC losing its credibility, it's things like this. CDC and its supporters argued as recently as December 2022 that it needed billions of dollars for, among other activities, contact tracing. But the CDC can't even be bothered to update its public facing guidance in a timely fashion. 
+
+...
+
+12:07:42 PM      REP LARRY BUCSHON: So on the last question, with that information, why does it currently we still recommend mandates?
+
+DR ROCHELLE WALENSKY, CDC: You know, my job at the CDC is to provide the scientific data that demonstrates the safety efficacy of these vaccines in preventing serious--
+
+REP LARRY BUCSHON: Okay. Fair enough--
+
+DR ROCHELLE WALENSKY, CDC: --piece of a larger policy puzzle.
+
+REP LARRY BUCSHON: And I saw it's basically policy driven, probably from the White House. And, the White House says their executive order requiring COVID 19 vaccination for travelers to the U.S. is based on CDC's advice. 
+
+But what you're telling me that you've given them advice, and they're quoting you in saying that that they're maintaining this vaccine for people to come in, even though we've just now discussed the fact that we know that it doesn't prevent transmission, it'll prevent the individual from getting really sick. But there's no-- it doesn't prevent the risk of someone coming into the country and spreading it to other people--
+
+DR ROCHELLE WALENSKY, CDC: -- as well. So it does prevent severe disease and death. It doesn't prevent transmission as well as it did for prior variants, but it does still prevent some. I'd like to offer--
+
+REP LARRY BUCSHON: So I just I'm out of time, but we need to lift this mandate on travelers. It has a big impact on our on our tourism industry and most other countries are doing it. 
+
+...
+
+12:09:06 PM     REP DEBBIE DINGELL: I want to thank all of our panelists for all of their work that you've been doing under not the easiest of circumstances, and I have a lot of questions, so I need to get to them. 
+
+But I need to say that we are going backwards on vaccines, and we are building-- we are-- I hope our hearings do not contribute to the lack of public trust. 
+
+I look at measles, which has been in my community because people are afraid to get it. And I say this is as someone who got (inaudible) from the swine flu shot and was more afraid of anybody in the Congress of the COVID flu shot. 
+
+But I did my research. I got it. I didn't die and I got every other one. So we need to make sure that we understand vaccinations save lives in all kinds of things, as we are doing these hearings, we can ask questions, but let's not contribute to the lack of trust in the community. 
+
+...
+
+12:17:03 PM     DR LAWRENCE TABAK, NIH: And we currently are not funding that type of research. We have nothing in that category. 
+
+The NSABB, which is an advisory committee to the USG, just provided a set of draft recommendations which will presumably tighten our approach to this type of research. 
+
+Once the report is finalized, which we expect will occur very shortly, I will send a memorandum to the secretary of HHS and he, in turn, I presume, will reach out to the NSC and to the OSTP, will convene a government wide effort to update the framework with which we work in these.
+
+REP BUDDY CARTER: I want more than that. I want to hear more than just the effort. This has to be done. So what you're telling me is that it has been done and it has been done immediately? And I'll accept your limited definition of gain of function research.
+
+DR LAWRENCE TABAK, NIH: That is the definition.
+
+REP BUDDY CARTER: Then it goes on to say that in the in the 2023 omnibus that we banned the funding of pandemic potential research in foreign countries of concern, and we defined foreign countries of concern as China, North Korea, Russia and Iran. Can you tell me, has that been done?
+
+DR LAWRENCE TABAK, NIH: There is no funding of ePPP research in any foreign country today that is sponsored by NIH.
+
+DR LAWRENCE TABAK, NIH: Has there been in the past?
+
+DR LAWRENCE TABAK, NIH: No. 
+
+REP BUDDY CARTER: There has not been in the past?
+
+DR LAWRENCE TABAK, NIH: There has not been in the past, funded by NIH related to the SARS-CoV-2 virus. Many years ago there was ePPP research conducted in the Netherlands, and that was in influenza.
+
+...
+
+12:38:53 PM      DR LAWRENCE TABAK, NIH: So, in fact, we are having conversations now through our ACTIV consortium, which is a public private partnership, federal agencies and industry, to do just that, to look at T-cell read out. And so we are working towards that goal. 
+
+...
+
+12:47:12 PM     REP DEBBIE LESKO: Given the failure of an NIH grantee to get lab records, there could be other cases where NIH can't get the lab records. Isn't that right?
+
+DR LAWRENCE TABAK, NIH: It's possible. As you know, that sub award is now been terminated. They are no longer funded by NIH to do anything.
+
+REP DEBBIE LESKO: So how can you state-- how can the NIH know for sure that it hasn't funded ePPP when NIH can't be sure it can get the lab records of experiments funded by NIH?
+
+DR LAWRENCE TABAK, NIH: As as a result of them failing to provide us with the adequate documentation, they no longer have any funding from NIH. The NIH funding, we approve what they are to do from their progress reports and from their publications. They have done what they said they would do. The work was commensurate with the modest sums of money that we provided to them. I don't know what other work they're conducting.
+
+REP DEBBIE LESKO: I guess what I'm saying is that if we couldn't get the research, the reports accurately, how can you definitively say that there was no funding of this? 
+
+So anyway, I have another question for you. 
+
+As the vice chair of the Oversight and Investigation Subcommittee and a member of the Select Committee on the Coronavirus Pandemic, I can't stress how inexplicable the failure I believe of NIH oversight on the EcoHealth Alliance grant is to me. 
+
+...
+
+12:49:32 PM      DR LAWRENCE TABAK, NIH: The most important point to appreciate here is that the viruses that were under study in that sub project bear no relationship to SARS-CoV-2. They are genetically distinct. They are absolutely unrelated to SARS-CoV-2. That's the most important thing to understand, as far as the administrative--
+
+REP DEBBIE LESKO: And how do you know that for sure, sir?
+
+DR LAWRENCE TABAK, NIH: By looking at the phylogeny of-- by looking at the genetic sequence. It would be equivalent to saying that a human is equivalent to a cow. That's how distant the sequences of the bat viruses that they were using in this work were to the actual SARS-CoV-2.
+
+Now, the administrative overla-- the administrative issues, we concur with that. We concurred with the oversight report. We have taken steps to redress those administrative issues.
+
+...
+
+1:07:30 PM      REP DIANA HARSHBARGER: According to Twitter files reported by David Zweig on December 23rd, the Biden administration was working with Twitter to flag anything that conflicted or differed from CDC guidance as misinformation. 
+
+Dr. Walensky, were you or your staff in meetings, phone calls, or virtual meetings with the Biden White House administration officials and Twitter? And that's a yes or no.
+
+ROCHELLE WALENSKY, CDC: I'm thank you for the question. There's pending litigation on that. So I'm not going to get into the specifics on that today. Thank you.
+
+REP DIANA HARSHBARGER: What about Facebook and Instagram?
+
+ROCHELLE WALENSKY, CDC: Similar.
+
+REP DIANA HARSHBARGER: Giving given reporting that CDC was consulted frequently, and at times daily, and then given recommendations on what content to flag as fake or misleading on Twitter, Facebook and Instagram. How many staff did you have dedicated to working with technology companies?
+
+ROCHELLE WALENSKY, CDC: Again, there's pending litigation on that. So I'm not free to comment right now.
+
+REP DIANA HARSHBARGER: Was there any centralized guidance from you about what staff should relay is fake or misleading.
+
+ROCHELLE WALENSKY, CDC: Pending litigation, regrets.
+
+...
+
+1:18:19 PM      REP MARIANNETTE MILLER-MEEKS: Dr. Walensky, you and I have had the opportunity and the pleasure, if you will, to receive testimony before and ask questions. 
+
+I'm a physician. I'm also a former director of the Iowa Department of Public Health. And when it comes to trust in our agencies, if you've lost me, that means there is a lot that has to be answered for, and oversight that has to be taken care of. 
+
+I vaccinated ,individuals all 24 of my counties in my district, I was vaccinated. But even now there still persists this non-recognition of infection acquired immunity, of herd immunity, of immunity that exists. And the purpose of a vaccine is to do what? It is to confer immunity. 
+
+So the failures of the CDC and the FDA and I won't get into the NIH were both administrations.
+
+...
+
+1:29:25 PM     REP KAT CAMMACK: Do you believe that Stanford Medical School, Oxford, and Harvard hire, quote, fringe medical professors?
+
+DR LAWRENCE TABAK, NIH: It depends on the individual professor.
+
+REP KAT CAMMACK: Okay. Well, the reason that I ask is because on October 8th of 2020, you were CC'd on an email from the then head of NIH, Dr. Francis Collins, to Dr. Anthony Fauci. 
+Now, I'm going to refresh your memory on the contents of this email. 
+It says, Hi, Tony and Cliff. This proposal, citing the Great Barrington Declaration from the three fringe epidemiologists who met with the secretary, seemed to be getting a lot of attention and even a co-signature from Nobel Prize winner Mike Leavitt at Stanford. 
+There needs to be a quick and devastating published takedown of its premises. I don't see anything like that online yet. Is it underway? Signed, Francis. 
+Again, you were CC'd on this email. Yes or no, Dr. Tabak, did you communicate with Dr. Collins with you about these doctors or the Great Barrington Declaration, other than when emailing Dr. Fauci?
+
+DR. LAWRENCE TABAK, NIH: I have no recollection of speaking to him about that.
+
+REP KAT CAMMACK: Yes or no? Are you aware of other instances where either Dr. Collins or Dr. Fauci planned to have the media publish articles to discredit other scientists or doctors during the COVID 19 pandemic?
+
+REP KAT CAMMACK: I'm not aware of any such instance.
+
+REP KAT CAMMACK: Of course.
+
+...
+
+1:32:16 PM     REP KAT CAMMACK: Just a few months after that, Twitter was directed by the Biden administration to deplatform multiple scientific accounts: doctors, Nobel Prize winners. They went so far as on March 14th, 2021, in internal communications between top Twitter executives and the Biden administration to say, we are very angry. The Biden administration needs a push to deplatform these multiple accounts. 
+
+These de-platforming of accounts were, of course, related to the Great Barrington Declaration, and they said, according to the Biden administration, to Twitter, that not enough had been done to silence these doctors. 
+
+Dr Tabak, did you provide Dr. Collins with any ethical counsel or advice on this matter?
+
+DR. LAWRENCE TABAK, NIH: This is a subject of ongoing litigation, and I can't comment on anything related to the social platform.
+
+REP KAT CAMMACK: Who else at NIH did you talk to about the Great Barrington Declaration and its authors?
+
+DR. LAWRENCE TAAK: I don't recall speaking to anybody about that.
+
+...
+
+1:33:38 PM     REP KAT CAMMACK: But contrary to the comments of some of my colleagues today, actually just now, apologizing to you all for appearing before this committee, saying that we're taking you away from your primary responsibility. 
+
+You have a responsibility to appear before this committee, just as we have a constitutional responsibility for oversight. That is our duty to the American people.
+
+If I were you, I would clear your schedule. This will come to light. 
+
+I appreciate you all being here today. Thank you.
+
+...
+
+1:40:50 PM      REP GARY PALMER: And you're also then aware that the study basically said that it really didn't make much difference, even if you wore an N95, whether for influenza or COVID?
+
+ROCHELLE WALENSKY, CDC: I would love to address that Cochrane Review. I know it well. 
+
+So Cochrane Review looked at randomized controlled trials related to COVID 19, but other respiratory viruses. Of course, COVID 19 is different because it has pre-symptomatic transmission rather than post-symptomatic transmission-- not rather than alone post-symptomatic transmission. 
+
+One of the limitations of that that study, in addition to the fact that it included randomized trials from before COVID 19, was that, and it stated in the study, is that people actually had limited uptake of using masks. So of course randomized trials that look at mask use, but people are not wearing them, are going to have--
+
+REP GARY PALMER: For the record, it was nine studies in over 276,000 people. That's--
+
+ROCHELLE WALENSKY, CDC: If they don't take uptake the intervention, then it is not going to prove working. It is also the case that our masking guidance was very much related on cohort studies and many other studies.
+
+Randomization, as you can imagine, of a mask versus no mask approach during the height of the COVID 19 pandemic would have been a challenge.
+
+...
+
+1:42:31 PM     REP GARY PALMER: And it kind of surprises me that the NIH, CDC didn't do any follow up testing even while this was going on, to determine the effectiveness of this, and the impact it was going to have on kids.
+
+ROCHELLE WALENSKY, CDC: Yeah, I appreciate-- in order to do a randomized clinical trial, you need to actually have equipoise in the question. And ultimately, what would happen-- what happened is that there were so many studies that demonstrated time and time again, in the height of COVID transmission, that masks were working to prevent transmission that I'm not sure anybody would have proposed a clinical trial because, in fact, there wasn't equipoise to the question anymore.
+
+...
+
+1:43:55 PM      REP GARY PALMER: You said that the teachers did not need to be vaccinated to reopen the schools. The teacher unions pushed back. And Jen Psaki first said that you were talking in your personal capacity, is is that true?
+
+ROCHELLE WALENSKY, CDC: I was very motivated as I came in to get our schools open, and I think that's very clear and I was very successful in our efforts. I've been working in the front lines of of health care, and had seen that we were able to safely bring health care workers into the hospital treating COVID patients. So I did say that--
+
+REP GARY PALMER: Speaking in your personal capacity? How do you differentiate between your personal capacity and your professional capacity?
+
+ROCHELLE WALENSKY, CDC: As I said that, which I believe was on February 3rd, I said it from an official CDC capacity, and I believe Jen Psaki-- Jen Psaki, I can't speak to her comments. But I was definitely in my CDC capacity when the comments were made. And in fact, we reopened schools.
+
 ### From Nicholas Reich, professor of biostatistics at the University of Massachusetts, Amherst
 
 We do expect to continue running COVID hospitalization and likely death forecasts too for perhaps at least another year. Case forecasts I’m not as sure about. The expiration of the public health emergency declaration is not (at this point) impacting our ongoing modeling/forecasting work. I suppose we might reconsider that if some states started reporting less data, but the hospitalization data at least is mandated by HHS to be reported through April 2024 I think.
