@@ -2,6 +2,10 @@
 
 ## 02/08/2023
 
+## From Nicholas Reich, professor of biostatistics at the University of Massachusetts, Amherst
+
+We do expect to continue running COVID hospitalization and likely death forecasts too for perhaps at least another year. Case forecasts I’m not as sure about. The expiration of the public health emergency declaration is not (at this point) impacting our ongoing modeling/forecasting work. I suppose we might reconsider that if some states started reporting less data, but the hospitalization data at least is mandated by HHS to be reported through April 2024 I think.
+
 ### From Brian Spencer, a spokesperson for the Colorado Department of Public Health and Environment
 
 There were 28 cases of invasive group A strep in children under the age of 18 years old reported in Colorado during 2022, but official and final case numbers may change as additional information is collected. A majority of the cases in 2022 were reported during November and December. We continued to see some cases reported during January 2023, but far fewer than in previous months, possibly due to the decrease in respiratory illnesses like COVID-19, flu, and RSV that can contribute to group A strep infections. 
