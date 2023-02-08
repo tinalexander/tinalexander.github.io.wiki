@@ -26,6 +26,47 @@ For over a year, CMS has been working alongside states, public health department
 
 Additionally, we are offering technical assistance to states and engaging in public education about the necessary steps to prepare for the end of the PHE. For additional information, visit CMS.gov.
 
+## 02/07/2023
+
+### From a meeting of the CDC's advisory committee to the director
+
+DR ROCHELLE WALENSKY, CDC (ACD 1) [00:09:37]
+
+The organizational changes you've seen were developed by CDC senior leaders with extensive staff input through ten strike teams focused on public health data, global health, advancing equity, science, policy, laboratories and more. So taking their input into consideration, we have submitted a proposed organizational structure to HHS and the prior structure and the proposed new structure are in that printout that you have received. Ultimately, the proposed changes for our processes are about eliminating reporting layers, breaking down silos within the agency, putting our foundational public health capabilities, and facilitating bi-directional communication and accountability. 
+
+...
+
+DR ROCHELLE WALENSKY, CDC (ACD 1) [00:18:08]
+
+But what I, what I will just generally say is, in the before flow chart, there is this layer of offices called the communities of practice. We are generally moving away from that extra layer. Part of that is because it didn't offer a full visibility, full line of sight, as well as accountability, reporting into the immediate office of the director. And then also, if you sort of look at how that is built, it created silos between our infectious side of the house and our noninfectious side of the house. And I really felt like those silos were not productive, because we really would like them working more closely together. And if anything, COVID showed us that in spades. So we are moving away from that structure of communities of practice. 
+
+...
+
+DR ROCHELLE WALENSKY, CDC (ACD 1) [00:23:05]
+Maybe I'll start with the organizational pieces. And those organizational pieces are-- I anticipate that by the end of this month, we will be fully functioning in this new organizational structure. 
+
+Now, what we have said, and I think is really important, is under this new organizational structure, there may be further organizational things that need to happen at the center level. And so we have asked individual centers to do that work now. This was going to be the one sort of centralized piece, but we wanted to-- we understand, in sort of CDC Moving Forward, that to accomplish those structural missions, people within those processes and procedure missions, people within the centers may have other changes that they'd like to make. So those are currently ongoing right now within the centers, they're doing that evaluative work right now. 
+
+...
+
+DR ROCHELLE WALENSKY, CDC (ACD 1) [00:24:47]
+
+What I will say is that, for example, in the communications area, one of the things that we really wanted to do was look at our website. People now, Americans, are now coming to our website in ways that they hadn't before. And when I arrived, I believe we had about 200,000 webpages of content on the CDC website. So we are doing a project called Clean Slate, where we are looking at our website, all of our components of our website, seeing what needs to be archived, what can be archived, what is not yet in plain language and accessible. And that is work that's probably going to take close to a year. 
+
+...
+
+DR ROCHELLE WALENSKY, CDC (ACD 1) [00:43:47]
+
+One related to our data authorities. We receive data currently in a non standardized fashion that is voluntarily reported. I still don't know who is vaccinated in hospitals, and that is with a public health emergency in place. We are not confident that we will get immunization data from every state at the end of a public health emergency. We're working through that now, and that is with COVID. And so when you get a sense of all of the other data that we-- it took us 2 to 3 months to work out data use agreements on getting vaccination data for the Jynneos vaccine. 
+
+When you're in the precipice of a public health emergency, you really don't want to be in that position to try and be working on data use agreements. So again, to be very clear, we want to have it privacy protected. We are looking to do this from a public health vantage point and not just at CDC. We want your you to know the neighboring counties, so you know what is happening around you as well. So county to county across the states, state to state, standardize that data reporting and have it accessible so people know what's happening.
+
+...
+
+DR ROCHELLE WALENSKY, CDC (ACD 1) [00:54:57]
+
+High on my radar. We've already been in touch with our teams as to where we are with both surveillance and detection, as well as our USDA colleagues and the detection in the avian population as well. In fact, I know I have a I have a hearing tomorrow and a briefing the next day on exactly that issue.
+
 ## 02/06/2023
 
 ### From a statement by Rebekah Pajak, a Walgreens spokesperson
