@@ -2,7 +2,7 @@
 
 ## 02/08/2023
 
-## From Nicholas Reich, professor of biostatistics at the University of Massachusetts, Amherst
+### From Nicholas Reich, professor of biostatistics at the University of Massachusetts, Amherst
 
 We do expect to continue running COVID hospitalization and likely death forecasts too for perhaps at least another year. Case forecasts I’m not as sure about. The expiration of the public health emergency declaration is not (at this point) impacting our ongoing modeling/forecasting work. I suppose we might reconsider that if some states started reporting less data, but the hospitalization data at least is mandated by HHS to be reported through April 2024 I think.
 
