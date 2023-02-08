@@ -1,5 +1,23 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 02/08/2023
+
+### From a statement by a CMS spokesperson about COVID-19 
+
+Here is our response, on background, attributable to the Centers for Medicare & Medicaid Services (CMS) or a CMS spokesperson:
+
+Nursing home COVID-19 vaccination reporting requirements for residents and staff will continue until any additional regulatory action is taken to change it. All of the other non-vaccine reporting requirements are in effect through December 2024. Regardless of the COVID-19 public health emergency (PHE), nursing homes are still required to have an effective infection prevention and control program, which is a longstanding requirement to follow national standards to prevent the transmission of infectious diseases (including COVID-19).
+
+Under the August 1, 2022, Fiscal Year 2023 Medicare Hospital Inpatient Prospective Payment System (IPPS) and Long-Term Care Hospital Prospective Payment System (LTCH PPS) final rule, CMS revised the hospital and critical access hospitals (CAHs) infection prevention and control Condition of Participation so that hospitals and CAHs will continue to report on a reduced number of COVID-19 data elements after the conclusion of the COVID-19 PHE until April 30, 2024, unless the Secretary establishes an earlier ending date.
+
+For additional background:
+
+While the response to COVID-19 is not over, because of the Biden-Harris Administration’s whole-of-government approach since day one, we are in a position where we can effectively start to lift the PHE and the national emergency-related authorities.
+
+For over a year, CMS has been working alongside states, public health departments, and stakeholders for a smooth transition out of the PHE. CMS has also developed a roadmap for the eventual end of the COVID-19 PHE waivers and flexibilities, and is sharing information on what health care facilities and providers can do to prepare for future events. CMS also released provider-specific fact sheets that will help the health care sector transition to non-emergency operations when the PHE ends.
+
+Additionally, we are offering technical assistance to states and engaging in public education about the necessary steps to prepare for the end of the PHE. For additional information, visit CMS.gov.
+
 ## 02/06/2023
 
 ### From a statement by Rebekah Pajak, a Walgreens spokesperson
