@@ -22,7 +22,7 @@ Dr. Walensky, the CDC does not need more authority. It needs robust oversight. I
 
 10:22:01 AM     REP CATHY MCMORRIS RODGERS: Finally, regarding Assistant Secretary Dawn O'Connell's absence. I understand why she's not here today, and I extend my deepest sympathies, condolences to her and her family. 
 
-However, the Administration for Strategic Preparedness and Response is the top official in public health emergencies. ASPR's job is to be prepared. So it's unacceptable that another leader from the administration wasn't prepared to be here today and the assistant secretary's place. There are no excuses, especially given the enormous amounts of resources and responsibilities we've allocated to ASPR over the years. 
+However, the Administration for Strategic Preparedness and Response is the top official in public health emergencies. ASPR's job is to be prepared. So it's unacceptable that another leader from the administration wasn't prepared to be here today in the assistant secretary's place. There are no excuses, especially given the enormous amounts of resources and responsibilities we've allocated to ASPR over the years. 
 
 ...
 
