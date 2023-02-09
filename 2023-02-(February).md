@@ -2,6 +2,136 @@
 
 ## 02/09/2023
 
+### From an interview with David Swayne, a consultant
+
+DAVID SWAYNE, CONSULTANT [00:00:54]
+
+So I'm a poultry veterinarian and trained in infectious diseases for the past 28 years. I was the director at the U.S. Department of Agriculture's Agricultural Research Service, Southeast Poultry Research Lab, which was and continues to be USDA's high biocontainment research facility that's in-house for working on highly pathogenic avian influenza and other very dangerous, I guess very dangerous and non-endemic viruses that we don't necessarily have in the U.S. But research is done there to do it safely, so that preventative strategies can be developed. 
+
+Since then, I've retired, only a month I've been retired. That was the end of December. Great career at USDA. So now I'm just trying to do a little bit of consulting, and doing a little bit of having fun around the house with my wife. Looks like bird flu is taking my priority.
+
+...
+
+DAVID SWAYNE, CONSULTANT [00:02:37]
+
+We can say there are multiple technologies of avian influenza vaccines that are available and used around the world as part of control programs for poultry. 
+
+And it depends on the country, because globally every individual country licenses their own vaccine. So there's not a global entity that does the licensing. It's done in each individual country, by their usually ministry of agriculture or department of agriculture, and they decide if they are sufficiently and scientifically, rigorously tested to be licensed and registered. Then that country would have a second task, which would be to decide if they could be used and how they could be used in their country. 
+
+So yes, there are available vaccines that are used in some countries around the world, and they can be done. They can be used properly and be a tool that helps in control, prevention of highly pathogenic or other types of avian influenza in poultry.
+
+...
+
+DAVID SWAYNE, CONSULTANT [00:04:32]
+
+So two siloed process. The first process is a vaccine technology would have to be licensed by a company through USDA, and that would require them to submit a dossier showing how the vaccine against a virus challenge, and showing the purity of the vaccine, etc., that would all be required to be registered or have a license. And that means the company has the legal authority to manufacture that product because it's safe and effective. 
+
+The second part of that is that they couldn't just start manufacturing and selling it. You would have to, because highly pathogenic avian influenza is a controlled disease, it's an exotic disease to the U.S., then use of vaccine would have to be determined by the U.S. Department of Agriculture, would have to make a declaration that it could be used, and they would only do that in consultation with multiple partners. For example, the state government. And there's a veterinarian that is responsible for the health of the animals in their state, the state veterinarian. And then they also would consult with the poultry production industry, whichever piece of the industry they're talking to, whether it's broilers chickens, whether it's turkeys, or it's breeders, or it's egg-layers, so they would talk to them. 
+
+Now, there are several vaccines that are registered in the United States by several different companies, so they are available if a declaration was made to use in by the Department of Agriculture. And some of those technologies are what we would call non replicating, meaning they're not a live vaccine, meaning you're injecting really a product it's just the proteins with the nucleic acids and then that product, the body of the animal, will produce protective antibodies that would then hopefully protect against a disease. 
+
+So those products can actually be changed pretty quickly to update the vaccine, either the strain of the vaccine or the genetic code of the vaccine, or the proteins within that vaccine, as the field viruses might change that potentially could be exposed. So those can be done very easily in just a few months.
+
+ And so, for future of the U.S. right now, vaccination is not allowed, but it's being discussed. And I'm, of course, involved in those discussions anymore because I'm not an employee, but I understand those are still ongoing between the federal government, the state government and the different parts of the industry.
+
+...
+
+DAVID SWAYNE, CONSULTANT [00:08:03]
+
+It's a very complex issue and every country has to make that decision based upon the facts. 
+
+And, for us in the United States, we are a major global producer of poultry products. It is a major export throughout the world. Multiple countries buy our poultry products, mainly chicken meat, but also turkey meat and some eggs and egg products. So we have a very large global market and we have to make sure that our partners understand that we have this same type of concern about food safety and food security for our partners that we do for ourselves. 
+
+So we look at vaccines as maybe a tool, but we want to make sure our partners understand that, if we use them, we're going to use them in the right the right manner so that they can feel secure and safe, that the products they buy are not products that might contain, say, a highly pathogenic avian influenza virus. That we can be able to tell that there is that virus in there or not. And we would not, as part of our country regulations, that we do not put into the food chain poultry or poultry products that are-- that contain the high path AI virus. And we have to make that same sure to our trading partners.
+
+So that makes that vaccination a little more complex because then you have to have some extra criteria and testing to, you know, show those partners that you are not doing something that is not within your regulations. And just as far as poultry in general, we have vaccination of poultry, a process that's used all over the U.S. for other poultry diseases. And there are several viral diseases, for example, infectious bronchitis is a very common viral disease of chickens. And so most chickens that are grown in the U.S. are vaccinated. 
+
+So chickens, just like people are vaccinated from the diseases that they commonly come in contact with. And so vaccination for influenza is not done currently for poultry in the United States. But there are other diseases, vaccination by itself is not something new. It's used to promote the health of our poultry to keep them healthy. It's just a different type of disease than we usually vaccinate for.
+
+...
+
+DAVID SWAYNE, CONSULTANT [00:11:06]
+
+So the primary issue is going to be the trade. So it's a trade issue. 
+
+Saying that, there are 182 countries that belong to an intergovernmental agent organization called the World Organization for Animal Health. And that organization is the origin and the standards used by the World Trade Organization. So to say, okay, we're going to let these 182 countries agree to trade fairly poultry and poultry products, and here are the rules. 
+
+And so when you look at those rules, they do not prohibit trade in poultry and poultry products if you vaccinate for avian influenza. It says you can't just say because you vaccinate you prohibit. 
+
+But what it says there's a technical issue, and the technical issue is that you have to have adequate surveillance or high path AI. And if you have if you have adequate surveillance, then you can trade. 
+
+So that's -- trade is the big issue, and that's a global trade issue. But there is a little bit of technical part, that we don't have all the pieces worked out, and that's kind of what many countries are working on right now, is what kind of surveillance and how do you do that? So you can then assure the World Organization for Animal Health and all the member countries that you are vaccinating, that you can vaccinate for high path AI, and at the same time you have surveillance to assure them that anything that leaves your country as poultry or poultry products does not contain a highly pathogenic avian influenza virus. 
+
+So that's a little technical issue that is in the works with multiple countries looking at how would they do that. And I think USDA is also looking at how we do surveillance, if we did vaccination. So this is a combination of there is a little technical issue. And then there's also, of course, the trade issue, which, of course, is individual countries. There may be some political views on that. But we have to assure them that we are not going to allow infection of avian influenza in our vaccinated poultry.
+
+...
+
+DAVID SWAYNE, CONSULTANT [00:13:44]
+
+There are several different ways to do this. So, for example, you mentioned sentinel chickens, and I a sentinel chicken or turkey or whatever species you're looking at would be a non vaccinated bird that somehow marks, you could identify them in a flock, and then they would be highly susceptible to avian influenza because they're not vaccinated. And so if the idea is if you get a virus into the flock, then they would be affected and you could identify them and they would become very sick or possibly could even die. So that's your sentinel, that's the sentinel program. 
+
+And you could look at those birds, look for antibodies, but of course, high path AI in chickens doesn't-- they don't survive. So there's no antibodies in the survivors. But you could look for the virus. So that's kind of one way that surveillance program could be done. Sentinel chickens looking for antibodies, which is not going to work for high path or looking for the actual virus. 
+
+And so the other way is you'd vaccinate everybody in the flock. But when you do that, and you have a flock of, say, 20,000 chickens, you're going to have a few birds in there that are going to be missed in the vaccination process. So somebody picks a bird up, and they start to inject it and they forget to pull the trigger, and they let it go, something like that, or they put the needle into the bird. But instead of going into the skin or the skin, it may go all the way through the skin, inject the vaccine outside so you have some birds in that flock that are essentially, unintentionally, not producing a protective immune response. And so those are sort of your naturally built in sentinel birds. You're not putting in sentinels. And so they're the susceptible ones. And so what you would do is you would look at the flock, in a flock of 30,000 chickens, you will have maybe ten birds that may die from natural causes within that within each week. And you would then take those birds and you would sample them looking for the virus. And so we would call that targeted surveillance, looking for the virus. 
+
+And in the United States, as well as most countries around the world, we use a real time PCR molecular test. And that would tell us, at a very sensitive level if,  the bird might have died from a high path AI virus. So it's looking for the virus and it's looking for it in that daily mortality. 
+
+Another way that it can be done, and this is part of the exploration, part of the science, is looking at are there ways you can test environmentally to find the virus. And so back in 2015, I think there were some studies done by colleagues at the University of Minnesota, and they were looking at the water containers that turkeys have called water jugs. And they would look at the biofilm, which is the films on the inside of the water container where the turkeys are out in the house. And they could find the virus there very quickly. And they didn't have to go look at individual turkeys. They could just take a swab and look. So those are the kind of things. 
+
+Now, the other way that some people propose is to look for antibodies in vaccinated birds, that are different types of antibodies produced by different types of influenza viruses. And that can be done. It's much more rigor-- it's a much more difficult process to look for those because you have to get lucky, you have to pick up live birds. You have to handle them, you know, bleed them, take the blood back to a lab, centrifuge it, pull off the the serum and then run a test. So it's a lot more complex. And then you're looking for antibodies to the field virus. And the vaccines must be different in the field. So there's-- it's a much more complex process. And in the end, it's really not about the antibodies. It's about is the virus there? And that's why most surveillance talks about surveillance looking for the virus.
+
+...
+
+DAVID SWAYNE, CONSULTANT [00:18:23]
+
+It is feasible to produce a vaccine strain that would protect against an outbreak virus. If you start vaccinating over time, of course, the field virus does not stand still. The field virus is changing. So you would have to build into any kind of vaccination program, a monitoring program to monitor the virus in the field, to make sure that that virus is not moving away from the vaccine strain. That is, it's becoming antigenically different so that the vaccines would protect against it. 
+
+And we already have in place a great program. It's very analogous to what we would do in agriculture, and that is the human influenza program. And it's based upon surveying around the globe of human influenza infections. And then twice a year, the World Health Organization gets together and they look at that data to say, you know, are the field or good viruses causing outbreaks in humans. This would be for H1A3 human influenza. You know, are they moving away from the official vaccine strains? And if they are, then they would change the vaccine strain. 
+
+And it would be a same kind of process we would do in agriculture. And we already have some countries that have been vaccinated for influenza in poultry that have been doing that kind of program and with good success. An example, would be, Indonesia has been vaccinating poultry for H5 influenza since 2004, I believe, and they have a program in place to monitor the viruses in the field. And if they find that the virus is moving away from the vaccine, they will update the vaccine. And there are other countries that do the same thing.
+
+That's interesting. I didn't know that there were countries that were actively vaccinating for age five. Is Indonesia maybe like one of the biggest examples? Are there other ones I should be thinking about? I don't know, just kind of fishing here. What's what's the best like analog of like a major nation state that's actually embarked on an H5 vaccination campaign in poultry.
+
+So, you know, 
+
+Globally, there are some. The world is divided into different types of countries based on their economies and transparency. So 
+
+Right now, most of the countries that are vaccinating are either what would be classified, I think, by United Nations as as either developing or they call them low income countries. 
+
+...
+
+DAVID SWAYNE, CONSULTANT [00:20:40]
+
+And so Indonesia is the example that has been vaccinating Vietnam is another example, Egypt, Bangladesh, that's probably the three major ones. And then you have transition countries, and there's a couple of those that do. China is one, and they're one of the largest users of vaccine in poultry. You also have Mexico, which is a very large user of vaccine in poultry. So those are probably the major examples. 
+
+And we don't have right now a example of a high income country like the United States or equivalent that is doing vaccination, but there are multiple countries, as you probably know, in the European Union that are studying the same issue, and they're having the same problems as we are with the current outbreaks of high path AI. It's just it's been going on in Europe for a little over a year, longer than it has with us. So they've been they're starting their third year of high path AI outbreaks. 
+
+So there are several countries in Europe that are examining the vaccine question and they they have plans to further along to ours, as far as looking at maybe potentially targeted vaccination come the fall if the virus continues to circulate in the countries.
+
+...
+
+DAVID SWAYNE, CONSULTANT [00:22:23]
+
+With the current strain that's circulating and the genetic name is going to be 2.3.4.4b, it's a Eurasian virus. There is, I'll say, some loose seasonality in that you have increased numbers of outbreaks and declining outbreaks depending on the timing of wild bird migration through an area that contains poultry or, depending upon infection of possible resident aquatic birds in that population. 
+
+So for us in North America, and just speaking about this past year, of course, the cases increased in the winter of 2022 through mid-spring, and then they started declining in the summer. The case numbers were down.
+
+So the decline in the summer of 2022 and the reasoning behind that is, is that the wild birds, these are quite migratory bird species that were the major source of the virus and spreading the virus, they moved northward into their summer breeding grounds in Canada and Alaska, some parts of the northern part of the United States. And so therefore that central part of the U.S., southern part, didn't have as much virus available. There was some still present in some of the resident birds, but because of the movement of so many of the migratory species that the numbers were decreased. 
+
+And on top of that, in the summer, of course, is warmer time. The viruses survive as well in the environment, so it doesn't hang around as well environment to transmit as well. So that probably contributes to it. And then as the migratory birds, the dabbling ducks, move from their summer breeding grounds in the northern part of the northern hemisphere southward, then you start seeing increase in the number of outbreaks. And that's what we have seen in the in the curves of outbreaks for the United States this past fall.
+
+...
+
+DAVID SWAYNE, CONSULTANT [00:25:30]
+
+I think the other final thing to emphasize is that the vaccine by itself is not the solution. That we have to continue in our poultry producers into practicing the high level biosecurity to shield their birds against exposure to wild birds that could carry the virus, or being careful in movement of people and equipment from a contaminated environment like the outside inside, to make sure they don't carry the virus in. And so biosecurity really is the first line of defense, and any vaccination that might be done is only sort of another layer of protection, sort of an insurance policy. 
+
+...
+
+DAVID SWAYNE, CONSULTANT [00:27:00]
+
+I think the word is trigger points. What is the trigger point of when you might use vaccination? And that's what they're looking at. Is it so many birds in a poultry farms in an area getting infected? Or is it a certain amount of economic loss? Or is it because a neighboring state has the virus in poultry, and you're concerned? So there's those are really the tough, tough questions, which I cannot answer for sure. But those are the trigger points.
+
 ### From an interview with Erin Spackman of the USDA
 
 ERIN SPACKMAN, USDA [00:00:52]
