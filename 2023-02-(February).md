@@ -144,8 +144,6 @@ ERIN SPACKMAN, USDA [00:01:46]
 
 So there are vaccines that have been created or have been designed that should be able to be used. But most of them haven't been tested yet against the current strains in the U.S. and what actual vaccine stocks are available, that would be a question for the manufacturers.
 
-Okay. Do you mind maybe just giving me a little bit of background then on what when you say that they haven't been tested yet, but they have been developed. I mean, are we talking about like what platforms? Just help me kind of understand some background on like what are the potential candidates that exist.
-
 ...
 
 ERIN SPACKMAN, USDA [00:02:31]
