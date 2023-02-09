@@ -545,7 +545,95 @@ So there's effort there to the sustained funding. One of the things that we need
 
 ...
 
+DEB HOURY, CDC (ACD 3) [00:02:15]
 
+I just want to mention fiscal year 2022, Congress directed the Secretary of Health and Human Services to establish a task force that included participation from outside stakeholders and subject matter experts to evaluate what contributed to the shortcomings of the first COVID 19 test and what policies, practices, and systems should be established to address these issues in the future. 
+
+Through an agreement with HHS and Congress, the Advisory Committee to the Director, through the laboratory work group, has served as the task force requested by Congress. CDC welcomed the in-depth review of the work conducted of its laboratory policies, practices, and systems, under the direction of co-chairs, Dr. Jill Taylor and Jeff Sharfstein, and we look forward to hearing the presentation of their work over the past six months. I truly want to thank them, as well as the CDC staff that provided a lot of time and input, and the lab work group of what I believe will be a comprehensive review of action steps and discussion. 
+
+...
+
+JOSHUA SHARFSTEIN, ACD (ACD 3) [00:14:09]
+
+What we found in our document requests in interviews is that there was not a plan for how CDC could develop and scale a test in this circumstance of a pandemic rapidly. So it just-- there was no such plan. There was no in case of emergency, break class, inside is the plan. 
+
+Instead, what CDC was really relying on was something called a graduated response framework, which was a document that was supposed to support responses that were too big for just one office to do, but too small for agency wide activation, and for really the key weeks of test development, CDC was operating under a graduated response framework. The overall incident command had not been activated. 
+
+You know, at that time it wasn't really clear what was happening with the COVID. And so it was a less than full agency activation, and there was no clear plan for how to develop a test in that in that circumstance.
+
+...
+
+JOSHUA SHARFSTEIN, ACD (ACD 3)[00:15:53]
+
+Here's an example of what it means to not have a plan. The same lab had to be relied upon for both the primers and probes, as well as the positive control. So it's obviously a risk when you are in manufacturing the positive control in the same lab that you're doing the actual probes, and that created a risk of contamination. But the CDC felt like it had no reasonable alternative approach. 
+
+Now, I should be clear, it's known actually, in fact, the CDC's conclusion was that it wasn't actually in the lab where it was manufactured that the contamination occurred. But nonetheless, everybody saw it as suboptimal to have to manufacture these things in the same place. But there was no plan for what to do when you didn't have the virus itself, and you had to actually manufacture the positive control, and so they wound up having to do it in the same lab.
+
+...
+
+JOSHUA SHARFSTEIN, ACD (ACD 3) [00:18:05]
+
+So the second major issue is ineffective governance. So there were three different labs at CDC that were involved in manufacturing the tests, but they were not led by someone whose job it was to oversee that whole process. That just did not happen. The labs were just engaging based on their job descriptions. There was no point in coordination responsibility across these labs. If you were to say who's responsible, who's empowered to make this test the right way across all these different labs that are participating, there wasn't someone in that role. There was no clear governance like that. 
+
+And that's true prior to the emergency. It was also true during the graduated response, and it was even true during the incident management mobilization, because one of the labs was not included as part of the incident management structure. So it was really a big gap in governance that everybody was sort of doing their job, handing it off to the next lab, or just doing what the other lab asked for, without somebody thinking like, is this a good idea? And that created the potential for additional problems. 
+
+...
+
+JOSHUA SHARFSTEIN, ACD (ACD 3) [00:19:13]
+
+Here's an example of this. There are few examples of the consequences of ineffective governance, but one example is that it caused delays in understanding the scale and cause of test issues. There wasn't anyone who was empowered and responsible for seeing these issues across the different labs. In addition to the fact that one lab made the positive control and the probes in the same place, there was another lab which was storing the positive control near where some of the tests were. And it's thought that that could have been where the contamination occurred. 
+
+In addition, once problems started happening, the incident management leadership, which in a crisis is really responsible for the development of the tests and for everything to happen, was not even made aware of the performance issues. The flow of information was not effective. So even when you had, somebody who is nominally in charge of the tests, they were very frustrated that they couldn't get information about what was happening and were learning about it kind of after the fact. They did not know, for example, that the tests had failed the quality control step. 
+
+...
+
+JOSHUA SHARFSTEIN, ACD (ACD 3) [00:21:24]
+
+So the third major area of the causes of the causes were inadequate quality control, quality assurance, and regulatory oversight. 
+
+One of the challenges that CDC has is that research and clinical lab spaces intermingled and that creates different risks because there's not a clear quality management system for the clinical space. CLIA is a law that we'll talk about on the next slide, I believe, but it's a law that's supposed to assure quality in labs, but it is really for tests that are done at the lab. So it does not apply for the test made for the state and locals. And CDC did not rely on its CLIA office for oversight. So you didn't have a clear quality system coming in from CLIA. 
+
+And then you might wonder, well, what about the FDA, which was reviewing the specs on the test? The failed quality control came actually after the CDC application to FDA. FDA is looking more at some of the design issues, not so much the quality control. And so that also was not able to catch the problem. 
+
+The biggest overall issue is that there was not a clear quality assurance system to oversee the test development. And one thing that I learned in this process, not being a lab specialist myself, as we talked to people in the work group who do this for a living, is that having a clear quality system for a lab is like is like the air they breathe and really understanding what each step what, what a test has to do at each step to proceed to the next step through the quality system, is really important. And that was missing for this test and that level of clarity.
+
+...
+
+JILL TAYLOR, ACD (ACD 3) [00:23:23]
+
+The research and clinical space were intermingled. We also told that a scientist in the lab might be doing clinical testing in the morning and then research in the afternoon, and that's to us, a vulnerability, especially in emergency situations where time is of the essence, you're moving very quickly. You really need to know what system you are working under. 
+
+...
+
+JOSHUA SHARFSTEIN, ACD (ACD 3) [00:26:43]
+
+Typically when a new test is developed, there are sort of a series of gates that the test goes through. There are people who will review the test to make sure that it's right. It's not all on one person to make all the decisions and then put the test out. And during that process, there may be certain steps that you go through, including using computer models to predict design failure. And in fact, when CDC went back and used a computer model on that N3 probe, it predicted design failure. It's unclear whether that was ever done in that control process. 
+
+The other thing that a test design process would do is specify the criteria for releasing the test at the end. And so when the test was released, even after a failure, it indicated that something was off in the design process. So that was another fundamental cause of the more proximate failures. 
+
+...
+
+JOSHUA SHARFSTEIN, ACD (ACD 3)[00:35:09]
+
+I should say that just to be clear, while it may read like a mystery that we're unfolding, the CDC helped us unfold this, And so we were learning from people at CDC, who spent a lot of time thinking about what what went wrong, in order to put this assessment together. This is not sort of figured out around CDC, this is figured out with CDC.
+
+And I just want to add to that there is absolutely no gotcha aspect to this report. And the CDC were incredibly. Forthcoming and honest. And so the whole tone of the group was very much. How can we help?
+
+...
+
+JOSHUA SHARFSTEIN, ACD (ACD 3) [00:38:01]
+
+We heard from Dr. Walensky that there will now be a senior laboratory leader reporting directly to the immediate office. So that that is a major step for the agency in this regard. 
+
+The second thing I would say is that there are a lot of issues that we didn't focus on like the difficulties scaling the tests. What was the problem with the gaps in all those supply chain issues. Big issues in testing that happened that really weren't part of the CDC is making this first test. 
+
+But the the workgroup felt like it be great for the person who is the lab leader at CDC to also be related to all those problems out there, that what CDC-- CDC is part of a lab development system for the country, not just focused on this one discrete task of creating the first test. And it's really important for CDC to fit into that system. And there needs to be leadership coming from CDC, convening people where necessary, to get to those bigger issues. So having someone at a very, very high level, it's both to assure quality and other things that we'll get into within the agency, but also for this critically important role nationally intersecting with the private sector, with FDA and with CMS and with others.
+
+...
+
+DEB HOURY, CDC (ACD 3)[01:31:33]
+
+The one piece of housekeeping, I'll just say while I have the floor, as you know, as you review the workgroup report and if approved, then the report will be transmitted to HHS and that takes about 30 days to review and respond from HHS. That will then be published to the website. So for folks that are tuning in or workgroup members that want to revisit or share, it'll be about six weeks before the report will be publicly available on our website. 
 
 ## 02/06/2023
 
