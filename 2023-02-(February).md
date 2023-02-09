@@ -1,5 +1,155 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 02/09/2023
+
+### From an interview with Erin Spackman of the U.S. Department of Agriculture
+
+ERIN SPACKMAN, USDA [00:00:52]
+
+My training is in virology and specifically I've worked on poultry health. So viruses that affect poultry and avian species. And within that, vaccines are a fairly important control measure for a lot of poultry diseases. So I've been involved in research with avian influenza vaccines for about 20 years.
+
+...
+
+ERIN SPACKMAN, USDA [00:01:46]
+
+So there are vaccines that have been created or have been designed that should be able to be used. But most of them haven't been tested yet against the current strains in the U.S. and what actual vaccine stocks are available, that would be a question for the manufacturers.
+
+Okay. Do you mind maybe just giving me a little bit of background then on what when you say that they haven't been tested yet, but they have been developed. I mean, are we talking about like what platforms? Just help me kind of understand some background on like what are the potential candidates that exist.
+
+...
+
+ERIN SPACKMAN, USDA [00:02:31]
+
+Based on what's been used historically in vaccines that we test in our lab for other outbreaks, there is an inactivated vaccine. 
+
+So it's an inactivated vaccine, and it's similar to the human seasonal flu vaccine. There are some differences, but it's the same kind of idea. Just killed virus. 
+
+And then there are some vaccines in different platforms where they're vectored in other viruses. And those kind of vary what's available, and how much they've been tested. They're used for other viruses regularly, I should say that. So the question would be just developing those specifically for the avian influenza strains currently in the U.S.
+
+There are some other experimental platforms out there. People looked at something called virus like particles, which is well, it's very similar to the inactivated vaccine, there are just some technical differences. It behaves like a killed vaccine.
+
+...
+
+ERIN SPACKMAN, USDA [00:04:07]
+
+Not yet. So not for a couple of years.
+
+We do testing again, and that's one thing our lab is fairly heavily involved in is testing the vaccines. We just haven't been able to test them yet against the current strains that are here. That's forthcoming.
+
+...
+
+ERIN SPACKMAN, USDA [00:04:45]
+
+There are a lot of moving parts to this kind of testing. And some of it is just pure logistics of getting everything in place to do the testing, getting the vaccines that are updated, getting things from parties that are involved, different manufacturers, that kind of thing. So it's really kind of a logistical question.
+
+...
+
+ERIN SPACKMAN, USDA [00:05:34]
+
+They are challenge studies that are okay. It'd be kind of similar to human trials, in the sense that we're actually vaccinating animals and seeing if they're protected.
+
+...
+
+ERIN SPACKMAN, USDA [00:06:12]
+
+So the actual, because we have to vaccinate and then wait for immunity to develop, and then process all the samples and collect the data afterwards, from end to end, we're talking 2 to 3 months.
+
+...
+
+ERIN SPACKMAN, USDA [00:07:18]
+
+And there's a lot of examples of that. And most of these diseases will probably not be familiar to you, but one would be infectious bronchitis virus, Newcastle disease virus, infectious bursal disease virus. There's a lot of them that are routinely vaccinated for in the U.S.
+
+...
+
+ERIN SPACKMAN, USDA [00:08:16]
+
+So we provide the data to whoever supplied the vaccine and our stakeholders, our regulators, whoever needs the data, and eventually it's published in peer reviewed publications. So our goal is to produce that data and share it with whoever's interested.
+
+...
+
+ERIN SPACKMAN, USDA [00:09:15]
+
+We are actually not in that line of licensing and registration. We're outside of the regulatory. So our goals are really to look at the scientific side of does it work. Within USDA, there's a group called the Center for Veterinary Biologics, and that's the group that is sort of the FDA analog. And they work directly with the vaccine manufacturers for all the licensing process, that whole process. Our data doesn't really inform that.
+
+...
+
+ERIN SPACKMAN, USDA [00:10:31]
+
+And I think part of what makes it a little bit difficult is the whole process can happen without what our lab does, kind of providing an independent evaluation that's kind of outside of the manufacturer or outside of that process and just purely scientific. 
+
+If we do this process, is this vaccine going to work under these conditions? 
+
+The actual time from, and whether you go from development to putting it in a flock, that's really variable because many of the processes for different vaccines-- so I mentioned inactivated vaccines, that timeline would be different from one of the vaccines that's put into a vectored system. So there's a lot of variability there. 
+
+And I think what you're kind of getting at is, okay, if we wanted to use the vaccine, what would that timeline be? And that's-- it's really kind of hard to say because, one thing, if we don't plug into that and it's going to vary. There are a lot of kind of factors that go into it depending on the type of vaccine and where it is in the. How long does it take to manufacture those kinds of things?
+
+...
+
+ERIN SPACKMAN, USDA [00:13:00]
+
+So it's one of those things that is in the pipeline. But it hasn't been-- we haven't done-- the testing hasn't been completed, but it is getting on the calendar, if that makes any sense.
+
+...
+
+ERIN SPACKMAN, USDA [00:16:14]
+
+This is kind of another area where we were kind of looking at the different variants, and how vaccines might affect them. And there are differences between different lineages of virus in different parts of the world. So the viruses in the U.S. and the viruses in Europe, they are very close cousins. So they're not the same, but they're pretty closely related.
+
+QUESTION [00:16:43]
+
+And you said that the virus that is here in the United States for this outbreak is substantially different than the ones that previous vaccines have been-- that your lab has tested against. Is that right?
+
+ERIN SPACKMAN, USDA [00:16:57]
+
+Yeah. It's different enough that we feel that we need to test it again, that we need to test against the modern isolates.
+
+...
+
+ERIN SPACKMAN, USDA [00:17:48]
+
+So the overall lineage is called Goose Guangdong 1996. And within that lineage have branched off since 1996. Kind of the descendants of that lineage have gone down into what we're calling different clades. 
+
+So that would be somewhat like the different SARS-CoV-2 variants. You know, it's an imperfect analogy, but what's in the U.S. is currently called clade 2.3.4.4b. What was in the U.S. years ago was related to that. And they are cousins way back somewhere, clade 2.3.4.4c. So believe it or not, just that little bit, is just a little bit of change and how the virus evolved over the years and different parts of the world. 
+
+Within that clade 2.3.4.4 throughout the world, I think we have got A through F now or maybe up to A through G or H at this point. And those are just kind of how the sub clades are labeled.
+
+...
+
+ERIN SPACKMAN, USDA [00:19:35]
+
+And that's actually testing I did myself. So what we do is we do a test that compares the antibody response, how well the antibodies react to a specific virus. And so we took antibodies to the older virus and the new virus, and checked how they cross reacted with each other, kind of in a matrix. And so by doing that, we can see that the amount of reactivity between the virus in 2014-2015 and now is reduced.
+
+On the test, it's a twofold reduction, but that makes it sound a lot closer related than it is. In vaccine-speak, it means it's starting to drift away. So we wouldn't have as good protection. But how much protection, whether or not-- I guess I should put it this way. It's far enough that we feel like we need to that we need to retest the vaccines.
+
+...
+
+ERIN SPACKMAN, USDA [00:21:06]
+
+So the vaccines in 2014-2015, the vaccines that were, what we call well-matched, so that the immune system saw them. So in SARS-CoV-2 speak, it'd looking at like the original virus versus a far variant, that the original viruses and vaccines were well-matched. So they protected well. 
+
+So there was good protection back then. So, they were efficacious back then.
+
+...
+
+ERIN SPACKMAN, USDA [00:24:08]
+
+Almost all of them are just direct shots.
+
+QUESTION [00:24:11]
+
+Okay. Does it go into the wing? Or like where where in the chicken does it go into?
+
+ERIN SPACKMAN, USDA [00:24:19]
+
+Yeah. So depending on the shot, it either goes like subcutaneously, and that'll often go either in the nape of the neck or sometimes in kind of loose skin around the breast muscle. Or they can be intramuscular, and  kind of like us, it will go into the thigh.
+
+...
+
+ERIN SPACKMAN, USDA [00:25:36]
+
+People that people may say there are vaccines available, and the confusion will that be, well we get back to the, the vaccines were made many years ago. So we have them technically either available, technically either licensed, but it gets back to that vaccine match issue. And that's kind of the-- I think so that's the big question. If you kind of hear different things about why we're at different stages and why I'm hemming and hawing, that's why. Because historically there are vaccines available. But there's a question about whether or not they would actually have any positive effects or how much. It's a gradient, it's not black and white. 
+
 ## 02/08/2023
 
 ### From Beth Breeding, a spokesperson for Boehringer Ingelheim Animal Health USA
