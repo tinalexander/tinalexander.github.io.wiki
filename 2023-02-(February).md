@@ -2,6 +2,10 @@
 
 ## 02/08/2023
 
+### From Beth Breeding, a spokesperson for Boehringer Ingelheim Animal Health USA
+
+“Boehringer Ingelheim is monitoring discussions in the United States regarding avian influenza vaccination. As U.S. officials determine the best path forward, our industry experts continue to actively support the poultry industry in its ongoing efforts to enhance biosecurity and prevent additional avian influenza occurrences.”
+
 ### From a [hearing](https://twitter.com/HouseCommerce/status/1623334158016602114) by the House Energy and Commerce Committee
 
 10:04:33 AM     REP MORGAN GRIFFITH: The NIH has been reluctant to answer our inquiries on issues such as EcoHealth withholding data, potentially double billing the federal government, and missing laboratory notebooks and electronic files that were supposed to be delivered to the NIH by EcoHealth. 
