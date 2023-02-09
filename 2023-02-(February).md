@@ -2,7 +2,7 @@
 
 ## 02/09/2023
 
-### From an interview with Erin Spackman of the U.S. Department of Agriculture
+### From an interview with Erin Spackman of the USDA
 
 ERIN SPACKMAN, USDA [00:00:52]
 
