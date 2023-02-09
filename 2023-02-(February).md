@@ -2,6 +2,10 @@
 
 ## 02/09/2023
 
+### On background from a spokesperson for ASPR
+
+Influenza strains of pandemic potential change over time and multiple new strains circulate in animals every year without leading to sustained human-to-human transmission, making stockpiling of hundreds of millions of doses of vaccine against each circulating strain impractical. Therefore, the U.S. government has a preparedness program that enables a rapid response to influenza strains as the strains evolve. As part of this program, the Biomedical Advanced Research and Development Authority (BARDA) works with private industry partners to make and test small quantities of updated vaccines that match new strains of influenza viruses with pandemic potential as they emerge in case any of them drive sustained human-to-human transmission, while at the same time, supporting manufacturing capacity to allow for large-scale vaccine production when needed.
+
 ### From an interview with David Swayne, a consultant on bird flu
 
 DAVID SWAYNE, CONSULTANT [00:00:54]
