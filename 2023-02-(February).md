@@ -2,6 +2,10 @@
 
 ## 02/09/2023
 
+## From Brian Spencer of the Colorado Department of Public Health and Environment
+
+There were 28 cases of invasive group A strep in children under the age of 18 years old reported in Colorado during 2022, but official and final case numbers may change as additional information is collected. A majority of the cases in 2022 were reported during November and December. We continued to see some cases reported during January 2023, but far fewer than in previous months, possibly due to the decrease in respiratory illnesses like COVID-19, flu, and RSV that can contribute to group A strep infections. 
+
 ### From a CDC spokesperson about rates of iGAS in 2022
 
 Prior to the COVID-19 pandemic, around 150-160 [invasive group A streptococcal](https://urldefense.com/v3/__https://www.cdc.gov/groupastrep/igas-infections-investigation.html__;!!CxwJSw!IBjqCEOEhgzQUBIlUHImC7nvu9VDE6wYowkY_iFJNGrNAtI8DPVwq6tyTgaUoIwsGpbWmX9SZw$), or iGAS, infections in children were reported each year from the 10 sites participating in CDC’s [Active Bacterial Core Surveillance System (ABCs) | CDC](https://urldefense.com/v3/__https://www.cdc.gov/abcs/index.html__;!!CxwJSw!IBjqCEOEhgzQUBIlUHImC7nvu9VDE6wYowkY_iFJNGrNAtI8DPVwq6tyTgaUoIwsGpYXoUlUWw$). Given that the population covered by ABCs for group A strep surveillance is around 10 percent of the total U.S. population, this corresponds to approximately 1,500-1,600 iGAS infections in children nationwide each year. The majority of these infections pre-pandemic were consistently reported between January and June each year.
