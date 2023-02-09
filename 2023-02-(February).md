@@ -2,7 +2,7 @@
 
 ## 02/09/2023
 
-### From an interview with David Swayne, a consultant
+### From an interview with David Swayne, a consultant on bird flu
 
 DAVID SWAYNE, CONSULTANT [00:00:54]
 
