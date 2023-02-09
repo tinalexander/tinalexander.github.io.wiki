@@ -90,14 +90,6 @@ And we already have in place a great program. It's very analogous to what we wou
 
 And it would be a same kind of process we would do in agriculture. And we already have some countries that have been vaccinated for influenza in poultry that have been doing that kind of program and with good success. An example, would be, Indonesia has been vaccinating poultry for H5 influenza since 2004, I believe, and they have a program in place to monitor the viruses in the field. And if they find that the virus is moving away from the vaccine, they will update the vaccine. And there are other countries that do the same thing.
 
-That's interesting. I didn't know that there were countries that were actively vaccinating for age five. Is Indonesia maybe like one of the biggest examples? Are there other ones I should be thinking about? I don't know, just kind of fishing here. What's what's the best like analog of like a major nation state that's actually embarked on an H5 vaccination campaign in poultry.
-
-So, you know, 
-
-Globally, there are some. The world is divided into different types of countries based on their economies and transparency. So 
-
-Right now, most of the countries that are vaccinating are either what would be classified, I think, by United Nations as as either developing or they call them low income countries. 
-
 ...
 
 DAVID SWAYNE, CONSULTANT [00:20:40]
