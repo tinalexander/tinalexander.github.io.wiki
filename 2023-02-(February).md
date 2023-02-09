@@ -2,6 +2,66 @@
 
 ## 02/09/2023
 
+### From a background briefing of reporters by HHS officials on PHE ending
+
+HHS OFFICIAL 1 [00:01:08]
+
+I'll start off with what actually happened today, which is that the secretary sent a letter to the governors advising that, as of February 11th, he's renewing the COVID-19 public health emergency for 90 days. 
+
+This action is based on some of the most recent COVID-19 trends. He also advised them that he intends for this to be the final renewal of this PHE, meaning that this renewal would expire on May 11th, 2023. 
+
+...
+
+HHS OFFICIAL 1 [00:13:42]
+
+As we've been doing the prep for this call and these materials for today, we've gotten a ton of incoming on the CMS questions. And so in response and again, this goes back to my point that we'll be continuing the conversation, we'll plan to -- CMS plans to put out a fact sheet or more information, probably early next week, to get more in depth into some of these questions. So a little bit more than the two bullets in the roadmap, and maybe a little less than the hundreds of pages on the roadmap. Everything for is already out there in the public domain. But we need we know we need something more digestible. So they're working on that now.
+
+...
+
+QUESTION [00:14:23]
+
+First, can you clarify something about the fact sheet? I see there's like a reference in here to the resources for the USPS testking kit program and then obviously ICATT. What do the resources look like now? And is it realistic to expect that to continue, say, through the end of this year?
+
+HHS OFFICIAL 1 [00:14:40]
+
+I think we're continually assessing the status of those programs. 
+
+I think the point there, and I want to underscore this, is that although some of the Medicare coverage for OTC tests is going to end with the end of the year, there are other programs that will buffer this. 
+
+There's going to be no cliff for the access that Americans have to tests and those are two examples, but those are subject to ongoing appropriations and ongoing resource needs. And we'll try to stack up and see where those are as we go here.
+
+...
+
+QUESTION [00:15:10]
+
+One separate question. Can you clarify whether you expect the COVID vaccination requirements for, both on the Medicare side as well as for international travel, is that something that can extend beyond the May 11 deadline? Or is that tied to those authorities in some way? Thanks.
+
+HHS OFFICIAL 1 [00:15:26]
+
+I'm going to defer on the legal ramifications of that. I will only say that, as we stated in the the administration statement of position on the bill that was on the floor yesterday, I think this is another piece that we'll be reexamining as we head towards the end of the PHE. And so this is under active discussion.
+
+...
+
+HHS OFFICIAL 4 [00:16:20]
+
+So lab data for COVID 19 come to CDC through the states. There's a mandate through the CARES Act that says, while the public health emergency is in place, individual labs that are performing COVID tests must report those tests to the state. And then the state sends those data to CDC. 
+
+Once the public health emergency is no longer in place, there's no longer implementation of that part of the CARES Act, which means that those data from independent labs do not-- they're not mandated to go to the states. 
+
+They can still choose to voluntarily send it to the states, and the states are then required to send it to CDC. So we will continue to receive any data that are voluntarily sent from labs to states, so that we can report on positive lab tests and negative lab tests. 
+
+But unfortunately, we won't know which labs are and are not doing this voluntarily, and we won't know if they're sending everything that they're receiving or part of what they're receiving. So it makes it challenging for us to use a metric such as percent positivity after the end of the public health emergency.
+
+...
+
+HHS OFFICIAL 4 [00:29:27]
+
+Right now at CDC, the majority of our metrics that we use to understand what the COVID 19 community level is in each county across the country should rely on data that we will continue to receive after the end of the public health emergency. So COVID 19 community levels are based on cases in an individual community, which we'll continue to receive from local public health through case report forms. They're also based on hospitalizations, both overall hospitalizations for COVID 19 and new admissions for COVID 19. And those are data that will continue to be reported through CMS to CDC, so that we can continue to report COVID 19 community levels. 
+
+We also have other metrics at CDC. Community transmission is a metric that we used previously to help understand how COVID was impacting various communities, and we continue to use to help inform infection prevention and control measures within hospitals. Community transmission relies on cases which we'll continue to receive, but also on percent positivity, which requires knowing both positive and negative tests in an individual community. 
+
+So we at CDC are doing the work right now to understand where we are using community transmission, what other metrics might be useful for hospitals as they think about infection prevention and control, and how we can make sure we're leveraging the data we do receive to inform communities as to what they need to do to protect themselves from COVID 19.
+
 ### From Brian Spencer of the Colorado Department of Public Health and Environment
 
 There were 28 cases of invasive group A strep in children under the age of 18 years old reported in Colorado during 2022, but official and final case numbers may change as additional information is collected. A majority of the cases in 2022 were reported during November and December. We continued to see some cases reported during January 2023, but far fewer than in previous months, possibly due to the decrease in respiratory illnesses like COVID-19, flu, and RSV that can contribute to group A strep infections. 
