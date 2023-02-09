@@ -499,6 +499,54 @@ DR ROCHELLE WALENSKY, CDC (ACD 1) [00:54:57]
 
 High on my radar. We've already been in touch with our teams as to where we are with both surveillance and detection, as well as our USDA colleagues and the detection in the avian population as well. In fact, I know I have a I have a hearing tomorrow and a briefing the next day on exactly that issue.
 
+...
+
+DR JULIE MORITA, ACD  (ACD 2) [00:00:16]
+
+I wanted to update you on what the what happened to the ACD recommendations that we all submitted to HHS. They were approved and accepted by HHS. So that's exciting to hear. 
+
+And I, just as a reminder, so you all remember what it is that we all approved last time we met, was that there were three priority areas to improve essential data exchange between health care and public health systems. 
+
+And the first was really focused on defining the minimal data set necessary for core public health data sources. The second was to establish public health data system standards and certification. And the third was really, as it relates to as Dr. Walensky mentioned earlier, how there are limitations in terms of the authorities that CDC has. We made a recommendation regarding establishing data use agreements and frameworks that could be put in place, even though there isn't a whole lot of authority that CDC actually has. Next slide, please. 
+
+So just to get a little bit deeper into each of the recommendations, I thought I would just provide you with a little bit more detail about each one of them, and then we'll ask Jen Layden, I think she's joined us as well to give a little update on what happens next. 
+
+But first, in terms of defining the minimal data necessary for core public health data sources, it was really-- our recommendations is CDC in consultation with the states, tribal, local, and territorial partners and with input from health care and federal agency partners that they should actually develop and regularly update a list of data elements that constitute the minimal data necessary for disclosure to CDC for public health activities. And then also, there was a follow up recommendation to work with states to develop a list of data elements that would be reportable to the STLTs as well. So it didn't just stop at the CDC level, but it went on to the state, local or tribal territorial level as well. Next slide, please. 
+
+The second was really establishing public health data, system standards and certification. So the recommendation was for CDC in collaboration with STLT partners and the Office of the National Coordinator for Health Information Technology, or ONC, and that they should develop and implement a coordinated, phased approach to certification, which to start with expanded guidance for public health criteria, moved to requirements, and ultimately advance to certification. So as has been done for health care system, public electronic health record systems, this is a certification process that would be done for public health data systems as well. Next slide. 
+
+And then the third was to establish data use agreements and frameworks, recognizing that CDC doesn't necessarily have the authority that they need. The feeling was that CDC, in coordination was STLT partners, could actually establish a proactive approach for data use agreements and to streamline the process. So we're really looking at umbrella kind of an approach that would standardize language, provide standardized language for core components of data use agreements, to address the common challenges. And then looking at ways to leverage sharing data expectations through federal funds, through some of the assistance program mechanisms like grants and cooperative agreement. So that's what that second-- the third recommendation actually entails. 
+
+...
+
+DR JENNIFER LAYDEN, CDC (ACD 2)[00:03:46]
+
+Really excited to see the both the endorsement as well as the approval by HHS for these recommendations. I think these were felt to be really strong and important steps that we take to promote the sharing and exchange of data across the public health ecosystem. 
+
+Now that the approval is in place, the next steps are to really lay out an implementation plan. We're excited to move forward with this. There is some ongoing work already that is occurring around minimal data sets, particularly for case data, both as part of the case surveillance system as well as looking at some response standpoint. 
+
+In doing this, we will need to work very closely with our partners, state and local partners, to develop some of the language and get to a consensus on some of these critical aspects around DUAs, as well as the minimal data necessary, and identify some of the challenges and barriers as we lay out the implementation plan for standards and certification. 
+
+So a lot of work to come, both within CDC to bring the team together for these three recommendations, but also doing it really closely with our partners. 
+
+...
+
+DR JENNIFER LAYDEN, CDC (ACD 2) [00:13:21]
+
+So there's been some really good estimates, both CSTE and HIMSS, on the cost of DMI modernization. And the costs that are projected are much higher than certainly funds that are available.
+
+If there's continued effort to continue to update those, to be as to reflect the reality of the situation, we do hear, I would say quite often, from states and locals, the concern of of investing in something not knowing their ability to sustain that long term. So that is a challenge that we hear and recognize to be a real challenge for states and locals, and at the federal level. 
+
+For CDC, as we are standing up the proposed new Office of Public Health Data Surveillance and Technology, one aspect of that work and function of that office is to define a public health data strategy. In doing so, one of the things that we think is critical is to outline the priority work for the next couple of years, recognizing that the funds as well as the bandwidth, our personnel and resources and time, don't enable us to do everything   right at once. And so to really articulate from a public health response readiness, and to support those core missions across public health, what do we want to prioritize for the next couple of years? 
+
+As we're standing up the new office, our goal is to disseminate that and also work very closely with our partners to support the alignment on that, recognizing, when we're talking about some of this core priority work in the core data systems, the exchange of the data occurs across the ecosystems we have to-- the more we can be aligned on that to better.
+
+So there's effort there to the sustained funding. One of the things that we need to start looking at is what that sustained funding model looks like, as more and more jurisdictions are going to cloud migration. The reality of that is the costs are quite high. And how do we support that in a way that enables the sustained functions, and not have to take a step backward to some of the progress that has been made across the jurisdictions?
+
+...
+
+
+
 ## 02/06/2023
 
 ### From a statement by Rebekah Pajak, a Walgreens spokesperson
