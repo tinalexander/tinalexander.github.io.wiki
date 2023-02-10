@@ -50,7 +50,7 @@ We have similar clinical endpoints that we're measuring across those protocols s
 
 DR GARY GIBBONS, NIH [00:42:02]
 
-We anticipate that a lot of the participants in the clinical trial interventions will come from the broader community of patients suffering from long COVID. And so, in fact, there has been enough interest already that there are over 20,000 individuals in contact to recover and have suggested some interest in participating in clinical trials. 
+We anticipate that a lot of the participants in the clinical trial interventions will come from the broader community of patients suffering from long COVID. And so, in fact, there has been enough interest already that there are over 20,000 individuals in contact to RECOVER and have suggested some interest in participating in clinical trials. 
 
 So we're formulating a registry where we can have individuals interested in participating in these clinical trials sign up as they start to be launched in the next several months. So we look forward to that being a very large pool of individuals who are willing to participate in these studies to help us understand what we can help relieve their suffering.
 
