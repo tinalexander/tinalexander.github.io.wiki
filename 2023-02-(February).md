@@ -2,6 +2,64 @@
 
 ## 02/10/2023
 
+### From a virtual event with Robert Califf and the Alliance for a Stronger FDA
+
+DR ROBERT CALIFF, FDA [00:18:27]
+
+I think advisory committees is an area where we need to do a lot of work. They've sort of-- I've come to think of it, many things in government as sort of like artificial intelligence algorithms. If you develop one and you just leave it in place, it deteriorates over time and veers in directions you don't expect and you need to be maintaining it. 
+
+...
+
+DR ROBERT CALIFF, FDA [00:22:29]
+
+It was interesting that it came up in the hearing, I think on Wednesday, and I think-- I think the comment that advisory committees are like democracy, they're messy, is something that we really need to embrace because people will say, "well, you didn't, FDA decided differently than the advisory committee or there were advisory committees that were unhappy." You know, all those kind of things are going to happen. If you had advisory committees where everyone agreed and everybody was happy, you wouldn't need to have a committee meeting. You should spend your time doing something else. 
+
+And so-- but I think, I used to be a advisory committee chair back in what I call the good old days of advisory committees, and the amount of paperwork, the difficulty of dealing with potential conflicts that we think about rare diseases as an example, show me an expert in a rare disease who's not spending time working on therapeutics for that disease. And then you automatically have what traditionally is a conflict. 
+
+And yet, if you look inside the FDA, what the main thing that FDA employees want out of advisory committees is expert opinion from the outside. There's also value, of course, in the patient perspective and non-expert opinion, people that are general experts. But all these things need to be melded together, I think, in a much better way. 
+
+And I think evidence of the frustration was what's pointed out in the two Reagan Udall reports. The food advisory committees were disbanded in somewhere around 2018 and TPSAC back for tobacco hadn't met in two years. I think it's essential in a public agency that you have public advisory committees. 
+
+To be fair, the food side started depending on the science board, but I would argue the science board is really constituted for a different reason than we need. So, we're going to start back up the food advisory committee.
+
+But across the FDA, we need to make it easy. We need to make it like a review group needs an advisory committee, it ought to be like the easiest thing they do, not the hardest thing they do because it is so important to get that interaction with people on the outside.
+
+...
+
+DR ROBERT CALIFF, FDA [00:31:53]
+
+I'll regard the new authority as a start of what's going to be a longer journey. 
+
+Obviously what's happened to the cosmetics industry is dramatic. It's an enormous growing industry. And the issues have so many variations from what happens with hair straightener to the skin is actually an organ, which I-- we frequently have to remind people that when you put things on the skin, it's actually configured to both block and absorb. 
+
+So the start is really being able to catalog what's being sold and what's in what's being sold. But as all too often happens, we've got authority but no budget to go with it. So we're going to do it. 
+
+And where cosmetics will reside is a frequently asked question. And the answer right now is we're not sure, but it seems unlikely its final place will be in the foods area. But we're going to make sure it gets the attention it deserves. 
+
+And then like a lot of things, as we get the program started and and the funding needs become obvious, we'll have to make the sale that the funds need to be there. And there's a good reason for them to be there.
+
+...
+
+DR ROBERT CALIFF, FDA [00:39:58]
+
+I've got a beautiful playbook from Dr Shuren and his CDRH colleagues that they've developed from the lessons learned as we have gone through several emergency needs for tests, of course, with COVID being the big one, but also the mpox situation. 
+
+And I think we know now that the basics of the playbook would be as develop a test as quickly as possible, make sure reagents are shared. And I think if we look at the societies that have done the best with rapid deployment of testing, the solution is not to have a hundred different entities developing their own tests, but to have a more limited number to develop scalable, reliable tests that can be distributed at a reasonable cost across the country. 
+
+Now, because you'll be dealing with an unknown almost by definition in a outbreak pandemic type situation, of course you need multiple people working on it. So it's not to cut out people, but we learned, I think, with COVID that initially it took-- there are reasons for it, but took too long to get the testing out there to the country. But once the gates were open, a lot of bad tests got out there that probably shouldn't have. 
+
+And so I think we've got a pretty good strategy now for how to operationalize a more efficient, effective testing system. 
+
+...
+
+DR ROBERT CALIFF, FDA [00:53:43]
+
+What I'm proud of is that we're taking on hard issues. And I've gotten entire lectures from people about how to kick the can down the road and not deal with it. I didn't come back at age 71 to kick the can down the road as hard as it may be, and as much criticism as it may engender, we're going to take on these issues. 
+
+I want to point to cannabis as an issue that we're taking on. We've learned a lot in the last four years. But frankly, though, the briefing I got when I came in in 2022 was like almost identical to the one I got in 2016. 
+
+So it's time to create a new regulatory pathway for the 30 something derivatives of a cannabis plant that end up in everything from animal feed to cookies. And we'll deal with that. 
+
 ### From a [virtual event](https://healthjournalism.org/calendar-details.php?id=2575&EventType=1&EventSubType=1) hosted by AHCJ about long COVID
 
 DR GARY GIBBONS, NIH [00:12:00]
