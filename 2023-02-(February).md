@@ -2,6 +2,59 @@
 
 ## 02/10/2023
 
+### From a [virtual event](https://healthjournalism.org/calendar-details.php?id=2575&EventType=1&EventSubType=1) hosted by AHCJ about long COVID
+
+DR GARY GIBBONS, NIH [00:12:00]
+
+Toward that end, as we indicated before, an important operating principle was to be inclusive of a diverse population, reflective of the diversity of our country. And indeed, those who are affected most disproportionately by acute COVID would be represented in our long COVID studies as well. 
+
+And the consortium has been very successful, particularly with the adult cohort, which is actually nearing completion of its ambitious goal to enroll over 15,000 individuals in as short a time as 15 months. I actually believe that may be a new speed record for the NIH clinical study of this diversity and complexity and depth of characterization in near record time. And so we've been able to do that in a way that still is inclusive of these other populations. 
+
+...
+
+DR GARY GIBBONS, NIH [00:16:23]
+
+We have a clinical enrolling cohort of about 15,000 adults. And that's really giving us really in-depth characterization that will further characterize this clinical spectrum. And so we're very excited by that. And in fact that we're pretty much wrapping up that enrollment and have already begun an interim analyses that will be a key highlight of the next couple of months as we start to dig into that data set. As I say, the largest, most diverse cohort of deeply characterized long COVID patients. Should tell us a lot. 
+
+...
+
+DR GARY GIBBONS, NIH [00:18:42]
+
+We are poised to start to roll out the master protocols that have been teed up that across about five different domains of viral persistence, immuno dysregulation, cardiopulmonary exercise, neurological cognitive dysfunction, autonomic dysfunction, etc. in those various symptom clusters informed by observational studies that really lend themselves to certain interventions designed to ameliorate those same endpoints, provide symptom relief, and hopefully change the natural history of this disorder. 
+
+And again, we would encourage you to stay tuned as those start to roll out over the next several months designed to actually treat long COVID. 
+
+...
+
+DR GARY GIBBONS, NIH [00:31:24]
+
+Moreover, we can then take those individuals and do very deep characterization. So a lot of the studies that are out there are maybe online surveys that ask patients how they feel. But we have an opportunity to link not only those patient reported symptoms and outcomes to very in-depth clinical and diagnostic characterization, CT scans, echocardiogram, pulmonary function tests, etc. So really do a deep clinical characterization of these individuals. 
+
+And as I say to my awareness and our institute, there's a lot of cohort studies. I'm not aware of an enrollment of 15,000 individuals with that kind of characterization, 15 months after master protocol. So something of this scale, scope, comprehensiveness, diversity has also been accomplished at unprecedented speed. 
+
+And so that's where that perception is probably not accurate for those who understand how these studies are done. But recognizing that it's probably response to the sense of urgency that all the patients feel as well as we feel that we can't move fast enough to better understand this complex syndrome that's real and to move as expeditiously as possible, to understand it, but see how we can both treat and prevent it, and that we're pursuing with a sense of urgency to relieve the suffering of those patients. 
+
+...
+
+DR GARY GIBBONS, NIH [00:40:12]
+
+And so each of those master protocols, those five would have different we would call arms or different interventions. It might be a drug, it may be a device, it may be a behavioral intervention, etc. And so that's that's what the master protocols are being developed. 
+
+And we anticipate this will be iterative. Part of the structure is to be adapted, to be nimble and to try a variety of things that we think not only be safe but effective and doing it in a systematic way. And by doing it with these master protocol strategies, we probably can be even more cost time efficient with a higher throughput of attempts to test different hypotheses and again, move with a sense of urgency to find out what works and what doesn't work as soon as we can again. 
+
+And some of it's leveraging what we learned in the pandemic in which we didn't want to do a whole series of very small studies that really would not yield definitive results or would not be generalizable. That's why it was important to develop these master protocols, all of which often have a core of common we call data elements that are capturing similar data. 
+
+We have similar clinical endpoints that we're measuring across those protocols so that they're actually informing each other. So we'll be learning about what is relieving these symptoms, how stable are they, how do they do relative to the placebo controlled comparator and in each will inform the others in that way. 
+
+...
+
+DR GARY GIBBONS, NIH [00:42:02]
+
+We anticipate that a lot of the participants in the clinical trial interventions will come from the broader community of patients suffering from long COVID. And so, in fact, there has been enough interest already that there are over 20,000 individuals in contact to recover and have suggested some interest in participating in clinical trials. 
+
+So we're formulating a registry where we can have individuals interested in participating in these clinical trials sign up as they start to be launched in the next several months. So we look forward to that being a very large pool of individuals who are willing to participate in these studies to help us understand what we can help relieve their suffering.
+
+
 ### From a spokesperson for Houston's health department
 
 Update: Our department checked with all local hospitals and none report an avian flu case.
