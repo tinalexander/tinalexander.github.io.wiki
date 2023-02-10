@@ -1,5 +1,15 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 02/10/2023
+
+### From a spokesperson for Houston's health department
+
+Update: Our department checked with all local hospitals and none report an avian flu case.
+<br>Thanks
+<br>Porfirio Villarreal
+<br>Public Information Officer & City Council Liaison
+<br>Houston Health Department
+
 ## 02/09/2023
 
 ### From a background briefing of reporters by HHS officials on PHE ending
