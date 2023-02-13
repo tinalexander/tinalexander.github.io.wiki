@@ -2,6 +2,14 @@
 
 ## 02/13/2023
 
+### From a spokesperson for Harris County Public Health about avian influenza
+
+At this time Harris County Public Health (HCPH) has not received any reports of H5N1, or avian influenza, cases within its jurisdiction. The CDC considers the current risk to the public from the H5N1 bird flu outbreak in wild birds and poultry to be low. For information on the most recent bird flu developments specific to the United States, please visit the Current Situation Summary page. As always, HCPH continues to monitor communicable diseases to protect the health and wellbeing of our residents.
+
+<br>Thanks,
+<br>Maritza Vela
+<br>Communications Specialist
+
 ### From a CDC [media briefing](https://video.ibm.com/channel/dwxer96bR7q) on youth mental health from YRBS
 
 12:05:30 PM     DEBRA HOURY, CDC: Today, we are releasing CDC's Youth Risk Behavior Survey, or YRBS, Data Summary and Trends Report, which provides data on key behaviors and experiences among adolescents related to sexual behavior, substance use, experience of violence, mental health, and suicidality. 
