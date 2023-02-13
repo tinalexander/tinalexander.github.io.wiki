@@ -2,7 +2,7 @@
 
 ## 02/13/2023
 
-### From a CDC media briefing on youth mental health from YRBS
+### From a CDC [media briefing](https://video.ibm.com/channel/dwxer96bR7q) on youth mental health from YRBS
 
 12:05:30 PM     DEBRA HOURY, CDC: Today, we are releasing CDC's Youth Risk Behavior Survey, or YRBS, Data Summary and Trends Report, which provides data on key behaviors and experiences among adolescents related to sexual behavior, substance use, experience of violence, mental health, and suicidality. 
 
