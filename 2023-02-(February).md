@@ -1,5 +1,47 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 02/13/2023
+
+### From a CDC media briefing on youth mental health from YRBS
+
+12:05:30 PM     DEBRA HOURY, CDC: Today, we are releasing CDC's Youth Risk Behavior Survey, or YRBS, Data Summary and Trends Report, which provides data on key behaviors and experiences among adolescents related to sexual behavior, substance use, experience of violence, mental health, and suicidality. 
+
+These data show a distressing picture. America's teen girls are engulfed in a growing wave of sadness, violence and trauma. Over the past decade, teens, especially girls, have experienced dramatic increases in experiences of violence and poor mental health and suicide risk. 
+
+Findings also confirm ongoing trauma among lesbian, gay, bisexual and questioning youth. These data are hard to hear and should result in action.
+
+...
+
+12:07:42 PM     KATHLEEN ETHIER, CDC: This nationally representative survey of U.S. high school students reveals the changing health risks our young people are facing. 
+
+Our findings from 2021 are the first national YRBS data that have been presented since the start of the COVID-19 pandemic. And while much attention has been given to the youth mental health crisis during the COVID-19 pandemic, YRBS data have shown that many measures were moving in the wrong direction before the pandemic. These data show the mental health crisis among young people continues. 
+
+In 2021, 42% of U.S. high school students experienced persistent sadness and hopelessness. Almost a third experienced poor mental health in the past month, and 10% attempted suicide in the last year. 
+
+...
+
+12:10:25 PM     KATHLEEN ETHIER, CDC: When we look at findings by race and ethnicity, we see high and worsening levels of persistent sadness or hopelessness across all racial and ethnic groups. And that reported suicide attempts increased among black youth and white youth. 
+
+These data are clear. Our young people are in crisis, and schools are on the front lines of this crisis, and they must be equipped with the tools to support young people. This includes training for teachers to help them manage the mental health problems they're seeing in their classrooms. Getting students out into communities and bringing mentors into schools to foster positive engagements and connections. And making sure that schools are safe places for our most vulnerable youth. 
+
+Schools should also connect youth to needed services and provide high quality health education that teaches skills like understanding sexual consent, managing emotions and communication. These are critical lifelines for students. 
+
+They are also part of CDC's What Works in Schools program. And research has shown that schools that implement the program see significant benefits for their students and addresses many of the concerning trends we see in this data. 
+
+...
+
+12:23:39 PM     KATHLEEN ETHIER CDC: This is the first YRBS, the regular YRBS survey, since the start of the pandemic. The data were collected in the fall of 2021.
+
+We are releasing this first set of data today. We anticipate that the full survey data, as well as the state and local survey, will be available in April. 
+
+...
+
+12:27:16 PM     QUESTION (LEIGH ANN WINICK): Wondering about resources in schools, since you talked about legislation required for youth mental health, there is currently a shortage of professionals and that can't be addressed overnight. So are there alternative methods or training programs or para-professionals that CDC is investing in?
+
+12:27:49 PM     KATHLEEN ETHIER, CDC: Schools really are on the frontlines of the mental health crisis. We hear from educators all the time that they are dealing with mental health and behavioral health issues in their classrooms.
+
+So a first line is to make sure that teachers have training in managing those mental health issues and behavioral health issues in their classroom, also called classroom management. That really prevents a whole host of problems. And rather than burdening schools with additional things to do, it can really alleviate the burden on teachers to know how to handle those issues.
+
 ## 02/10/2023
 
 ### From a virtual event with Robert Califf and the Alliance for a Stronger FDA
