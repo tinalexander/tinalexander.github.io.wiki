@@ -1,5 +1,97 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 02/14/2023
+
+### From a [virtual meeting](https://www.who.int/news-room/events/detail/2023/02/14/default-calendar/who-urgent-marburg-meeting) of the WHO's MARVAC partners on research priorities
+
+GEORGE AMEH, WHO [00:19:25]
+
+The last information we got from the ministry is that in the last 48 hours, there has been no new suspicious case. That is the official information that we get. But as I said, we are scaling up the field epidemiology and surveillance interventions so that we have a firm grip on what is going on in the field. 
+
+...
+
+MATTHEW DUCHARS, SABIN [00:35:43]
+
+So Sabin has an adeno viral vectored vaccine, which has completed phase one and has some good data available for that already, has shown, good, safe, robust, durable response and is entering into phase two hopefully later this year. We have actually, just last year but halfway through last year, manufactured a small batch of drug product. Now, quite a lot of that product has already been used and is earmarked for further studies. So I'm being a little bit vague, but we're at the moment trying to work out exactly how many vials would be available or could be made available very quickly for future use. But I'm not going to commit to a number right now because I think we still need to work through that with our sponsors as well. 
+
+And we have quite a reasonable amount of drug substance, which has also has been manufactured and is awaiting to be filled. And this probably up to about 20,000 doses could be filled from the bulk that is currently made. And we also have some manufacturing slots through the course of the first half of this year, which can be repurposed for filling that material, if that is in fact what we want to do. 
+
+So I think sort of briefly, in summary, the material that Sabin has is there's a small amount-- a small amount of already filled clinical materials ready to go, and a larger amount of drug substance is available. 
+
+...
+
+DANIEL WOLFE, HHS [00:38:01]
+
+There's always been sort of a joint program that transitioned from the NIH to the Sabin vaccines through now under contract with us at BARDA. And the the word from the NIH team is that there are about 850 doses in vials, that are part of the existing stability programs, so not all of those would be available for use. They will need to continue to monitor stability to make sure that the product is still viable. But that's kind of the short story there as far as any additional vials that could be available. 
+
+...
+
+MATTHEW DUCHARS, SABIN [00:40:18]
+
+So the fill that we completed last year was 2,000 vials, and at least half of those have now been used and are gone. And by, most of those vials are already committed to other studies. But what we need to do is look at whether we can release some of those vials to be able to, without sort of impairing the program completely. So I'm estimating that it's somewhere between a hundred and a few hundred bottles that can be made available potentially. But I'm not the person who's able to commit that. So I can't say for sure exactly the number that's available.
+
+...
+
+DANIEL WOLFE, HHS [00:41:06]
+
+The only thing I wanted to add was Phil, during the Sudan response, we were putting plans in place to fill all the remaining Sudan bulk that was the Sudan Ebola virus, chimp ad vaccine that was in existence. So basically we're trying, between BARDA and Sabin, we're trying to figure out if there is a way to expedite manufacturing and filling of the remaining Marburg bulk drug as quickly as possible. So hopefully we'll have a better answer for that as soon as possible. But just trying to figure out exactly how quickly we can move on filling the remaining bulk.
+
+...
+
+ANDY KILIANSKI, IAVI [00:43:18]
+
+We've advanced to clone into manufacturing. And right now we do not have any available bulk drug substance or field drug product. We have we had initially planned to do one to two more process development runs here over the next few months before moving into GMP manufacturing. We're working on how to best accelerate that process, and we've also been supported by our DOD and HHS colleagues from the U.S. government on scaling that manufacturing process. 
+
+So long story short, we don't have any drug product right now that's available for use. We're probably at least a few months out in terms of any vial drug product that can be used in Africa.
+
+...
+
+JOAN FUSCO, PHV [00:46:46]
+
+And right now we do have vaccine supply in a small batch that is in unit dose vials, at approximately the target dose level of E7 pfu/ml. And we have 350 vials available and ready for use in the clinical setting. 
+
+At this time, we don't have any GMP bulk supply and there is no active manufacturing ongoing. And at this time we are engaged with potential partners for initiating phase one clinical testing, which has not yet started, and are ready to proceed, having now received this regulatory greenlight from FDA for human testing and with vaccine ready in the vial. 
+
+Of course, this would be in concert with working with BARDA for use of these materials for that purpose, and any purpose that there may be, for use of these materials for this circumstance in Africa. 
+
+...
+
+KAREN MARTINS, BARDA [01:21:00]
+
+So right now it's Terry mentioned we have a very limited number of doses, so it's less than 30. And really again, this is material essentially leftover from the phase one study. So we've been working with Mapp really since the Sudan outbreak to try to establish outbreak response material. And we're currently in the process of doing that with this product. Unfortunately, that means more material is still several months down the road. We should have more information in the next couple of weeks, but I'm just starting those conversations to see what we can do to expedite.
+
+...
+
+PHIL KRAUSE, WHO[01:56:14]
+
+So this is just a summary of what I heard today. It's a fairly brief-- and so to the extent I say anything that doesn't sound right, please let me know. 
+
+So Dr. Ryan opened by reminding us of the importance of global partnership in addressing these public health emergencies. And we heard from WHO that research is essential to assure ultimate availability of safe and effective diagnostics, drugs, and therapeutics for outbreaks, including for Marburg. This requires prioritization of funding for vaccines available in vials, trial platforms and protocols, legal insurance and liability framework, and funding for studies. And we actually have made substantial progress on all of these points for Marburg, even since last July, although we're not perhaps not quite as far as we would like to be on all of this. 
+
+Index case was on the 7th of January. The ministry was notified on the 7th of February in Equatorial Guinea. It was officially notified to WHO on the 13th of February after a positive diagnosis at the Institut Pasteur in Dakar for Marburg virus. And we've heard that the sequence will be available very soon. So far there have been nine deaths, the epi links of which have been close family members, burial attendees. We have 16 people under quarantine and 15 additional asymptomatic contacts at home. The response so far has involved surge field epidemiological capacity and efforts of infection prevention and control and case management. And Equatorial Guinea is currently working on a 30 day response plan. And fortunately, we've heard that in the past 48 hours, there've been no new suspicious cases. 
+
+MARVAC is a WHO facilitated voluntary working group to foster development of vaccines and therapeutics and has focused a lot of its efforts on vaccines, animal models and assays. The landscape for vaccines includes vaccines that have protective efficacy in NHPs. And so most of these current efforts involve vector vaccines, which we heard from outside information from five of the developers from Sabin, phase one is complete with the ChAd3 vector vaccine. A small batch has been produced, but much of it has been used, and other doses are committed. But there is drug substance that's awaiting filling. There's also some additional doses at the  VRC that are part of the stability program. The best estimate is that between a hundred to a few hundred vials could be available immediately for study in Equatorial Guinea. 
+
+IAVI is ready for phase one, but doesn't have any doses available now. They're still hoping to do some additional process development before producing the GMP lot. So they believe they're a few months out. And that's, of course, a VSV vector vaccine. 
+
+Another big vector vaccine is from PHV, which has an Angola antigen. Their preclinical testing is complete, has made and released a GMP lot where a few hundred doses could be made available. There is no active manufacturing going and there's no bulk available that could be filled. But a phase one study is pending, with an active IND, where they have the go ahead to proceed. 
+
+Janssen has not had-- does not have an active program ongoing, but is glad to support the situation with existing stock, where it seems like there are either 2,800 to 3,500 doses of Ad26 vector vaccines with corresponding MVA vectored vaccine, where however there is a need for some stability testing. Somewhat more acute on the Ad26 Marburg virus vaccine, all of them need stability testing fairly soon.
+
+For oral, saw in the chat several people saying they don't think the GMP lot is available, but Emergent also said in the chat that they'll follow up to give us an accurate picture of what's going on with that vaccine. But it may be that there are at least some of the indicators in the chat are correct, we may not have doses of oral that could be contemplated for use right now. 
+
+In therapeutics-- sorry-- there was a clinical trial protocol was discussed for vaccines, which involved ring vaccination, high risk populations. There are a lot of options there, including individual randomization and high risk and transmission clusters or cluster randomization within transmission clusters. For instance, rings for households. The primary endpoint would be virological confirmed disease and also obtained information on efficacy versus deaths. We did have some discussion about the primary hypothesis and sample size calculations, which could be discussed in the context of simplifying this protocol for use in the specific emergency that we have now, and drawing out of it the parts that are most relevant, which would likely be a cluster randomization comparing intermediate versus delayed vaccination of raise, possibly involving implementation across outbreaks while building on lessons learned from Sudan-- the Sudan outbreak. 
+
+For therapeutics, Mapp Bio is in phase one. Remdesivir has doses available for off label use. The combination might be best, based on non-human primate studies, although we heard that there are not many regimens of Mapp Bio product available right now, with less than 30 leftover from phase one, but more material will be available in a few months. 
+
+Key principles for therapeutic studies are that it's essential to establish the standard of care. Integration of research into the standard of care is essential and of course, to conduct trials where feasible. And the support that we've heard about includes build up of diagnostic capacity and this idea of standardized data collection and expanded access. And then study designs that we heard about include potentially placebo controls, factorial design, or comparisons versus A versus B versus A plus B, all of which also needs to be urgently discussed in the upcoming days. 
+
+Next steps, which was emphasized by many, need to be conducted with great alacrity, is to have the full sequence information and shared, perhaps do some modeling to predict epidemiology, because that may have implications for trials, to convene the prioritization committee to consider updated information from vaccine developers, to simplify the vaccine clinical trial protocol for potential use in Equatorial Guinea, to collect safety and immunogenicity data starting as soon as possible, and in therapeutics to establish the standard of care, identifying the appropriate context for antiviral use and data collection, including under (inaudible), followed by more formal collection of data using, for instance, factorial designs or other strategies. 
+
+Clearly, all decisions about what happens in Equatorial Guinea will be made by authorities in Equatorial Guinea. And the WHO and the international community is ready to support them in any way that can be done. 
+
+And the final note is that MARVAC is an open platform, so all within interests are invited to contribute and the contact Cesar if they would like to do that. 
+
 ## 02/13/2023
 
 ### From a spokesperson for Harris County Public Health about avian influenza
