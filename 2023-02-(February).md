@@ -28,7 +28,7 @@ There's always been sort of a joint program that transitioned from the NIH to th
 
 MATTHEW DUCHARS, SABIN [00:40:18]
 
-So the fill that we completed last year was 2,000 vials, and at least half of those have now been used and are gone. And by, most of those vials are already committed to other studies. But what we need to do is look at whether we can release some of those vials to be able to, without sort of impairing the program completely. So I'm estimating that it's somewhere between a hundred and a few hundred bottles that can be made available potentially. But I'm not the person who's able to commit that. So I can't say for sure exactly the number that's available.
+So the fill that we completed last year was 2,000 vials, and at least half of those have now been used and are gone. And by, most of those vials are already committed to other studies. But what we need to do is look at whether we can release some of those vials to be able to, without sort of impairing the program completely. So I'm estimating that it's somewhere between a hundred and a few hundred vials that can be made available potentially. But I'm not the person who's able to commit that. So I can't say for sure exactly the number that's available.
 
 ...
 
