@@ -1,5 +1,21 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 02/15/2023
+
+### From Emergent BioSolutions on background in a statement about Narcan
+
+Here is something on background that addresses a number of the issues raised. 
+
+The Big Picture: Approximately every 8 minutes, a person dies from an opioid overdose. Of the more than 107,000 overdose deaths in 2021, 75% involved opioids. These stats make clear how urgent and devastating this epidemic is and seeking to make NARCAN available over the counter is the next critical step in broadening access to this potentially life-saving treatment. It builds on the work Emergent and countless stakeholders across the country have done to increase access through naloxone access laws (standing order) and community distribution, to highlight a few.  
+
+Is it safe and effective? NARCAN Nasal Spray was approved by the FDA as a prescription opioid reversal treatment in 2015. We have more than 7 years of post-marketing data demonstrating the safety of NARCAN. To date, more than 44 million doses of NARCAN have been distributed in the U.S. and Canada. It’s important to note that naloxone has extensive literature support for safety and efficacy. It has been utilized in various routes of administration and since 2015 Narcan has been available as an intranasal formulation for community use. Since approval, NARCAN has had broad distribution and continued monitoring for both utilization and safety, and regardless of population, NARCAN is ready to use, reliable and has a well-established safety profile. 
+
+How much will it cost? It is premature to discuss details until the advisory committee has voted and the FDA has taken action on our application. Expanding awareness, helping to maintain affordability, and increasing accessibility to NARCAN continues to be at the forefront of our work with federal and state governments, healthcare providers, first responders, pharmacists, and insurers, principally in the U.S., but also in Canada. As addressed in our response to Congressional leaders regarding access to naloxone and in subsequent meeting with government officials, we continue to raise the importance of public and private insurance coverage for NARCAN. This is not an issue that Emergent can solve, and in many instances, requires government support.  
+
+When will it be available? The short answer: as soon as possible. However, production of NARCAN for the over-the-counter market will not begin until after the FDA approves our application (expected approval is March 29, 2023), so our anticipated timing is around late Summer of this year. We have been working on distribution plans with key stakeholders like retailers and government leaders. An important note: FDA approval for OTC status is not expected to immediately change Emergent’s NARCANDirect.com for public interest customers.
+
+The last word: An overdose can happen anytime, anywhere and it often occurs outside of a medical setting where access to naloxone may not be readily available. A decision to make NARCAN available over the counter would expand access to more Americans and possibly help save more lives. Emergent is committed to working with the FDA to gain approval and continuing to work with stakeholders to enable accessibility, increase awareness and continue to offer our direct purchase and donations programs.  
+
 ## 02/14/2023
 
 ### From a [virtual meeting](https://www.who.int/news-room/events/detail/2023/02/14/default-calendar/who-urgent-marburg-meeting) of the WHO's MARVAC partners on research priorities
