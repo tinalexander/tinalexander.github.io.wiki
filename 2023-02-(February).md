@@ -2,6 +2,72 @@
 
 ## 02/16/2023
 
+### From [transcripts](https://github.com/tinalexander/notes/blob/main/attachments/2023-02-16_foia_cdc_23-00470.pdf) of "Moving Forward" internal town halls obtained through a records request
+
+LOVISA ROMANOFF, CDC
+
+So why are we changing CDC's model? I'm hoping everything that I shared on the previous slide with the common theme is starting to hint at why we are doing it. What we're seeking to move away from is the volunteer based model that we've used historically which has resulted in spending time searching for staff to fill critical response roles, time that could really be spent in the response on activities and keeping routine CDC programs running.
+
+...
+
+MARK FRANK, CDC
+
+So very broadly this is the vision and projected outcomes that we see with the CDC ready responder program. The goal ultimately is that CDC will be using its entire workforce to support our emergency response operations, and we are going to be using trained qualified and available staff who are assigned to response roles that align with everybody's skills and expertise. When we ask people to serve in a response, we are really asking them to use the skills and expertise for which they came to CDC and they use on a day to day basis and apply those skills in an emergency response environment.
+
+...
+
+MARK FRANK, CDC
+
+So to start out the first element that we're proposing as part of this program is what we're calling our responder cadres. We're talking about developing these discipline specific cadres to reflect key needs that we know are needed to response. So we intend to organize people in to these cadres, and these are largely areas of subject matter expertise. So whether vou're thinking of epidemiology, laboratory functions, operational support, or the variety of other broad functions that we know are needed for response, we want to identify people and place them in to those cadres so that we can pull them in to a response as needed.
+
+...
+
+MARK FRANK, CDC
+
+We all recognize that responding to emergencies is both rewarding and very stressful at the same time. And we're hoping that with broader participation from staff across the agency, we can really have a more sustainable response that is more manageable for everyone who participates. We also want to acknowledge and recognize that individual and family circumstances arise all the time. So you may say that you are available for deployment whenever, but we know those emergencies come up for you and your families. And we will take that in to consideration when considering specific response assignments. People have children, families, pets, partners, and their own situations to deal with, and we want to acknowledge that and recognize that in terms of response assignments.
+
+...
+
+MARK FRANK, CDC
+
+Robin has already signed a policy waiver to our emergency response staffing operational policy and in the coming months we expect to collaborate with many partners across the agency to revise that policy in full to reflect our program and how we're going to implement that more fully. We are also working on assembling some of the initial cadres that I talked about, primarily with some of the experienced response leaders, health communicators, and operational support that we know we need in a response.
+
+...
+
+ROBIN BAILEY, CDC
+
+We also would have an organization that has a workforce that is prepared for public health emergencies both infectious and non infectious that we are fully utilizing our highly skilled workforce by developing our workforce in their chosen profession to include response experience. That means what you came to CDC to do, but understanding how you will perform that role in a response atmosphere. Doing our part to be ready when called upon t o support So that means doing a l l the necessary training. That means making yourself available, participating in exercises so you're fully confident in terms of how your current role plays out ni a response environment. That's primarily what we're talking about when we're talking about a response ready agency culture.
+
+...
+
+LOVISA ROMANOFF, CDC
+
+Deploying to the field is going to be based on a voluntary nature. It's really an opportunity, I think, to be able to see public health up front, but we are not picking people up from their homes and sending them out in the field. As it relates to response participation at the agency, I'd like to just sort of challenge everyone to think of yourself as a responder.
+
+...
+
+SPEAKER NOT SPECIFIED
+
+I really just want to make sure that I emphasize that, no, we are not going to force anyone to go out in the field. We're not going to force anyone to participate in a response serving in a role that they don't have the right qualifications and training and support in order to do successfully.
+
+...
+
+SPEAKER NOT SPECIFIED
+
+And I'll also add to that just a couple things to take this just a little bit deeper. Specifically the questions that have come in have referenced the notion of turning CDC in to a military environment, forcing people to do things that they did not sign up to do. That is not what this is about at all. It's really about the job that you did apply for and were selected for to come in to in CDC, helping you understand how you use those skill sets in a response.
+
+...
+
+SPEAKER NOT SPECIFIED
+
+So we certainly want to make responses more manageable. It is unsustainable for our workforce to work 18 hours a day for 6 months at a time or a year at a time in some cases. That's not good for our employees, and it's not good for our agency. And so we are looking at efforts to make response work and participation more manageable. I do think in some cases being able to work remotely and have work at off hours really helps provide some of that flexibility, though not all of it.
+
+...
+
+SPEAKER NOT SPECIFIED
+
+So linaudible] know that we're going to have a scenario where if you're saying no we're going to say, "Yes. You are." But just to be clear if it's a part of your job we have a right to ask you to do that work. That doesn't mean that we're putting you on night shift. That doesn't mean you're necessarily if you're working from home you're going to have to come in. It's just we're going to ask you to do that work as a part of a response because again one CDC. We all have requirements. We've all been hired to do a job. And we're going to make sure that piece of your job is fully explained and you understand what those requirements will be and you'll have plenty of training associated with that. So if it were me, I wouldn't be concerned about it in that way. You'll have an opportunity to get really comfortable.
+
 ### CDC's response to Florida's ["health alert"](https://content.govdelivery.com/accounts/FLDOH/bulletins/3490efb) about VAERS
 
 Thanks for reaching out to CDC. What Florida was seeing in 2021 was seen across the country. Reporting adverse events to VAERS increased significantly across many, if not all, health jurisdictions after the availability of COVID-19 vaccines.
