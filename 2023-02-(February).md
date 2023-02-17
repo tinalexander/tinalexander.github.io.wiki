@@ -8,7 +8,7 @@ Reporting adverse events to VAERS increased significantly across many, if not al
 
 There are several key reasons reporting to VAERS after COVID-19 vaccination is higher than for other vaccines:
 
-1. Mandatory reporting to VAERS. The reporting requirements to VAERS are more stringent for COVID-19 vaccines than for all other vaccines: The reporting requirements for healthcare providers who administer COVID-19 vaccines are listed at VAERS - FAQs (hhs.gov). The reporting requirements for healthcare providers who administer other vaccines are listed at VAERS - FAQs (hhs.gov).
+1. Mandatory reporting to VAERS. The reporting requirements to VAERS are more stringent for COVID-19 vaccines than for all other vaccines: The reporting requirements for healthcare providers who administer COVID-19 vaccines are listed at [VAERS - FAQs hhs.gov](https://vaers.hhs.gov/faq.html). The reporting requirements for healthcare providers who administer other vaccines are listed at VAERS - FAQs (hhs.gov).
 
 2. Mass Immunization. More than 670 million doses of COVID-19 vaccine have been administered in the United States (see https://covid.cdc.gov/covid-data-tracker/#vaccinations_vacc-people-booster-percent-total) since licensure or authorization;  this accounts for more doses of COVID-19 being given than other vaccines.
 
