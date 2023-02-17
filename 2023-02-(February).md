@@ -68,6 +68,70 @@ SPEAKER NOT SPECIFIED
 
 So linaudible] know that we're going to have a scenario where if you're saying no we're going to say, "Yes. You are." But just to be clear if it's a part of your job we have a right to ask you to do that work. That doesn't mean that we're putting you on night shift. That doesn't mean you're necessarily if you're working from home you're going to have to come in. It's just we're going to ask you to do that work as a part of a response because again one CDC. We all have requirements. We've all been hired to do a job. And we're going to make sure that piece of your job is fully explained and you understand what those requirements will be and you'll have plenty of training associated with that. So if it were me, I wouldn't be concerned about it in that way. You'll have an opportunity to get really comfortable.
 
+...
+
+SPEAKER NOT SPECIFIED
+
+I would also say over the holidays don't forget how enthusiastic you are about this because hope we can have your enthusiasm carry in to the new year. We're very excited about this, and we hope you are as well. This is a great change for us, and it really will help us become more effective in the way we respond to public health emergencies.
+
+...
+
+KEVIN GRIFFIS, CDC
+
+The reorganization also created the Division of Communication Science and Services -- run by Betsy Mitchell, which I believe will ultimately be an important asset for all of CDC communications -- is the hub for our work and planning to counter mis and disinformation. And is a resource for the evidence-based, scientific practice of health communication. How can data inform how we talk about a topic that generates controversy - - such as mask wearing, for example - - so that people listen to the message as opposed to rejecting it out of hand.
+
+...
+
+ABBIGAIL TUMPEY, CDC
+
+So some of the structural issues Cate has already mentioned. So communication really being treated as a service feature versus a strategy feature. So we heard loud and clear from communicators, both during the strike team process and the PAT process, that sometimes communicators are not at the table or not involved early enough in the process to really make an impact.
+
+...
+
+ABBIGAIL TUMPEY, CDC
+
+Staffing issues. So there's not enough communicators in some groups. So I'll give you a key example of this that we're looking into. Right now there's no steady state FTEs in our JIC content team for responses. Which means that we end up burning through a lot of staff, really talented staff that we really need additional hands to do this work.
+
+...
+
+ABBIGAIL TUMPEY, CDC
+
+But I remember we were hosting a listening session, Cate and I , and Kevin was listening to communicators around the agency say this. And it was so surprising, I think, to you to hear this coming into the organization and hearing that communicators are getting things at the last minute and told, just put it up on the website or just make it pretty or just do X, Y, Z, and not really part of that whole process.
+
+This was actually part of the reason that I asked Dr. Walensky the question in the last All Hands of whether you were sitting at the table so that other people around the agency could really hear that this is, at the OD level, communicators are part of the strategy table and really thinking through stuff early and really able to help in that decision-making process.
+
+I think we have pockets around the agency that do include their communicators, and they ultimately have better products in the end. They have better, you know, thoughtful pieces that really align science, policy, and communications. And I think that's our ideal model. This will definitely be a cultural shift.
+
+...
+
+ABBIGAIL TUMPEY, CDC
+
+I think the other issue we're looking at at this point is, because we have multiple responses and then attempting to duplicate a JIC team for COVID, a JIC team for monkeypox, a JIC team for Ebola. That is just way too many staff that we do not have. So how can we actually think through a way that we're a JIC that can pivot two different emergency responses? These are models that we have not, you know, completely done before or thought through before.
+
+...
+
+SPEAKER NOT SPECIFIED
+
+And I would just say just briefly that, you know, it's clear, like the MMWR is a flagship communications tool for CDC. I do think there's some sense outside the organization and maybe of some different parts of the organization that it tends to be very deliberate. But I really have been struck since I've been here about how quickly they work to try to get information out in a timely way so that it is relevant to, you know, a given outbreak or given, you know, issue that we're dealing with. And I think it's really a model for how communications can and sort of science publication can work across agency.
+
+...
+
+SPEAKER NOT SPECIFIED
+
+I mean, and obviously I think the challenge has perhaps gotten bigger because of some of the changes at one of the major social media platforms, Twitter. You know, we went from a situation where they were moderating content, perhaps imperfectly, but making an effort to do that. To now where they- -it is, there's much less moderation. 
+
+And, you know, in terms of CDC even being able to even communicate with Twitter, you know, folks who we worked with previously, they're simply no longer at the company, and they're not being replaced. And ultimately, I think the vision there is that they're hopeful that artificial intelligence is going to be able to do some of that content moderation, you know, on its own without having a human hand to guide it. But that's not where we are right now. So I think the challenges that we have are real, and they're not getting - -they're not lessening.
+
+I think what we're hoping to do and Betsy Mitchell's group is working on this, is figuring out how do we infuse the focus on misinformation and disinformation across all of our major rollouts? So how do we start thinking about that on the front end? What do we know that is likely to be taken out of context or misrepresented? And then , how do we position ourselves to, one, respond rapidly in that kind of situation? And then, two, I think, how do we also make sure that the folks who are in the sort of public health world with us who have important voices there, how do we make sure we arm them in advance so that they can be amplifying our messages, but also ensuring that they are working as well to help correct the record?
+
+...
+
+SPEAKER NOT SPECIFIED
+
+How do you think you will change the institutional culture around scientists overruling communicators on final communication products and not just in emergency responses? Not sure who wants to take that one. 
+
+> > I can start it maybe, Abbigail. So, I mean, I think part of it is, you know, I need to ensure that I'm doing the best possible job that I can in advocating with our leaders across CDC to ensure that we have communications folks at the table early in the process.
+
 ### CDC's response to Florida's ["health alert"](https://content.govdelivery.com/accounts/FLDOH/bulletins/3490efb) about VAERS
 
 Thanks for reaching out to CDC. What Florida was seeing in 2021 was seen across the country. Reporting adverse events to VAERS increased significantly across many, if not all, health jurisdictions after the availability of COVID-19 vaccines.
