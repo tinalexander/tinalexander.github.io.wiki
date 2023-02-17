@@ -2,6 +2,24 @@
 
 ## 02/16/2023
 
+### From FDA's response to [Florida's health alert](https://content.govdelivery.com/accounts/FLDOH/bulletins/3490efb) about COVID-19 vaccines
+
+Reporting adverse events to VAERS increased significantly across many, if not all, health jurisdictions after the availability of COVID-19 vaccines. However, it’s important to note that an increase in VAERS reports does not indicate that the COVID-19 vaccines are unsafe. 
+
+There are several key reasons reporting to VAERS after COVID-19 vaccination is higher than for other vaccines:
+
+1.       Mandatory reporting to VAERS. The reporting requirements to VAERS are more stringent for COVID-19 vaccines than for all other vaccines: The reporting requirements for healthcare providers who administer COVID-19 vaccines are listed at VAERS - FAQs (hhs.gov). The reporting requirements for healthcare providers who administer other vaccines are listed at VAERS - FAQs (hhs.gov).
+
+2.       Mass Immunization. More than 670 million doses of COVID-19 vaccine have been administered in the United States (see https://covid.cdc.gov/covid-data-tracker/#vaccinations_vacc-people-booster-percent-total) since licensure or authorization;  this accounts for more doses of COVID-19 being given than other vaccines.
+
+3.       Public Awareness. As part of heightened safety monitoring for COVID-19 vaccines, CDC and FDA have strongly engaged healthcare providers, public health jurisdictions and the public to report adverse events to VAERS. These reports include adverse events that occur after vaccination, regardless of whether it is known if the vaccine is the cause.
+
+4.       Media. VAERS has received wide media attention, which likely leads to increased reporting rates.
+
+Please note, VAERS is CDC’s and FDA’s frontline vaccine monitoring system, and VAERS reports may be unverified. Anyone (healthcare professionals, manufacturers, general public) can send a report of adverse events into VAERS after vaccination, regardless of whether an adverse event is related to vaccination. Some of those adverse events may be true adverse reactions or they may be coincidental events and not related to vaccination. VAERS is not designed to determine if the vaccine caused the reported adverse event. VAERS is designed to be an early warning system. It looks for unusual patterns of rare and serious adverse events and alerts CDC and FDA experts to potential vaccine safety concerns, known as safety signals.
+
+COVID-19 vaccines have undergone—and continue to undergo—the most intense vaccine safety monitoring in U.S. history. Clinical research has demonstrated the safety and effectiveness of the recommended COVID-19 primary series vaccines, as well as the recommended updated vaccines. CDC continues to encourage people to stay up to date with recommended COVID-19 vaccines, including an updated booster vaccine when eligible. This is particularly important for older adults and those with underlying conditions who are at higher risk.  
+
 ### From [transcripts](https://github.com/tinalexander/notes/blob/main/attachments/2023-02-16_foia_cdc_23-00470.pdf) of "Moving Forward" internal town halls obtained through a records request
 
 LOVISA ROMANOFF, CDC
