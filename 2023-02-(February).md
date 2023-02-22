@@ -1,5 +1,25 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 02/22/2023
+
+### From a CDC spokesperson about outbreak of P. aeruginosa eye infections
+
+· A small number (3) of unopened bottles of EzriCare Artificial Tears were tested by CDC, and we did not recover bacteria from these. Our FDA partners are currently testing additional unopened bottles of EzriCare and Delsam Pharma Artificial Tears. They can provide the best information on timelines.
+
+· The product was primarily available online, but we have received a report of a case patient purchasing the product in a Costco.
+
+· Overall, at least 16 patients were newly hospitalized at least in part due to their Pseudomonas infection.  Among the 11 patients with P. aeruginosa eye infections, at least 5 had permanent vision loss and 1 had enucleation. We are actively gathering more information about long term patient outcomes, particularly for patients with eye infections.
+
+· There was a death in a Washington patient who had a bloodstream infection.
+
+· Some patients were immunocompromised but this was not the majority of patients.  Patients had a range of underlying conditions and health statuses.  Most patients with eye infections had underlying eye disease, such as glaucoma or a history of cataract surgery with intraocular lens implant. Overall, about one-third of patients were very sick (e.g., receiving mechanical ventilation) at the time of P. aeruginosa identification.
+
+· Isolates were not susceptible to any antibiotics routinely tested at public health laboratories.  Three isolates that underwent additional susceptibility testing at clinical or public health laboratories and had results reported to CDC were susceptible to is a newer antibiotic called cefiderocol.
+
+· Updates will be posted weekly here: [Outbreak of Extensively Drug-resistant Pseudomonas aeruginosa Associated with Artificial Tears | HAI | CDC](https://urldefense.com/v3/__https:/www.cdc.gov/hai/outbreaks/CRPA-artificial-tears.html__;!!CxwJSw!KC-7ZTol6_Cp8EymtjnsUhnglimG1DG7WutpGsO869lbnmGMXThyXQK3M62McMPRYK9GQ2ZU9A$);
+
+Martha Sharan
+
 ## 02/16/2023
 
 ### From FDA's response to [Florida's health alert](https://content.govdelivery.com/accounts/FLDOH/bulletins/3490efb) about COVID-19 vaccines
