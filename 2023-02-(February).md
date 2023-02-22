@@ -2,6 +2,55 @@
 
 ## 02/22/2023
 
+### From a session at the [4th Annual NIH HEAL Initiative Investigator Meeting](https://heal.nih.gov/news/events/fourth-heal-investigator-meeting)
+
+ROBERT CALIFF, FDA [00:18:44]
+
+And it's well known that we're looking closely at the labeling of chronic opioids at this point. I can't say what we're going to do or when we're going to do it. I'm not allowed to do that. 
+
+But let's just say the most recent CDC report once again said there is no evidence about the benefits of chronic use of opioids. Yet we have millions of Americans that are on chronic opioids. So I would point to that as an area where we need a lot more evidence. 
+
+...
+
+ROBERT CALIFF, FDA [00:19:16]
+
+And then Dr. Volkow grabbed me already this morning and told me that we're an impediment. She said it in a very nice one and very politically astute. That we're an impediment to all these great new therapies that you're developing on the HEAL network. So I'm very interested in hearing about that. And I would say the traditional pharma industry has been a failure in developing new non-addictive therapies for pain. 
+
+Maybe you all have the key, but I told Nora that a big part of my history in academia was telling academics that their ideas actually didn't work because I did the clinical trials. So it's great to have ideas, but we're going to need hardcore evidence. 
+
+...
+
+ROBERT CALIFF, FDA [00:42:51]
+
+We're involved in intensive discussions. And I'd say there's an openness at this point to a variety of alternatives signifying a better clinical state of an individual, whether that's fewer symptoms or less use of things that are considered bad. 
+
+Now, a good part of my career was actually developing the substrate to change outcomes that were measured in different fields. And there's a part of the statute that says adequate and well controlled trials in the opinion of experts in the field. And so if there really is a consensus and people feel strongly about it, not just one group comes out and then another group comes in and says something different, I would say there's going to be a lot of openness to alternative end points. But to reach a consensus, you have to actually do the research and have the evidence that the measure matters. 
+
+And I throw in here that patient reported outcomes, I think is now having a resurgence at the FDA. So, again, it's not just a matter of collecting a few, it's a matter of rigorously doing the research, which I think this network is perfectly set out to do.
+
+...
+
+ROBERT CALIFF, FDA [00:51:06]
+
+And you know, what I'd say in general is, you know, people talk about the ratio, but it's really a balance because the measurement of benefit and the measurement of risk often involve different numbers, different definitions of things. And of course, with drugs, you often have off target effects that cause risks that are not directly associated with the way you think about the target that you're going after. And so you need a broad measurement during the early phase of development. 
+
+It's also the case that Americans in general, for better or worse are risk takers, have spoken loudly that they would like access to treatments that might be effective earlier rather than later. Congress has passed laws that tell us as referees that our rulebook is different for these conditions. But part two of that, about which has been a lot of public discussion, is the rules for accelerated approvals based on preliminary evidence of benefit and risk with a biomarker used to get on the market have to be followed by definitive studies. 
+
+And CMS just recently floated the idea, which I love, that in those situations, maybe you'll get paid less as the company selling the product until you get the definitive evidence in. Now, that's not decided. The idea was just floated. I'm 100% in favor of that, I'll say. 
+
+So those are all those are all considerations. It's not one size fits all. Again, I come back to, if the experts in the field really have a consensus, it's likely to happen. But theoretical benefits and risks are not the same as demonstrating benefits and risks.
+
+...
+
+ROBERT CALIFF, FDA [01:00:17]
+
+And when it comes to telehealth, I'll just give the example that's driving, between us, all of us right now, completely crazy, and it's what not to do. And it's an antidote to people who say, 'just open it up for telehealth, it's great.' The thing not to do is to hire the lowest level provider, have them prescribe as much Adderall as possible, working for a company which is funded by hedge fund managers, to generate the most profit possible, with almost no follow up for who get prescribed. And that's happening right now. 
+
+So as long as that's happening, it's very hard to say we're not-- we're just going to open the floodgates on this. So you all need to be doing research on, okay, what are the appropriate ways to do this? 
+
+I personally had to defend telehealth in our program in Dayton before I came to FDA, when the state medical board tried to shut down the opportunity to give it. So I'm all for it, but we got to define the parameters better.
+
+
 ### From a CDC spokesperson about outbreak of P. aeruginosa eye infections
 
 · A small number (3) of unopened bottles of EzriCare Artificial Tears were tested by CDC, and we did not recover bacteria from these. Our FDA partners are currently testing additional unopened bottles of EzriCare and Delsam Pharma Artificial Tears. They can provide the best information on timelines.
