@@ -1,6 +1,6 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
-## 02/22/2023
+## 02/23/2023
 
 ### From an [earnings call](https://investors.modernatx.com/news/news-details/2023/Moderna-Reports-Fourth-Quarter-and-Fiscal-Year-2022-Financial-Results-and-Provides-Business-Updates/default.aspx) for investors hosted by Moderna
 
@@ -79,6 +79,283 @@ STEPHEN HOGE, MODERNA [01:09:28]
 I would note that it is well precedented. In fact, many of the currently approved influenza vaccines have in the past missed on non-inferiority for an influenza B strain endpoint here or there, and still have received full approval or accelerated approvals. And the reason for that is, as we've said sort of throughout, that at the end of the day, influenza B is not a primary driver of concern and it is known to be among the the different strains of influenza in the virus, in the vaccines, of lower import for disease in older adults. In fact, one of the four strains, there have been active debates about the B Yamagata strain, as to whether or not it's gone extinct and even should be removed from quadrivalent vaccines in many of the recent WHO and other debates. 
 
 And so influenza B is a well trodden path for many of these vaccines, as well as now for mRNA-1010, where there is differential performance. And ultimately, there is there is precedent for moving forward, where you do not technically meet non-inferiority and immunogenicity or seroconversion endpoints, and still moving forward because of the lower concern about that disease in older adults.
+
+## 02/22/2023
+
+### From an ACIP session on mpox vaccines
+
+MELINDA WHARTON, CDC [00:14:40]
+
+In November 2021, ACIP unanimously voted in favor of Jynneos as an alternative to the other available vaccine for prevention of mpox in persons with certain occupational risks of exposure. Today ACIP is being asked to vote on an additional use of Jynneos vaccine for control of mpox outbreaks.
+
+In 2022 a multinational outbreak of impacts began with more than 30,000 cases in the United States. In response to this outbreak, Jynneos has been successfully used in accordance with recommendations in CDC's interim clinical considerations, and we've seen dramatic reduction in case counts. 
+
+Today's vote will not change CDC's recommendations for use of Jynneos in the current outbreak, but represents an update to ACIP's recommendations, which were voted on in late 2021. And as you'll hear in Dr. Sanchez's introduction, we expect there will be additional decisions coming to ACIP for vote in future meetings. 
+
+The recent outbreak has highlighted again the risks that infectious diseases can present to our communities, the importance of a robust public health response at the state and local level, the value of engaged partners and communities in responding to public health threats and the impact that a vaccine can have in helping to bring an outbreak under control.  
+
+...
+
+PABLO SANCHEZ, ACIP [00:19:23]
+
+In 2021, ACIP had made a recommendation, as well as an orthopoxvirus vaccine vote, where use use of orthopoxvirus vaccine, the Jynneos that was licensed in 2019, for pre-exposure vaccination of people at occupational risk for orthopoxvirus exposures. 
+
+The Jynneos vaccine is a two dose series subcutaneous administration and recommendations were published in the MMWR in June 3rd, 2022. 
+
+Currently, there is no ACIP recommendation for the use of genius during outbreaks. 
+
+...
+
+PABLO SANCHEZ, ACIP [00:22:21]
+
+So the current tentative timeline for ACP discussions and votes is shown on this slide. 
+
+So in February 2023, currently right now, mpox, during the mpox outbreaks, we will be voting on the use of two dose Jynneos for persons aged 18 years of age or greater.
+
+In June, we will be discussing the use of two dose Jynneos for persons age less than 18 years of age. And we'll be presenting updates about vaccine effectiveness and safety. 
+
+And then in October of 2023, there will be consideration for a longer term vaccination strategy for the two dose Jynneos vaccine. 
+
+...
+
+SASCHA ELLINGTON, CDC [00:28:35]
+
+Among cases with available data, more than half had rash reported on the genitals or perianal area, trunk or limbs, and head, face or mouth. And about a quarter had a rash on the palms or soles of the feet.
+
+7.7% of people with mpox have been hospitalized and there have been 32 mpox associated deaths reported, representing 0.1% of cases. Deaths have occurred primarily in severely immunocompromised persons. 
+
+During the current outbreak and has been primarily spread through sexual or close intimate contact. Other routes of transmission have also been reported, including household transmission through injury with a contaminated sharp instrument in a clinical setting, through piercing and tattooing, and there have been a couple of cases of perinatal transmission from an infected mother to a infant around the time of delivery. 
+
+Current evidence suggests that some people can spread and mpox virus to others 1 to 4 days before they become symptomatic. However, there is no evidence that people who never develop symptoms have spread the virus to others. 
+
+...
+
+SASCHA ELLINGTON, CDC [00:34:47]
+
+In another recent report of 83 cases in children from May to September of 2022, there were 16 cases in children aged 0 to 4 years, 12 cases in children aged 5 to 12, and 55 cases in children 13 to 17. Adolescents age 13 to 17 were overwhelmingly male and primarily had sexual exposures, mirroring the epidemiology of cases overall while in younger children, cases were more evenly divided by sex and were associated with household contact frequently from an infected caregiver. 
+
+While these findings are from a report analysing data through September, we have continued to investigate cases in children, particularly younger children, and findings have been similar. 
+
+...
+
+CAROL HAYES, ACNM [00:38:39]
+
+Your slide indicated that there were 21 pregnant people who contracted the disease, but you only gave the outcome for three individuals. Do you have any data on the 18 others?
+
+SASCHA ELLINGTON, CDC [00:38:52]
+
+So at the time of the analysis, those 18 pregnant people were still pregnant. So there is continued follow up. There continue to be follow up, and outcomes will be reported as they become available, but they remain pregnant.
+
+...
+
+LYNN BAHTA, ACIP [00:39:35]
+
+You talked about none of the recently pregnant women receiving the Jynneos. Was that because it wasn't indicated, in terms of-- or it wasn't licensed or authorized or was that refusal?
+
+SASCHA ELLINGTON, CDC [00:39:52]
+
+So we have documented cases of Jynneos being offered, and pregnant persons declining, but not in all circumstances. But it has been offered. But none of the none of the pregnant persons accepted or received the vaccine.
+
+...
+
+GRACE LEE, ACIP [00:41:48]
+
+Could you comment if any of the deaths we're seeing observed in pediatric cases?
+
+SASCHA ELLINGTON, CDC [00:41:54]
+
+None of the deaths observed to date have been seen in pediatric cases.
+
+...
+
+ANNA CHARD, CDC [00:52:21]
+
+The multi-jurisdictional case control study is currently underway. This study examines vaccine effectiveness among men aged 18 to 49 who have sex with men and live in 12 U.S. jurisdictions. Cases are identified through the jurisdictions probable and confirmed mpox  case lists. Controls are selected from health care settings, providing HIV PrEP, or from sexually transmitted infection clinics. Cases are frequency matched to controls based on time point within four weeks of clinic attendance and jurisdiction. 
+
+Jurisdiction staff members collect data on participants, demographics, exposure history and vaccination history using electronic surveys and vaccination status of enrolled participants is confirmed using state immunization registries. VE is estimated using multivariable logistic regression, with the random intercept for jurisdiction, and adjusted for a priori specified confounders. Next slide. 
+
+...
+
+ANNA CHARD, CDC [00:53:25]
+
+Again, these are interim results as data collection is still underway. 
+
+Results indicate that vaccine effectiveness was 76% for full vaccination. Among those without immunocompromising conditions, vaccine effectiveness was 90% for full vaccination. 
+
+At this interim stage, there were few individuals with partial vaccination or with immunocompromising conditions. Therefore, data are not sufficiently powered to generate estimates for these strata. 
+
+...
+
+ANNA CHARD, CDC [00:53:58]
+
+Lastly, I will share preliminary estimates from a case control study in New York State. Investigators linked case surveillance data to the immunization registry. Cases where adult male mpox cases diagnosed during July 24th to October 31st, 2022. Controls were adult male rectal, gonorrhea or primary syphilis cases during the same time period. Cases and controls were matched on week of diagnosis, and VE was estimated using conditional logistic regression. 
+
+VE was 68% for partial vaccination and 89% for full vaccination. 
+
+...
+
+ANNA CHARD, CDC [00:55:22]
+
+Further research is needed to assess whether immunocompromised status modulates vaccine effectiveness. Due to small numbers in this population across studies, we were insufficiently powered to generate VE estimates among immunocompromised individuals. 
+
+Additionally, because of a decline in mpox cases and the limited follow up period from studies to date, further research is needed to assess the duration of protection conferred by Jynneos vaccination. 
+
+...
+
+ANNA CHARD, CDC [00:57:57]
+
+So there are a very wide range in estimates for partial vaccination. And you can note that some of the confidence intervals are also very wide. And so they often kind of-- they overlap. 
+
+The studies that investigated partial vaccination, they all have very different designs and varied-- and they're among very different populations. So I think that contributes to the range and VE estimates for partial vaccination. 
+
+But when you look at the the body of evidence in the studies that investigate both full and partial vaccination, across the board, we see that full vaccination provides higher protection than partial vaccination, when you're comparing apples to apples.
+
+...
+
+JONATHAN DUFFY, CDC [01:03:33]
+
+An MMWR report about Jynneos vaccine safety monitoring was published that included data collected through October of 2022. Today's presentation will include data through January of 2023. Next.
+
+This presentation includes information collected using three surveillance systems. First is the Vaccine Adverse Event Reporting System, also called VAERS, which is the national passive reporting system. Second is the Vaccine Safety Datalink, which performs medical visit based active surveillance for prespecified adverse events of special interest in a population of more than 10 million people. 
+
+Third, V-Safe, which is a smartphone based system that uses text messaging to initiate web based survey monitoring for adverse events. 
+
+And then fourth, adverse event data was also collected as part of a single patient emergency Investigational New Drug procedures for persons aged less than 18 years vaccinated before the emergency use authorization was issued that allowed administration for that age group. 
+
+...
+
+JONATHAN DUFFY, CDC [01:08:56]
+
+This slide shows the number of myocarditis cases and rates observed after Jynneos based on reports to VAERS and active surveillance in the Vaccine Safety Datalink. 
+
+In VAERS, there were 2 cases reported after dose 1, for a rate of 2.75 cases per million persons vaccinated. 3 cases were reported after dose 2 for a rate of 6.74 per million. In the Vaccine Safety Datalink population, there were 37,646 people who received at least 1 dose of Jynneos. There was one case of myocarditis observed after each dose. The VSD incident rate estimates have wide confidence intervals that range from about 1 to up to 250 cases per million. These confidence intervals overlap published historical population background rates, which range from 2.7 up to 21.6 cases per million persons during a 30 day period. 
+
+For context, the published historical rates after live replicating smallpox vaccines have ranged from 78 cases per million after Dryvax in a 2002 military cohort study up to 5,000 per million cases after ACAM 2000 in a 2018 military cohort study. 
+
+So in summary, the VAERS and Vaccine Safety Datalink data do not suggest an increased risk for myocarditis following Jynneos compared to these expected published background rates. But the possibility of a small risk cannot be excluded. 
+
+...
+
+JONATHAN DUFFY, CDC [01:11:27]
+
+V Safe for mpox vaccines had 181 active participants, all of whom were adults and a majority male. Additional characteristics are shown on the slide. Next. 
+
+...
+
+JONATHAN DUFFY, CDC [01:13:27]
+
+Jynneos was administered to 1,245 persons aged less than 18 years in the U.S. during the surveillance period and VAERS received 25 reports for this age group. Vaccinated persons ages range from 12 to 17 years. Reports of vaccine administration errors accounted for 84% of these reports, with the most common being intradermal administration instead of subcutaneous, which again is the authorized route for this age group. 
+
+The only adverse event reported was one person was syncope and there were no serious adverse events reported. Next slide. 
+
+...
+
+JONATHAN DUFFY, CDC [01:22:40]
+
+I mean, the role of V Safe is really to compliment VAERS and VSD and provide different type of information, which is more focused around those injection site and systemic adverse events, which would provide that real world evidence similar to solicited adverse events collected in clinical trials. 
+
+And so in this mpox outbreak, I think part of the low participation was influenced by the timing of the availability of when the survey was rolled out. The survey didn't become available until November. As you saw, I was after many of the vaccine doses administered.
+
+But yeah, CDC plans to use V Safe in the future for other types of vaccines and in a non emergency response in a routine vaccination program. The expectation would be that that would be available at the launch or at the start early in the vaccination program.
+
+...
+
+JONATHAN DUFFY, CDC [01:25:11]
+
+So CDC is not aware of any persons who have received during pregnancy in the course of this outbreak. There have been no reports to VAERS
+
+...
+
+JONATHAN DUFFY, CDC [01:27:13]
+
+The V Safe for mpox collection will is scheduled to continue through March at this point. So we will be collecting additional data. But, you know, due to vaccine uptake, we may not have significant additional data in the future.
+
+...
+
+ROSALIND CARTER, CDC [02:07:34]
+
+There were many challenges, most notably the limited supply. At the peak of the outbreak in mid-July, when demand was highest, the intradermal route of administration was an important public health intervention in increasing our vaccine supply 300 to 500% when it was most needed. 
+
+Our ASPR colleagues handled the complex logistics of moving Jynneos vaccine from the federal Strategic National Stockpile to the jurisdictions. However, at the beginning, SNS was limited to only five shipments per week during the outbreak peak, leaving the jurisdictions to manage redistribution to providers in critical areas. 
+
+However, within about six weeks, ASPR was able to increase their shipping capacity to provide directly to providers. 
+
+...
+
+LYNN BAHTA, ACIP [02:10:37]
+
+I think that the launch of this was really difficult because the system that the vaccine distribution system was totally different than what all of the public health immunization programs had been utilizing beforehand. 
+
+And not only that, in discussion of the issue of equity, the states were only allowed five sites to receive vaccine. And that was one of the reasons why there was such limited distribution of the vaccine. 
+
+And so I think that if we are going to use the national stockpile via ASPR, we need to think about the efficiency of that distribution system. 
+
+...
+
+ROSALIND CARTER, CDC [02:17:00]
+
+To or the first part of that question, recommendation for health care workers working with potential patients with suspected mpox, we worked closely with our health care workers safety task force and our NIOSH colleagues who looked at this very carefully, and the conclusion was that PPE recommendations were provided adequate protection against risk of mpox transmission. And therefore we did not recommend Jynneos vaccine for health care workers. 
+
+I think the permissive attitude you may be referring to is we did have questions with the intradermal dosing. If there were doses left in a vial that were otherwise going to be wasted, could they be used for health care workers? That was left up to the jurisdictions to make those decisions. 
+
+But our overall stance was that health care workers could protect themselves with PPE and were not eligible for vaccine, that this was limited to the ACIP recommendations from for 2022 for occupational exposures. 
+
+...
+
+AGAM RAO, CDC [02:18:54]
+
+So I'll just say that it's true that the number of of infections that we've heard of in people who are health care personnel that were exposed at work is very low. I think the last I heard, and it could be a little bit higher than this, but the last I heard, it was like 10 or less. So it was few. And they were predominantly sharps injuries. So people who were attempting to aspirate lesions or unroof lesions to get samples. 
+
+And we did come out on the CDC website and also on COCA calls explicitly saying that we do not recommend that that be done, that sharps, unroofing the lesions, are not necessary, that very good specimens are being obtained just from vigorous swabbing of the lesions. And so there really is not a need to unroof lesions and perhaps that's cut down on the sharp-- the risk for sharps injuries. 
+
+There have been a few cases, very few that that are unexplained, and that the individuals don't have any personal risk factors that we're aware of, and also cannot recall caring for a patient with mpox, and seem to have developed mpox. The good news is that those individuals had self-limited illness and recovered very quickly. 
+
+But we do offer post-exposure prophylaxis is something that should be considered whenever there is an exposure that is high risk or the individual is someone who is at high risk.
+
+...
+
+MOLLY HOWELL, AIM [02:22:06]
+
+One, I wanted to echo Lynn Bahta's comments regarding the use of traditional systems in response to emergencies for vaccine ordering and management. These include immunization information systems and CDC's vaccine ordering system Vtrcks. 
+
+It was very time intensive and difficult for states to implement a new system during the monkeypox response, and so it would have been appreciated to use the systems that we used successfully during the H1N1 response and COVID vaccine response. 
+
+And if new systems are going to be used in the future, we would appreciate any information on those systems now, so we can plan for their use and electronically connect our immunization information systems to those systems. 
+
+...
+
+AGAM RAO, CDC [02:48:07]
+
+So the balance of consequences, after considering all of these responses, the workgroup felt that the desirable consequences clearly outweigh the undesirable consequences in most settings, and drafted the language on this slide for the consideration of ACIP. 
+
+So ACIP recommends the two dose Jynneos vaccine series for persons aged 18 years and older at risk of mpox during an mpox outbreak. 
+
+Clinical considerations is something that we could-- we'd be certainly interested in hearing what ACIP members and others think about what should be included in an outbreak setting. The vaccine is ideally given pre-exposure, but may also be given as post-exposure prophylaxis. The complete two dose vaccine series should be given regardless of the timing of the exposure, and that is what we had planned to put into the clinical considerations. And if there are vaccine supply shortages, the intradermal or ID route of administration can be used. 
+
+We will be talking more about data for about the intradermal route of administration at the June ACIP meeting and of course the MMWR that consolidates the entire outbreak language from this meeting as well as the June meeting will be consolidated into one one MMWR after that. So ID data will be presented at that time. 
+
+And then just as a reminder of our plans, I mentioned that the February and the June meeting will be about this. So during the June meeting, we will provide updates about vaccine effectiveness and safety. And we will also have a separate vote for administration of the vaccine in people less than the age of 18 years. 
+
+We are focused today on greater than or equal to 18 years, partly because that is simply an expansion of the 2021-- sorry, 2022 ACIP recommendations for persons at occupational risk. It's the same age range. It's just to a different group of people. In June, we will focus on individuals less than 18 years and updates.
+
+And then depending upon the epidemiology of this outbreak, if cases are continuing to occur and occur in large numbers, then during the October ACIP meeting, there will be more discussion and consideration for a longer term, even if it's short term, vaccination strategy with the two dose Jynneos series. 
+
+...
+
+AGAM RAO, CDC [02:52:20]
+
+I can partly answer this question. I think I guess-- we think that the vaccines have had an impact, as have had behavioral changes. But it's true that in countries where there is no vaccine available, case counts have also decreased in many of those countries. So perhaps this is a little bit more complicated, but vaccines certainly are having some-- having a role.
+
+...
+
+AGAM RAO, CDC [02:53:24]
+
+We are collaborating with some other partners to try to do some immunogenicity sort of studies to try to understand the role of immunocompromise, and do plan on discussing that within the workgroup. 
+
+And we'll certainly-- we've had clinicians on our work group who have also brought up the same concern, because they care for patients with advanced HIV, but also with other reasons for immunocompromise, transplant patients and others who have been-- who are at higher risk. And so we will certainly discuss it more and bring any new data to to the ACIP.
+
+...
+
 
 
 ### From a session at the [4th Annual NIH HEAL Initiative Investigator Meeting](https://heal.nih.gov/news/events/fourth-heal-investigator-meeting)
