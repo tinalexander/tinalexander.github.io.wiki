@@ -2,6 +2,118 @@
 
 ## 02/23/2023
 
+### From [ACIP presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on polio vaccines
+
+SARAH KIDD, CDC [00:07:07]
+
+I'd like to briefly summarize our work group deliberations on adult polio vaccination to date and present some proposed language for adult polio vaccination recommendations, in anticipation of an ACIP vote at the June meeting. We'd also like to solicit your feedback and identify areas where more data are needed prior to an ACIP vote. 
+
+As background, the most recent ACIP statement on adult polio vaccination was published in 2000. And it contains some ambiguous and outdated language. The 2000 statement states that vaccination is recommended for certain adults who are at greater risk for exposure to polio viruses than the general population. Unvaccinated adults who are at increased risk should receive a primary vaccination series with IPV and adults who have had a primary series of OPV or IPV already, and who are at increased risk, can receive another dose of IPV. 
+
+Multiple problems and questions with the recommendations came to light last year when the New York poliomyelitis case was identified. 
+
+First, the 2000 statement focused almost exclusively on adults who are at increased risk of exposure to polio virus, And it was unclear how how increased risk should be defined in the setting of circulating vaccine derived polio virus in the United States. In addition, the recommendations for unvaccinated adults who are not considered to be at increased risk of exposure were unclear. And the recommendation for vaccinated adults and when or if a booster was advised, was also unclear. 
+
+...
+
+SARAH KIDD, CDC [00:08:50]
+
+So the first policy question the workgroup addressed was: should completion of a primary polio vaccination series with IPV be recommended for unvaccinated and incompletely vaccinated adults in the U.S.? 
+
+To be more precise, the population being considered was unvaccinated and incompletely vaccinated U.S. adults over the age of 18 years. The intervention is completion of a primary vaccination series with IPV.
+
+...
+
+SARAH KIDD, CDC [00:13:12]
+
+So there are no reliable data on vaccination coverage for people who are currently adults in 2023. So the best estimate of adults who are protected against paralytic polio comes from serosurveys. Serosurveys indicate that a large majority of Americans have protective antibodies to poliovirus. In this NHANES survey that was conducted in 2009 to 2010, seroprevalence varied by poliovirus serotype, but was high in all the age groups studied. 
+
+Seroprevalence for type three was consistently the lowest, but remained high even in the oldest age group studied. 
+
+The effectiveness of enhanced potency IPV has been established. The presence of detectable neutralizing antibody is an accepted correlative protection against paralytic disease. However, immunity against paralytic disease may be present even in the absence of detectable antibodies. 
+
+...
+
+SARAH KIDD, CDC [00:19:59]
+
+Ultimately, the majority of the workgroup felt they believe the pros of uniform recommendation outweigh the cons and support a uniform recommendation. However, a substantial minority, about one third of the workgroup, favor maintaining a risk based recommendation. 
+
+For the majority, recommendation proposed language, the language would be as follows: adults who are known or suspected to be unvaccinated or incompletely vaccinated against polio should complete a primary vaccination series with IPV, and then the clinical considerations would have a statement along the lines of the following: in general, unless there are specific reasons to believe they were not vaccinated, most adults who are born and raised in the United States can assume they were vaccinated against polio as children. 
+
+...
+
+SARAH KIDD, CDC [00:20:52]
+
+The second policy question addressed by the workgroup is: should a booster IPV dose be recommended for adults in the U.S. who have previously completed a primary polio vaccination series? 
+
+Again, the population being assessed are U.S. adults aged over 18 years who have completed a primary polio vaccination series with trivalent OPV, IPV, or a combination of both. The intervention would be booster-- a booster dose of IPV, and the comparison group would be adults who completed a primary series, but did not receive a booster dose. 
+
+Again, the outcomes are the same as for the previous policy question. Prevention of paralytic polio. Serologic immunity to polio virus types. One, two and three serious adverse events following vaccination, and then also indirect effects such as community transmission and impact on health system. 
+
+...
+
+SARAH KIDD, CDC [00:21:47]
+
+The current recommendation regarding adult boosters is that adults who have had a primary series of OPV or IPV and who are at increased risk can receive another dose of IPV. Available data do not indicate the need for more than a single lifetime booster dose with IPV for adults. 
+
+This has been a long standing recommendation, since trivalent OPV was used in routine immunization. However, the actual need for a supplementary dose has not been established, but it was thought that there is value ensuring protection against infection with wild polio viruses when exposure can reasonably be expected. 
+
+Of note, there have been at least two reported cases of paralytic polio in adult travelers who have completed a primary series with either Salk, IPV or trivalent OPV. However, further details on these cases are not available, and it's not clear whether a booster dose would have prevented these cases. 
+
+...
+
+SARAH KIDD, CDC [00:22:55]
+
+Showed Here again are the results of the NHANES serosurvey showing that the seroprevalence of neutralizing antibodies is high for all three serotypes in all the age groups studied. 
+
+...
+
+SARAH KIDD, CDC [00:23:45]
+
+So the majority of the workgroup agree with the current recommendation for adult IPV boosters. This recommendation is risk based, and is based on shared clinical decision making. 
+
+The proposed language includes some slight edits to modernize the language, namely substituting the word may for can, from the previous from the 2000 statement, and it would read: adults who have received a primary series of trivalent OPV or IPV in any combination, and who are at increased risk of polio virus exposure, may receive another dose of IPV. Available data do not indicate the need for more than a single lifetime booster dose with IPV for adults. 
+
+...
+
+SARAH KIDD, CDC [00:26:18]
+
+So that the Salk campaigns did target adults up to, I want to say-- I want to say 20 or 30? So it was at least young adults. The coverage is not 100% for those. However, we do have data for estimated coverage for people born 1950 and later. I think when you get to that age group, the seroprevalence studies data is actually better than coverage. I think the coverage data is a little bit-- it can be an underestimate. So the seroprevalence data indicate that a higher percent are actually protected. 
+
+Now, that could be from primary immunization. It also could be from secondary immunization, from exposure to somebody who received OPV. But the seroprevalence data indicate, again, high protection levels of protection in terms of neutralizing antibodies. 
+
+We do have some Salk vaccination coverage data for what that's worth for people who were even children and adults during that. And that would indicate coverage a maximum of 50 to 60% in young adults. But so it wasn't 100% at that time.
+
+...
+
+SARAH KIDD, CDC [00:28:19]
+
+We agree. And that's why I think that clinical considerations statement is is so important to be reassuring, especially to the worried.
+
+I think it is important to recognize that adults, the person who had paralytic polio in New York, was a young adult who knew they were unvaccinated. So there are definitely groups of young adults who were born 2000 and later those are adults now that are aware they were unvaccinated, or have reason to believe they're unvaccinated. So I think those would be the target groups. 
+
+We want to be generally reassuring to the majority of Americans.
+
+...
+
+SYBIL CINEAS, ACIP [00:29:02]
+
+To follow up on Dr. Sanchez's comment. In my practice, I also see a lot of patients who were not born in the United States who do not have vaccine records or who are refugee patients. So we will need clear guidance as to what to do with those patients, whether it would be to do a primary series versus a one time booster. So hopefully there will be clear guidance on that as well.
+
+...
+
+KEIPP TALBOT, ACIP [00:37:20]
+
+I wanted to touch base on an earlier comment. These were people who decided not to be vaccinated, yes, but actually, they were children and their parents decided not to vaccinate them. And many times we grew up and follow our parents footsteps, and many times we don't. 
+
+And so this gives physicians a way to get these now adults who have decided to be vaccinated caught up. And so I think it's a great opportunity.
+
+...
+
+SARAH KIDD, CDC [00:38:38]
+
+I do know that in New York City, when they did-- they did expand, saying that all unvaccinated adults should be vaccinated in New York City, there was not a rush on adult IPV doses, that it was a manageable amount. So there is-- there is an open question of how much public health messaging will create a demand or not.
+
 ### From a CDPHE spokesperson on shigella cases
 
 We typically see Shigella cases peak in the summer months and decline in the fall and winter. However, Shigella activity increased in Fall 2022, and we are now seeing some antibiotic-resistant cases, which are confirmed via antibiotic susceptibility testing. CDPHE identified several outbreaks and clusters of cases that were related to each other. Cases have slowed so far in 2023, but we expect to see an increase in the number of cases in coming months, as is typical in summer months. We increased messaging to local public health partners and on social media to raise awareness and provide the public with [general information about Shigella and guidance to help prevent transmission](https://urldefense.com/v3/__https://cdphe.colorado.gov/shigella__;!!CxwJSw!Lm5imhELJjjbtgFhjv5UZR4Jrh9Ch7LqGTff6U80MtWmsV96uZtTmlkwYvOnyhDF-Y18_z_ei7rnqY4Yyy26WA$). 
