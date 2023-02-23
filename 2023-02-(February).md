@@ -82,7 +82,7 @@ And so influenza B is a well trodden path for many of these vaccines, as well as
 
 ## 02/22/2023
 
-### From an ACIP session on mpox vaccines
+### From a [ACIP presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on mpox vaccines
 
 MELINDA WHARTON, CDC [00:14:40]
 
