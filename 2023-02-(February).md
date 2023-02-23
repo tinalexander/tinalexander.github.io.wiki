@@ -82,6 +82,58 @@ And so influenza B is a well trodden path for many of these vaccines, as well as
 
 ## 02/22/2023
 
+### From [ACIP presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on flu vaccines
+
+JOSE ROMERO, CDC [00:04:01]
+
+So this past fall and winter, as you all know, the United States saw high circulation of respiratory syncytial virus, RSV, influenza virus, and SARS-CoV-2. These put significant stress on our health care systems and our drug supply chain. After a brief and anticipated uptick of hospitalizations and cases over around the holidays, we are now seeing a continued decrease in COVID, influenza, and RSV cases and hospitalizations nationally. 
+
+...
+
+JOSE ROMERO, CDC [00:06:16]
+
+Current national trends for RSV activity indicate that it has returned to baseline levels. For seasonal influenza, the activity continues to decline across the country. While influenza activity is declining, it remains possible that a second wave may occur later in the season, as it has in the past. 
+
+...
+
+JOSE ROMERO, CDC [00:13:51]
+
+The percentage of uninsured children not vaccinated by their second birthday was recently found to be eight times that of privately insured children. And, you know, to me, the number itself is significant. But think about it in the context of having a VFC program, right? That program was was was created to deal with inequities in insurance and access and racial and ethnic barriers. And so if that is in place, and functioning as well as it has been pre-pandemic, and we have this eight times difference, there is a major problem. 
+
+And tomorrow, I'll talk also about this. But this is particularly severe also, not just in those in poverty, but those in rural America, where data shows that we have lower rates of vaccination in that group. And whether it's, and again with that with VFC, is that an access problem? Or is it another issue that we that we're not addressing?
+
+...
+
+JASON GOLDMAN, ACP [00:20:31]
+
+Is it within the CDC's purview or what can be done to handle certain state jurisdictions deliberately putting out disinformation regarding the safety and efficacy of the vaccines?
+
+JOSE ROMERO, CDC [00:20:47]
+
+Dr. Goldman, it's good to hear from you again, and it's always a pleasure to see you take the bull by the horns.
+
+So CDC, as always, is engaged with educating the public and providing information that is scientifically correct and sound. It is not within the realm of CDC to actively involve itself within jurisdictions. So simply put, these are decisions made by the jurisdiction or jurisdictions involved. We are available to prevent to present the data, as it actually sits.
+
+...
+
+MATTHEW DALEY, ACIP [00:30:36]
+
+Do we know why? I mean, I realize that's a hard question, but why influenza was so early this year? And I guess I'm asking in part for anticipating future years. And I realize it may be a little speculative.
+
+LISA GROHSKOPF, CDC [00:30:49]
+
+I think that's always difficult to say. Flu seasons are unpredictable, and it's not the first time we've had a season that early. There's actually a good chart on the web pages that we have that cover about 39 flu seasons to date, and there were a couple that peaked as early as October. So, you know, some of it could be normal. Some of it could be that-- hard to say, honestly.
+
+...
+
+CAMILLE KOTTON, ACIP [00:31:19]
+
+It's interesting that the rate of hospitalization, although we had a brisk season, is still pretty low. Do we think that-- I don't know if you have any information on this, but do we think this is from better diagnostics? Better recognition of viral disease? Better use of therapeutics? Or maybe you can't answer that from your perspective?
+
+LISA GROHSKOPF, CDC [00:31:39]
+
+We wouldn't be able to discern that from the type of data we get in the system. But I mean, it would certainly be plausible to think, of course, people have, I think, a lower index of wanting to go get checked out perhaps by a medical provider if they're not feeling well, given everything we've been through for the last couple of years. And it-- that definitely could be something to do with it. It's difficult to know for certain though, of course. 
+
 ### From [ACIP presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on mpox vaccines
 
 MELINDA WHARTON, CDC [00:14:40]
