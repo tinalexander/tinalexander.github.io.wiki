@@ -2,6 +2,85 @@
 
 ## 02/22/2023
 
+### From an [earnings call](https://investors.modernatx.com/news/news-details/2023/Moderna-Reports-Fourth-Quarter-and-Fiscal-Year-2022-Financial-Results-and-Provides-Business-Updates/default.aspx) for investors hosted by Moderna
+
+STEPHEN HOGE, MODERNA [00:11:57]
+
+As you know, we shared the topline results from our Phase 3 RSV study in older adults earlier this year. And today we shared additional data that was presented this morning at RSVVW. The topline results we've seen are incredibly encouraging and we're grateful to the FDA for breakthrough therapy designation for mRNA-1345, which further emphasizes the significant health impact of RSV in older adults and the high unmet need in.
+
+In the top line data presented in January, mRNA-1345 demonstrated 83.7% vaccine efficacy in the primary endpoint of lower respiratory tract disease with two or more symptoms. 1345 was found to be generally well tolerated and there were no safety concerns identified by the Data and Safety Monitoring Board. 
+
+In the data presented today at RSVVW, we confirmed that 1345 was well tolerated and has an acceptable safety profile. Solicited adverse reactions were mostly grade one or grade two. And to date, most solicited adverse reactions were mild to moderate, with most common adverse reactions being injection site pain, headache, myalgia and elsewhere allergy. Vaccine efficacy was consistently high across all age groups and in participants with preexisting co-morbidities that are at highest risk. 
+
+Please refer to the scientific and medical meeting section of the Moderna investor relations website to see the full RSVVW presentation. 
+
+We're very encouraged by these data and look to look forward to file a biologics license application with the FDA in the first half of 2023 if things proceed. With the option of using a priority review voucher, we might see regulatory action on this filing in late 2023 or early 2024. 
+
+...
+
+ARPA GARAY, MODERNA [00:20:46]
+
+In the U.S. contracting discussions with commercial customers are ongoing, and we will provide visibility into expected U.S. sales at a future date after we complete these discussions. In our discussions with commercial customers in the U.S., it is clear to us that our customers recognise that COVID is still a substantial health burden. Throughout 2022, COVID continued to be a leading cause of hospitalizations and deaths. 
+
+...
+
+ARPA GARAY, MODERNA [00:23:04]
+
+To ensure coverage of our vaccine. We are engaged in discussions with private customers as well as public entities such as the VA, CDC and the Department of Defense. We are increasing awareness and educating consumers as well as health care providers about the benefits of booster vaccinations in alignment with public health agencies such as CDC and the ACIP. We are reaching health care providers and consumers through innovative digital outreach programs. We have built the infrastructure needed to fulfill customer orders and shipments, and our commercial and medical organizations have been scaling to execute on this plan. And we are ready for the transition to a commercial market in the United States. 
+
+...
+
+ARPA GARAY, MODERNA [00:25:13] 
+
+In the U.S., we expect commercial market volumes to be approximately 100 million doses in 2023, and Moderna's commercial organization is prepared for the transition to a commercial endemic market. Last but not least, we are committed to patient access in the United States.
+
+...
+
+JAMEY MOCK, MODERNA [00:27:54]
+
+A key driver of the increase in cost of sales as a percent of product sales was a catch up royalty payment to the National Institutes of Health or NIH of $400 million, representing 8% of product sales in the fourth quarter. 
+
+In December 2022, we entered into a nonexclusive patent license agreement with the National Institute of Allergy and Infectious Diseases, an institute or center of the NIH, to license certain patent rights concerning stabilizing prefusion coronavirus spike proteins and the resulting stabilized proteins for the use in COVID 19 vaccine products or 2P technology. 
+
+Pursuant to the agreement, we have agreed to pay low single digit royalties on future net sales of our COVID 19 vaccines. 
+
+...
+
+STEPHEN HOGE, MODERNA [00:44:47]
+
+So first on superiority, you do not need to demonstrate superiority to get a flu vaccine approved. That's well precedented. Non-inferior efficacy is the threshold. Our goal, though, over time is absolutely to develop a superior influenza vaccine. And so if we don't see it with a first generation product, which is mRNA-1010, I would note that we have four other programs, flu programs in development, different stages of clinical trials that are looking to do even better than perhaps flu mRNA-1010. And our goal over time would be to demonstrate that we have a superior influenza vaccine.
+
+But it's not actually required for approval. Noninferiority should suffice.
+
+...
+
+STEPHEN HOGE, MODERNA [01:03:17]
+
+Now, as relates to age for approval. We're currently studying mRNA-1010, only in older adults. And so as I said, the P301 was in 18 plus, P302 was in 50 plus. And that's really where we see the broadest recommendations for seasonal influenza vaccine and where we have been most focused initially on building out our respiratory portfolio. 
+
+We will evaluate our influenza vaccine, in fact, many of our vaccines, in younger populations over time. But we'll have to do age de-escalation dose finding and then bridge down from an immunogenicity perspective, very much like what we did with COVID. And so our initial filings for approval, if they proceed based on data, would be in adults and older adults principally, and then eventually we would follow on with pediatric populations. 
+
+And as I said a moment ago in response to Michael's question, that may involve using updated B antigens to increase immunogenicity in that population. But again, that's subsequent studies that we would do in children. 
+
+...
+
+STEPHEN HOGE, MODERNA [01:05:11]
+
+We do not we have not yet had approved vaccines. And so what we don't yet know is what the frequency of vaccination. Is it going to be seasonal every year, or is it going to be less than seasonal every every couple of few years? But what's pretty clear, based from my perspective, based on the epidemiology of RSV infection, is that we do see RSV fairly regularly as adults. And unfortunately, over time, it breaks through more frequently. And so there probably will need to be repeated boosting to protect against RSV. 
+
+At the end of the day, the initial recommendations will come from ACIP as well as from regulators around that frequency, and we will have to defer to them on how they want to administer roll out the RSV vaccines, whether they want to follow a flu model, which would be annual to make sure that we get the broadest amount of protection, or that they want to initially rollout RSV vaccines and then follow over time for the durability of that efficacy. 
+
+At this point, none of us, none of the three products that have read out in phase three, have a clear answer on the durability of that efficacy, although we would expect it to wane as it does against natural RSV infection over time in older adults. 
+
+...
+
+STEPHEN HOGE, MODERNA [01:09:28]
+
+I would note that it is well precedented. In fact, many of the currently approved influenza vaccines have in the past missed on non-inferiority for an influenza B strain endpoint here or there, and still have received full approval or accelerated approvals. And the reason for that is, as we've said sort of throughout, that at the end of the day, influenza B is not a primary driver of concern and it is known to be among the the different strains of influenza in the virus, in the vaccines, of lower import for disease in older adults. In fact, one of the four strains, there have been active debates about the B Yamagata strain, as to whether or not it's gone extinct and even should be removed from quadrivalent vaccines in many of the recent WHO and other debates. 
+
+And so influenza B is a well trodden path for many of these vaccines, as well as now for mRNA-1010, where there is differential performance. And ultimately, there is there is precedent for moving forward, where you do not technically meet non-inferiority and immunogenicity or seroconversion endpoints, and still moving forward because of the lower concern about that disease in older adults.
+
+
 ### From a session at the [4th Annual NIH HEAL Initiative Investigator Meeting](https://heal.nih.gov/news/events/fourth-heal-investigator-meeting)
 
 ROBERT CALIFF, FDA [00:18:44]
