@@ -134,6 +134,8 @@ LISA GROHSKOPF, CDC [00:31:39]
 
 We wouldn't be able to discern that from the type of data we get in the system. But I mean, it would certainly be plausible to think, of course, people have, I think, a lower index of wanting to go get checked out perhaps by a medical provider if they're not feeling well, given everything we've been through for the last couple of years. And it-- that definitely could be something to do with it. It's difficult to know for certain though, of course. 
 
+And also flu seasons do vary in severity. It is interesting to point out that H3N2 seasons are generally more severe than H1N1, and that's what we've had the most of so far. But we also appear to have a reasonably good vaccine match this year. So as with flu, all things are variable.
+
 ### From [ACIP presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on mpox vaccines
 
 MELINDA WHARTON, CDC [00:14:40]
