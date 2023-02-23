@@ -2,6 +2,28 @@
 
 ## 02/23/2023
 
+### From a CDPHE spokesperson on shigella cases
+
+We typically see Shigella cases peak in the summer months and decline in the fall and winter. However, Shigella activity increased in Fall 2022, and we are now seeing some antibiotic-resistant cases, which are confirmed via antibiotic susceptibility testing. CDPHE identified several outbreaks and clusters of cases that were related to each other. Cases have slowed so far in 2023, but we expect to see an increase in the number of cases in coming months, as is typical in summer months. We increased messaging to local public health partners and on social media to raise awareness and provide the public with [general information about Shigella and guidance to help prevent transmission](https://urldefense.com/v3/__https://cdphe.colorado.gov/shigella__;!!CxwJSw!Lm5imhELJjjbtgFhjv5UZR4Jrh9Ch7LqGTff6U80MtWmsV96uZtTmlkwYvOnyhDF-Y18_z_ei7rnqY4Yyy26WA$). 
+
+Coloradans can help protect themselves and their communities by following preventive guidance.
+
+Carefully wash your hands with soap and water for at least 20 seconds during key times:
+
+Before preparing food and eating.
+
+After changing a diaper or helping to clean another person who has defecated.
+
+Avoid swallowing water from ponds, lakes, or untreated swimming pools.
+
+When traveling internationally, stick to [safe eating and drinking habits](https://urldefense.com/v3/__https://wwwnc.cdc.gov/travel/page/food-water-safety__;!!CxwJSw!Lm5imhELJjjbtgFhjv5UZR4Jrh9Ch7LqGTff6U80MtWmsV96uZtTmlkwYvOnyhDF-Y18_z_ei7rnqY5OUfP9dQ$), and wash hands often with soap and water. 
+
+If you care for a child in diapers who has a Shigella infection, promptly throw away the soiled diapers in a covered, lined garbage can. Wash your hands and the child’s hands carefully with soap and water right after changing the diapers. Clean up any leaks or spills of diaper contents immediately.
+
+If your partner has been diagnosed with a Shigella infection, avoid having sex (vaginal, anal, and oral) for two weeks after they no longer have diarrhea. Because Shigella germs may be in stool for several weeks, follow safe sexual practices using barriers, such as condoms or dental dams, or ideally avoid having sex, for several weeks after your partner has recovered. 
+
+To date, we are not aware of any Colorado cases related to the Cabo Verde outbreak.
+
 ### From an [earnings call](https://investors.modernatx.com/news/news-details/2023/Moderna-Reports-Fourth-Quarter-and-Fiscal-Year-2022-Financial-Results-and-Provides-Business-Updates/default.aspx) for investors hosted by Moderna
 
 STEPHEN HOGE, MODERNA [00:11:57]
