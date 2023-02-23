@@ -98,11 +98,11 @@ The recent outbreak has highlighted again the risks that infectious diseases can
 
 PABLO SANCHEZ, ACIP [00:19:23]
 
-In 2021, ACIP had made a recommendation, as well as an orthopoxvirus vaccine vote, where use use of orthopoxvirus vaccine, the Jynneos that was licensed in 2019, for pre-exposure vaccination of people at occupational risk for orthopoxvirus exposures. 
+In 2021, ACIP had made a recommendation, as well as an orthopoxvirus vaccine vote, where use of orthopoxvirus vaccine, the Jynneos that was licensed in 2019, for pre-exposure vaccination of people at occupational risk for orthopoxvirus exposures. 
 
 The Jynneos vaccine is a two dose series subcutaneous administration and recommendations were published in the MMWR in June 3rd, 2022. 
 
-Currently, there is no ACIP recommendation for the use of genius during outbreaks. 
+Currently, there is no ACIP recommendation for the use of Jynneos during outbreaks. 
 
 ...
 
