@@ -356,7 +356,13 @@ And we'll certainly-- we've had clinicians on our work group who have also broug
 
 ...
 
+AGAM RAO, CDC [00:00:00]
 
+There will be at least two years. And the reason, we do not have data beyond two years. 
+
+So we do have a study that we are conducting in the Democratic Republic of Congo to try to understand booster doses beyond two years. It's in progress, actually, where we administer boosters five years after to understand the immune response. 
+
+And we hope to have more information from that, as well as other collaborations over the coming years that will inform recommendations about booster doses. 
 
 ### From a session at the [4th Annual NIH HEAL Initiative Investigator Meeting](https://heal.nih.gov/news/events/fourth-heal-investigator-meeting)
 
