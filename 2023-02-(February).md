@@ -122,6 +122,14 @@ And so based on this finding, we've also generated ferret anti sera to circulati
 
 And so based on this data, we've decided to recommend the development of a new CVV antigenically like the American wigeon South Carolina 2021.
 
+...
+
+SYLVIE BRIAND, WHO [00:09:45]
+
+And also depends on the type of platform that are used for vaccine production. And currently most of the influenza vaccines are largely egg based production. So depends also on the availability of eggs. Of course. 
+
+But from 2019 estimates, we thought that and again, depending if we use adjuvant or not and lots of variables that we could have ten percent of the global production, could be in the range of 400 to 800 million doses of vaccine for the first year.
+
 ## 02/23/2023
 
 ### From [ACIP presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on GSK and Pfizer's RSV vaccines in older adults
