@@ -2,6 +2,188 @@
 
 ## 02/23/2023
 
+### From [ACIP presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on GSK and Pfizer's RSV vaccines in older adults
+
+KATHERINE POEHLING, ACIP [00:29:04]
+
+I'm trying to understand, when you look at all the various scenarios, what are those scenarios in which such a vaccine would be cost neutral or cost saving? Thank you.
+
+DAVID HUTTON, UM [00:29:22]
+
+That's a good question. Actually, we didn't find many scenarios where it would be would be cost saving. I think you'd have to find a scenario where several things were happening at the same time. So I think if you had I mean, even if you had higher incidence, or you had a much lower vaccine cost, that could cause things to be close to cost saving. We did look at a scenario with a three year time horizon and assuming that the the vaccine efficacy decays at an exponential rate rate, it is possible with higher incidence and over a longer time period that potentially it could be cost saving.
+
+...
+
+ISMAEL ORTEGA-SANCHEZ,  CDC [00:31:35]
+
+Just to briefly say that there has been all the time discussions about what is a good threshold, and if there would be using a threshold or not. For many years, there have been use of $50,000 per QALY. Then that proved to be not substantiated either by theoretical principles or theoretical concepts or data. Then it was raised to $100,000 per QALY. That's also something that was only inflated-- it was corrected by inflation. 
+
+So to say that there is no specific threshold, that's I think, the basic statement. There have been other thresholds that have been suggested by, for example, international organizations like the WHO, which will be three times the GDP per capita. In the case of United States, it would be approximately $180,000 per QALY, because we are talking about about $60,000 per GDP per capita. But that is only a suggestion. And CDC usually doesn't adopt that kind of thresholds. 
+
+...
+
+ISMAEL ORTEGA-SANCHEZ,  CDC [00:51:45]
+
+In general, in the base case of the three models, we can say that vaccination will significantly reduce RSV disease burden in older adults. But the clinical trials data and the assumptions support the impact of disease reduction. 
+
+However, the economic value of the RSV vaccine appears to be costly and could be cost effective if some factors are taken into consideration, like RSV incidence, related health care costs, initial vaccine efficacy and duration, combined with reasonable vaccine price, will in fact determine the cost effectiveness of RSV vaccination.
+
+...
+
+MICHAEL MELGAR, CDC [00:54:11]
+
+I do want to acknowledge that surveillance for RSV disease has not been as robust, for example, as surveillance for influenza over the last 10 years or 20 years. And as we've seen from actually all three of the models that were presented by Dr. Ortega Sanchez, that the incidence of RSV hospitalization happens to be one of the most influential parameters that determines how cost effective it would be to vaccinate against RSV in this age group. 
+
+And as Dr. Ortega Sanchez showed, even within CDC derived estimates of RSV epidemiology, there is a tremendous amount of uncertainty in the per population incidence of RSV hospitalization. And I think you  can see that reflected in in the charts that were showed showing the sensitivity of the incremental cost effectiveness ratio, by the model input of how many RSV hospitalizations are actually out there, year to year. And so, you know, CDC continues to work on its surveillance systems to update these estimates. And the uncertainty interval continues to be very wide. And I want acknowledge that.
+
+...
+
+MICHAEL MELGAR, CDC [01:14:36]
+
+Next, we'll discuss the domain of values in which we'll explore how the target population feels about the potential desirable and undesirable effects of vaccination. I'll be drawing from unpublished results of an online survey developed by CDC in collaboration with the University of Iowa and the RAND Corporation. The survey was designed to assess vaccination intentions for a hypothetical RSV vaccine among U.S. adults 60 and older. The final sample consisted of 586 respondents. 
+
+Overall, 68% of respondents said they definitely or probably would choose to get vaccinated if a safe and effective FDA approved RSV vaccine was available. That proportion increased to 77% if it were recommended by a health care provider. Among those expressing hesitancy to accept the vaccine, the most common reasons included lack of knowledge about RSV and both long and short term safety concerns about the vaccine. 
+
+...
+
+MICHAEL MELGAR, CDC [01:18:05]
+
+Now here is CDC's older adult routine immunization schedule with the potential addition of a regularly scheduled COVID 19 vaccine, as was discussed at VRBPAC last month. The immunization schedule is becoming more complex, and vaccination is not the only age and risk based preventive health care that adult clinicians must provide. If an RSV vaccine is added, clinicians will likely face competing priorities at each patient appointment. Different age cutoffs may also add to the complexity. Harmonizing age recommendations with those of other older adult vaccines may improve feasibility and may increase uptake. At age 65, all adults are recommended to receive pneumococcal vaccination and there are specific influenza vaccine formulations licensed for adults 65 and older. 
+
+...
+
+MICHAEL MELGAR, CDC [01:24:54]
+
+The work group notes pros and cons to the choice of age cutoff or an age based recommendation. If a recommendation is made for adults 65 and older, the target population would be at greater risk of severe RSV disease and therefore the balance of risks and benefits of vaccination would be more favorable. The work group was concerned about the possible risk of inflammatory neuropathy, particularly in light of the low observed RSV hospitalization rates in the trials impacting that balance. 
+
+It would also align with the age based cutoff for certain influenza vaccines and pneumococcal vaccination. 
+
+On the other hand, the selection would exclude adults 60 to 64, among whom certain racial and ethnic groups are impacted by RSV at earlier ages. If a recommendation is made for adults 60 and older, there's the potential to prevent a greater total burden of RSV disease and it would increase access to persons 60 to 64 with medical risk factors for severe RSV illness. 
+
+On the other hand, persons 60 to 64 who are uninsured would have more difficulty obtaining vaccination, counteracting some of these potential gains in equity. As we've seen, clinicians may also be less willing to adopt a recommendation among adults younger than 65. And we've shown that such a recommendation would be a less efficient allocation of our collective societal resources.
+
+...
+
+MICHAEL MELGAR, CDC [01:26:16]
+
+I'll now present the work of summary interpretation regarding GSK's candidate vaccine. 
+
+For an age threshold of 65 and one of 60 years, the work group felt that the desirable consequences of a vaccine recommendation probably outweighed the undesirable consequences in most settings, however, when considering a recommendation at age 60, there were substantial minority opinions that the desirable and undesirable consequences were closely balanced, or that there was insufficient evidence to make a determination. 
+
+The majority opinion was in favor of recommending the GSK candidate vaccine for adults 65 years and older, but was not in favor of a broader recommendation for adults 60 years and older. 
+
+Saying that, there was a substantial minority opinion not to recommend this product based on currently available evidence. These work group members were concerned about the balance of risks and benefits, considering the single case of inflammatory neuropathy observed in a recipient of the investigational vaccine and the underrepresentation in the clinical trials of adults older than 80 who are at greatest risk of severe RSV illness. They felt that it's imperative to demonstrate efficacy in this age group prior to making a recommendation. Further, they felt that a post implementation safety signal for inflammatory neuropathy, even if caught early, could undermine confidence in RSV vaccines and in vaccines more generally. 
+
+Among workgroup members who did support a recommendation among adults 65 and older, there was also a minority opinion to include a recommendation for individual adults age 60 to 64 years based on shared clinical decision making intended to facilitate access to the vaccine among adults with medical conditions, placing them at high risk of severe RSV disease. 
+
+...
+
+MICHAEL MELGAR, CDC [01:28:05]
+
+Now moving on to the Pfizer candidate vaccine. 
+
+For an age threshold of 65 and one of 60 years, again, the worker felt that the desirable consequences of a vaccine recommendation probably outweighed the undesirable consequences in most settings. 
+
+However, when considering a recommendation of age 60, there were substantial minority opinions that the desirable and undesirable consequences were closely balanced, or that there was insufficient evidence to make a determination. The majority opinion was in favor of recommending the Pfizer candidate vaccine for adults 65 years and older, but was not in favor of a broader recommendation for adults 60 years and older. 
+
+However, as with the other candidate vaccine, there was a substantial minority opinion among worker members not to recommend this vaccine based on currently available evidence. Similar to the considerations for the other candidate vaccine, these work group members were concerned about the balance of risks and benefits, considering the two observed cases of inflammatory neuropathy and the underrepresentation of the very oldest adults in the clinical trials. 
+
+Among work group members who did support a recommendation among adults 65 and older, there again was a minority opinion to include a recommendation for individual adults 60 to 64 years based on shared clinical decision making intended to facilitate access to the vaccine among adults with medical conditions that place them at high risk of severe RSV disease. 
+
+...
+
+LEONARD FRIEDLAND, GSK [01:30:45]
+
+RSV results in considerable clinical and economic burden in all adults aged 60 and older, including those age 60 to 64. GSK is cost effectiveness model, which uses burden of disease estimates that align to the current body of published scientific evidence, estimates that vaccinating 60 to 64 year olds would result in roughly 260,000 fewer symptomatic RSV cases in 60 to 64 year olds, including over 100,000 fewer outpatient visits and around 7,400 fewer hospitalizations each year. The model found that GSK's RSV vaccine is cost effective across a range of price points, indicating that the vaccine would be considered a good public health value for adults 60 years of age and older. 
+
+In addition to reducing the burden of RSV, including 60 to 64 year olds in RSV, vaccine recommendations would also importantly have health equity benefits. Studies have demonstrated that certain racial and ethnic minority groups are more likely to have underlying risk factors for severe RSV outcomes, are more likely to be diagnosed with risk factors for severe RSV at younger ages, and are more likely to have undiagnosed risk factors, particularly in younger ages, before they are eligible for Medicare. Studies have also found that certain racial and ethnic minorities are more likely to have severe RSV related outcomes, including a study being presented by the CDC at the (inaudible) conference this week that demonstrates that a higher proportion of younger adults hospitalized for RSV were black, Hispanic or American Indian Alaska Native. 
+
+Excluding 60 to 64 year olds from age based routine recommendations would be detrimental to the racial and ethnic groups who develop risk factors for severe RSV at younger ages. Additionally, shared clinical decision making recommendations at any age would be detrimental to the racial and ethnic groups who have undiagnosed risk factors. Age based RSV vaccine recommendations for adults 60 years and older would ensure equitable access across all older adults.
+
+...
+
+LEONARD FRIEDLAND, GSK [01:33:05]
+
+Data on co-administration with high dose influenza and adjuvanted influenza vaccines and vaccine efficacy through two RSV seasons will become available in the second to third quarter of this year. 
+
+...
+
+MICHAEL MELGAR, CDC [01:37:55]
+
+So the, in GSK's case, the single case of Guillain-Barre syndrome, was observed in an open label trial phase three. It was randomized, but none of the arms included a placebo arm. And that's why it was not included in GRADE. The intent of this trial was to evaluate different revaccination schedules, and that's where the randomization took place. 
+
+There were a total of 1,650 adults aged 60 years and older that were enrolled. Among them, around 4% reported at least one serious adverse event. And one of those serious adverse events was a case of Guillain-Barre syndrome that occurred nine days after vaccination. It was reported as related to the investigational vaccine by the investigator. It was in a 78 year old female in Japan. The level of certainty of the diagnosis of Guillain-Barre syndrome was Brighton Collaboration level three. It led to hospitalization lasting 179 days, and the patient recovered. 
+
+So this was the one and only case of inflammatory neuropathy that occurred in GSK's safety database that spans all of their clinical trials, in which there were a total of 15,000 approximately RSV vaccine recipients.
+
+...
+
+MICHAEL MELGAR, CDC [01:39:05]
+
+In Pfizer's counts, so Pfizer's two cases of Guillain-Barre syndrome or a variant thereof, one of them was diagnosed as Miller Fisher syndrome, both of them occurred in Pfizer's pivotal phase three trial in which there was indeed a placebo arm. And you can see the numerators and denominators here. 
+
+But again, when you sum across all of Pfizer's clinical trials, there were approximately 26,000 RSV PreF vaccine recipients and a total of two cases of inflammatory enteropathy. 
+
+So if you were to-- so your summary of one in 13 to 15000 is correct for both investigational vaccines. Though, again, I would point out that one to two cases is very sparse to actually calculate a rate, which is why we did not attempt to do that.
+
+...
+
+MICHAEL MELGAR, CDC [01:40:33]
+
+We do know a little bit more about the two cases from the Pfizer phase three clinical trial. 
+
+Both occurred among patients in their 60s. One was in the United States and male one was in Japan and female. The patient in the U.S. initially suffered a non-STEMI after seven days after vaccination with the investigational vaccine. The day after, developed new onset weakness. There was a nerve conduction study that diagnosed acute mild demyelinating polyneuritis of the lower extremities. And this was diagnosed with certainty, Brighton Collaboration Level One as Guillain-Barre syndrome. 
+
+The other one was the Miller Fisher syndrome variant diagnosed retrospectively. The onset was 11 days after vaccination with the RSV vaccine and the certainty was Brighton Collaboration level four. And this is the level of detail that that was provided by the manufacturers.
+
+...
+
+KEIPP TALBOT, ACIP [01:41:34]
+
+I'm super excited about having an RSV vaccine and I'm looking forward to preventing hospitalizations in older adults and improving quality of life. 
+
+I do want to say, I would like some more data and I would like to kind of list the concerns and thoughts and needs that I would have. 
+
+One is, I am pretty sure if we prevent disease, we prevent hospitalizations. But in these trials, we saw hospitalizations for Guillain-Barré, but did not see the prevention of hospitalizations for RSV. And so we have to balance that risk benefit in the long run. 
+
+Two this vaccine will be given with COVID and flu. And we need co-administration data. We need co-administration data for all of these. 
+
+Along those lines, we're removing COVID to Part B Medicare, and that will leave RSV as Part D, So the likelihood of them getting flu and COVID in their physician's office and then later, maybe days later, going to get the RSV vaccine, or may not, is up in the air. 
+
+There is no data on VE in nursing home patients, and they have the highest morbidity and mortality from this disease, and we have no knowledge if it would even work in this population, nor do we know the side effects that would occur in this population. 
+
+Next, we don't know the VE in those over 75 years of age where the highest morbidity and mortality is behind those that are in the nursing homes. 
+
+I think I'll stop there. I have some other concerns, but I really I really want this vaccine to come to market, but I want it to come with good, solid safety data and good solid vaccine efficacy data so that when we introduce it, we have confidence in recommending it in our older adults, and that our older adults have confidence in the vaccine.
+
+...
+
+MICHAEL MELGAR, CDC [01:56:04]
+
+So regarding Guillain-Barre syndrome and inflammatory neuropathies in general. So yes, many patients who present with an illness compatible with the Guillain-Barre syndrome report having had an upper respiratory illness in the weeks preceding. We did a literature search regarding any association with RSV in particular there there's very little and in the published literature linking those two. And in part that's I think because very few adults are tested for RSV. 
+
+So there isn't-- I can't offer you a rate of Guillain-Barre syndrome or other inflammatory neuropathies that results from infection with RSV. I can say that there are case reports in patients that's that have had RSV and then present. But there's there's nothing I can offer in terms of a causative link or a rate. 
+
+...
+
+MICHAEL MELGAR, CDC [01:57:06]
+
+And then finally, so that regarding the time horizon of protection and the question of revaccination, so we-- the workgroup feels that there's insufficient evidence right now to recommend a revaccination interval or revaccination at all, which is why the policy questions are phrased from a perspective of a one time dose. 
+
+That being said, both GSK and Pfizer are conducting multi-year phase three clinical trials, and what I presented today is limited to the first RSV season following a single vaccination, and in the coming months, the timeline would be very difficult for both manufacturers to present anything before June. But in the coming months, there will be a follow up, a second RSV season's worth of follow up in both clinical trials. 
+
+So we will have some evidence regarding what the-- whether the duration of protection extends beyond a single RSV season. But in the face of uncertainty, for that reason, the policy questions were phrased as a one time dose.
+
+...
+
+CAMILLE KOTTON, ACIP [00:04:44]
+
+I just wanted to say that in thinking this over and there's so much information and it's some of it's conflicting and we wish we had more information about RSV. We wish we had more information about RSV and the potential Guillain-Barré syndrome from RSV, etc.
+
+We actually-- the reason we came down to sort of preferring the age 65 cutoff was we thought we might start with that, and then expand. But based on risk and benefit and multiple different factors. That's why we sort of came to that conclusion in the work group. 
+
+Again, this was very challenging. I really appreciate all the work that Dr. Melgar and everyone from the CDC and others did, as well as everyone in the work group. It was it was a great amount of work. And I'm-- we're truly appreciative. 
+
 ### From [ACIP presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on Pfizer's "Bivalent RSV Prefusion F Vaccine in Vaccinated Mothers and their Infants"
 
 IONA MUNJAL, PFIZER [00:05:44]
