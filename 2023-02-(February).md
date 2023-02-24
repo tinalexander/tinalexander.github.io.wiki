@@ -78,6 +78,14 @@ And you are correct. I think the anticipation is that it may need to have a prim
 
 That is also why Dr. Webby mentioned the adjuvants, which would be dose sparing, so that you could potentially adjuvant the vaccine and not require as much to to boost it up. But to get to the specifics of how long it would take, there are going to be variables that would have to be considered. And then other parts of, for example, if it was, I think in specific countries, that would be different. And so I think they would have to address that specifically.
 
+...
+
+SYLVIE BRIAND, WHO [00:09:45]
+
+And also depends on the type of platform that are used for vaccine production. And currently most of the influenza vaccines are largely egg based production. So depends also on the availability of eggs. Of course. 
+
+But from 2019 estimates, we thought that and again, depending if we use adjuvant or not and lots of variables that we could have ten percent of the global production, could be in the range of 400 to 800 million doses of vaccine for the first year.
+
 ### From a WHO [session](https://www.youtube.com/watch?v=-9i6GxRl744) on influenza vaccine composition for northern hemisphere
 
 TODD DAVIS, CDC [01:02:40]
@@ -121,14 +129,6 @@ But as viruses have again accumulated mutations in North American and Central an
 And so based on this finding, we've also generated ferret anti sera to circulating virus from the U.S., one of the first viruses detected in the U.S. in 2021 called the American wigeon in South Carolina in 2021 strain. And as you can see from the left hand side of this HI test, the cross-reactive titers are regained with ferret antisera here generated to the American wigeon, and so we see viruses now that only have as much as a two fold reduction relative to that ferret antiserum titer. 
 
 And so based on this data, we've decided to recommend the development of a new CVV antigenically like the American wigeon South Carolina 2021.
-
-...
-
-SYLVIE BRIAND, WHO [00:09:45]
-
-And also depends on the type of platform that are used for vaccine production. And currently most of the influenza vaccines are largely egg based production. So depends also on the availability of eggs. Of course. 
-
-But from 2019 estimates, we thought that and again, depending if we use adjuvant or not and lots of variables that we could have ten percent of the global production, could be in the range of 400 to 800 million doses of vaccine for the first year.
 
 ## 02/23/2023
 
