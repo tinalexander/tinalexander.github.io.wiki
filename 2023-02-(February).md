@@ -1,5 +1,51 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 02/24/2023
+
+### From a WHO [session](https://www.youtube.com/watch?v=-9i6GxRl744) on influenza vaccine composition for northern hemisphere
+
+TODD DAVIS, CDC [01:02:40]
+
+As you can see, it's sort of the beginning of December, as is expected from year to year, we typically see an increase in highly pathogenic strains detected and reported due to the circulation of those viruses and their appearance in migratory birds that are moving from northern climates to southern climates during this time period. And so we typically do see a slight increase during the colder months throughout the northern hemisphere.
+
+As Dr. Briand mentioned, one of the intriguing findings from this reporting period is now detection of high path H5 viruses into Mexico, Central America, as well as South America, and also the sporadic detections, but  increasing detections, in more than 12 different species of mammals around the world. And that includes even some of the recent detections, such as the sea lions that were detected in an outbreak in Peru. So, again, remaining quite vigilant both with veterinary health colleagues as well as public health colleagues to track the ongoing circulation and new incursions of this virus into new regions around the world. 
+
+...
+
+TODD DAVIS, CDC [01:03:53]
+
+Looking at the activity in humans, as I said, there have been nine cases reported during this reporting period. Some of these viruses belong to both the H5N1 subtype, as well as three cases of H5N6 that were reported in China in this reporting period. And of those cases where sequence data has been obtained, all of them fall into the clade 2.3.4.4.b group of viruses, which we'll talk a little bit more in detail. 
+
+But a case was recorded in Vietnam. Again, as Dr. Briand mentioned, the first case detected in South America was reported from Ecuador from a case that had illness onset in December of 2022, two cases that were asymptomatic, but also reported from Spain, from poultry workers, as well as the three cases of H5N1 from China and three from H5N6 in China. 
+
+I think the other thing I'll mention is that while the outcome of each of these cases hasn't been fully resolved through the IHR reporting system, many of these have recovered from infection. But I'll note that some of these have also been severe, critically ill individuals, and several have resulted in fatal infections as well. 
+
+...
+
+TODD DAVIS, CDC [01:05:13]
+
+Looking phylogeny of the clade 2.3.4.4.b viruses, another feature of this reporting period is again, as these viruses have expanded into new geographical regions, we've also seen some genetic clustering of these viruses, depending on where primarily migratory birds have been limited by their flyways. 
+
+And so what we've seen is that in North America, Central and South America, these viruses fall into a specific sub cluster of the clade two, three, four, four B's. As you can see from the top of the screen, the case from Ecuador, as well as the previous case reported from the United States and Colorado, fall into this group of viruses. And most of the mammalian cases detected in both the U.S., Canada, as well as Central and South America, also fall into this group. Europe also has a group of viruses that are maintained among migratory birds, as well as from poultry outbreaks in those countries. The cases from Spain are shown in the following genetic tree as well. In Asia, also in particular in China, Vietnam, Laos and a few other countries also have a variety of two, three, four, four B's that are genetically a bit different from what has been detected in other regions of the world. And finally, I've mentioned that in Africa there also remain some circulating viruses. 
+
+...
+
+TODD DAVIS, CDC [01:06:42]
+
+The previous VCM, we did recommend a strain called the H Chicken Ghana 2021 that's being developed as a CVV. And this has proven important, which I'll talk about in a minute, but primarily just to say that the CVV is-- it remains quite cross-reactive with viruses from Africa, as well as those that have been detected in Europe as well as in Asia. 
+
+But as these viruses have begun to cluster genetically based on their geographic region, we have noticed that there have been accumulation of amino acid substitutions, specifically in the protein of many of these viruses. And as you can see from this HI test, we have developed ferret antisera to several of the candidate vaccine viruses that have been developed by WHO collaborating centers and ERLs. One of those is called IDCDC-RG71A or the A Astrakhan 2020-like CVV. And this one has been used and has shown effective it cross reacting with many of the circulating strains around the world. 
+
+...
+
+TODD DAVIS, CDC [01:07:50]
+
+But as viruses have again accumulated mutations in North American and Central and South American viruses, we have noticed a subtle reduction in the cross-reactive titers of viruses with the anti sera generated to the Astrakhan CVV. And while it's not homogeneous across all of the viruses tested, we have noticed that about half of the strains tested from the United States are beginning to show a four fold reduction in heterologous titers and a few that have even dipped below eight fold relative to that very anti sera. 
+
+And so based on this finding, we've also generated ferret anti sera to circulating virus from the U.S., one of the first viruses detected in the U.S. in 2021 called the American wigeon in South Carolina in 2021 strain. And as you can see from the left hand side of this HI test, the cross-reactive titers are regained with ferret antisera here generated to the American wigeon, and so we see viruses now that only have as much as a two fold reduction relative to that ferret antiserum titer. 
+
+And so based on this data, we've decided to recommend the development of a new CVV antigenically like the American wigeon South Carolina 2021.
+
 ## 02/23/2023
 
 ### From [ACIP presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on GSK and Pfizer's RSV vaccines in older adults
