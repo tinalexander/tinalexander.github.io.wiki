@@ -2,6 +2,82 @@
 
 ## 02/23/2023
 
+### From [ACIP presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on Pfizer's "Bivalent RSV Prefusion F Vaccine in Vaccinated Mothers and their Infants"
+
+IONA MUNJAL, PFIZER [00:05:44]
+
+So we do have two published trials that we conducted. And as I showed you the clinical development plan overall, we conducted a study characterizing coadministration with influenza in nonpregnant patients and then did an actually non-inferiority study looking at Tdap coadministration in women. 
+
+So regarding influenza coadministration, it was a descriptive, not a non-inferiority study. But in the nonpregnant participants in the lower age groups, there was a trend towards lower titers to influenza overall. And so we did not recommend coadministration in the phase three study. 
+
+There is this same vaccine, the 120 microgram RSV preF vaccine is actually being studied in the older adult population, as you well know. And there is a study ongoing that is assessing non-inferiority of administration in that older adult population. 
+
+But for the maternal population, there would be no additional clinical studies and we would actually analyze that in a larger post-marketing cohort.
+
+...
+
+KATHERINE POEHLING, ACIP [00:09:07]
+
+My other question is very similar to Dr. Talbot, and the question is, in the phase three trial, have you done a subanalysis where you look at breastfeeding and non-breastfed and look at the efficacy of the vaccine? Thank you.
+
+IONA MUNJAL, PFIZER [00:09:25]
+
+Yes. So that's one of the things that we're continuing to pursue. Again, we we collected-- we collected data from the participants about whether or not they were breastfeeding, whether or not it was exclusive, and the duration of breastfeeding. So that is data that we look to analyze, but we do not have data on actual breast milk composition, or antibodies in breast milk in either of the studies.
+
+...
+
+MATTHEW DALEY, ACIP [00:10:09]
+
+I guess I was a little bit surprised that efficacy declined a fair bit by 360 days, because I would have thought that once you got through the season, you would then be-- there wouldn't be very much RSV disease happening after 180 days. So I wonder if you've looked at this as a time to event, and whether you've looked at it stratified by the time of year that a woman was vaccinated. Thank you.
+
+IONA MUNJAL, PFIZER [00:10:38]
+
+I'll just reemphasize the study period that we conducted the trial in, because this may give you a little bit of context. So this study started in June of 2020 and we conducted the analysis in October of last year. So we undertook the study during a variable RSV seasonality period. And so some of the infants were exposed during their first six months. Some of the infants were exposed after their first six months. And some of the infants were exposed at both timepoints, we think, based on background epidemiology that we are conducting for collecting from the sites at the time contemporaneously. So what we see here may or may not be predictive of what you would see in a sort of typical peaked RSV season. 
+
+I'd also reflect on the fact that we continued to collect all the hospitalization and severe swabs throughout the study. But after six months, we did not systematically collect lower respiratory tract illness. So there's a-- the consistent swabs were done for hospitalization and severe.
+
+...
+
+IONA MUNJAL, PFIZER [00:13:16]
+
+So this is the fevers for the RSV preF in the placebo group. So if you look at the 39 to 40 group, there were six fevers, one was in RSV preF and five were in placebo. If you look at the fevers over 40 degrees, there were eight reported. Three were in RSV and five were in placebo. 
+
+Regarding developmental delay, when we looked back, we did not see consistent trends. I cannot speak to whether or not we specifically looked at fever. So I'll have to get back to you on that. But we looked through all of those cases and did not see a consistent trend in any maternal reactogenicity and maternal adverse events, maternal history. 
+
+Largely those events of developmental delay are actually occurring in months or maybe even over a year, because some of the events that you may be thinking about as birth defects, would actually fall under the criteria of congenital anomalies.
+
+...
+
+IONA MUNJAL, PFIZER [00:22:42]
+
+For the infants who got RSV, were they more preterm, were they were more comorbid? And no, that doesn't appear to be the case. So we-- there are small numbers when you look at them going through. But case by case, we don't see that and we don't actually see when they do get these breakthrough infections, they're not getting worse disease, enhanced disease. They're getting disease that you would typically see in RSV infants or milder.
+
+...
+
+KATHERINE FLEMING DUTRA, CDC [00:24:43]
+
+The policy question being considered by the workgroup is should the Pfizer RSV bivalent prefusion-f vaccine be recommended for all pregnant people as a single dose given at 24 through 36 weeks gestation? This maternal vaccine is targeted prevention of RSV disease in infants and therefore, should this vaccine be licensed by FDA, this recommendation would be considered in the context of the current standard of care for prevention of RSV disease in infants at the time of an ACIP vote. 
+
+...
+
+KATHERINE FLEMING DUTRA, CDC [00:26:12]
+
+Here's the proposed tentative timeline of future ACIP presentations regarding this vaccine. 
+
+At the June 2023 ACIP meeting, we plan to present a summary of GRADE of the evidence, a cost effectiveness analysis, and the evidence to recommendations or ETR framework, and then an ACIP vote could be held in October 2023, if the product is licensed by this time.
+
+...
+
+GRACE LEE, ACIP [00:27:20]
+
+I could imagine a combined platform where we protect infants against RSV. And so just thinking through how to integrate this, if we discussed nirsevimab first and then this vaccine second, sort of when that comes through, if and when that comes through, how should we think about it from a decision making perspective and thinking about the relative benefits and risks? 
+
+And I can imagine, for example, there may be women who deliver quite early and never have an opportunity to get a vaccine-- a pregnant person who delivers early, who might not have the opportunity to get a vaccine, and that might be where it would be really useful to have a monoclonal antibody available. So just, you know, thinking through those scenarios would be really helpful, although I recognize that's a really complex. 
+
+MATTHEW DALEY, ACIP [00:28:11]
+
+Well, and related to that, just understanding biologically the implications of of maternal vaccination followed by passive immunization in the infant. I mean, I think there's biologic reasons to suspect that it's not problematic from a safety standpoint, and would probably be additive from an effectiveness standpoint. But I want to make sure I'm not making too many assumptions.
+
 ### From [ACIP presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on nirsevimab
 
 DAVID HUTTON, UM [00:18:26]
