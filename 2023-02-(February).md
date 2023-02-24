@@ -2,6 +2,98 @@
 
 ## 02/24/2023
 
+### From ACIP [presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on COVID-19 vaccines and safety
+
+SARAH MEYER, CDC [00:11:30]
+
+In terms of the vaccination program, much of the current COVID 19 vaccine program will remain unchanged after the PHE ends in May. The primary impact of the PHE ending on the vaccination program is the possibility of reduced submission of vaccine administration data from some jurisdictions. This is because the data use agreements, or DUAs, for COVID 19 vaccine administration were established with termination provisions that reference the PHE. However, state and territorial public health jurisdictions are being asked to extend this DUA through the end of 2023, and so far, the majority of jurisdictions have done so. 
+
+It is important to note that the end of the public health emergency does not equate to the end of the current national vaccine distribution program or the transition to commercialization. I think this has been one of the biggest points of confusion we have heard about, that the end of the PHE also means the end of the federal vaccine program, and that is not the case. 
+
+CDC has received many questions regarding commercializing COVID 19 vaccines. We continue to work with HHS on this process and are collecting questions to help ensure we address the needs of jurisdictions and partners as we move towards commercialization in the future. And we will share information with you all as soon as we are able to.
+
+...
+
+TOM SHIMABUKURO, CDC [00:38:39]
+
+There have been no unusual or unexpected reporting patterns observed and no evidence of a safety concern detected for a seismic stroke, with either bivalent boosters and VAERS, FDA monitoring, and CMS data, and VA monitoring in the VA system, have not detected any safety signals using the historical comparator designs. And surveillance conducted by international regulatory and public health partners has not detected a safety concern for ischemic stroke following bivalent booster vaccination. 
+
+There's been no evidence of a safety signal for ischemic stroke in Pfizer's global monitoring. And no safety signals were detected for a skimming stroke for the primary series or monovalent boosters for Pfizer or Moderna vaccines in U.S. and global monitoring. Although these surveillance activities did not include analysis to evaluate the effect of simultaneous flu vaccination. 
+
+...
+
+VERONICA MCNALLY, ACIP [00:49:31]
+
+At what point would this statistical signal be more widely publicized for clinicians to consider? So, for example, at what point would this issue maybe become something that would be noted, for example, in clinical guidance?
+
+TOM SHIMABUKURO, CDC [00:49:54]
+
+Well, we have we have made this information available through through a posting on the web, on the CDC website and presented this at the VRBPAC meeting and are presenting this today. And presumably this will be published soon. 
+
+I just want to be clear that the data that I've presented today are not sufficient to conclude that there is a safety problem with the Pfizer bivalent booster and ischemic stroke in the 65 year old age group, or a safety problem with the Pfizer bivalent booster and co-administration with with other high dose or adjuvanted influenza vaccines. We have a statistical signal and we are working through our signal assessment process. 
+
+other reasons besides vaccination which could be contributing to these findings, such as confounding, unmeasured confounding, potentially later arriving data. So we continue to monitor, we continue to do the work. But this-- the data that I presented are not sufficient to conclude that there is a safety problem here with stroke. 
+
+And I think that Dr. Forshee's presentation later on on this going to is going to further elaborate on that. And FDA also has a planned epidemiologic study to look at this and the recommendations for bivalent booster vaccination and flu vaccination vaccination have not changed. Everyone who's eligible for a booster should get a booster and everyone eligible for a flu vaccine should get a flu vaccine.
+
+...
+
+EVELYN TWENTYMAN, CDC [01:40:55]
+
+We observed a high incidence of stroke following both COVID 19 and influenza diagnosis in the PCORnet data over the late Omicron period of 2022. You'll see that the y axis ranges from 0 to 10,000 strokes per million. In the negative three days prior to COVID diagnosis to 28 days post diagnosis, we observe an incidence of approximately 8,800 incident strokes per million over these days. Although we do not have a current estimate of incident stroke in the United States, we are able, using this health care data to calculate average incidence of stroke in this population in this dataset over 32 days. And note that this comparison is visually striking. 
+
+I will note, however, that groups presented are of the same age category and adjusted time at risk. Crude incidence within these groups is not otherwise adjusted. Next slide, please. 
+
+This is the same slide you just saw presented. But now, with lines demonstrating the proportion of incidence of stroke within three days preceding or seven days following diagnosis of COVID 19 or influenza. Again, stroke appears to be an early complication of disease. Next slide, please. 
+
+As I move as we move to this slide, I want to alert you first to the change in the magnitude of the y axis. It's no longer 0 to 10,000 strokes per million. It's now 0 to 1,800 strokes per million. Average stroke incidence among adults aged 65 years and older and the overall Health Verity population over 32 days, sorry, 28 days is slightly less than 1,400 strokes per million over this time period. In contrast, you'll see that we observe a very low incidence of stroke in the recently vaccinated population. 
+
+It's important to underscore, again, though, that these are observations of crude incidence in these groups, which are within the same broad age category of 65 years and older and which are adjusted for time at risk but are not adjusted for any other potential confounders such as underlying medical conditions or older age groups. We are not presenting attributable risk. We are not assessing causality in any way. Nevertheless, these are helpful observations. 
+
+...
+
+EVELYN TWENTYMAN, CDC [01:35:53]
+
+We know that those who develop stroke are more likely to be of older age, have more severe COVID 19 disease, and more likely to have hypertension, diabetes and coronary artery disease than those who do not develop stroke. In terms of who may be at lower risk, we have observed that COVID 19 vaccination is associated with a reduced risk of ischemic stroke after COVID 19, including for those ages 65 years and older. Next slide, please. 
+
+Now let's turn to what we know about flu for a moment. An association between recent respiratory infection and increased stroke risk has been observed. And as is the case in COVID 19, disease, stroke appears to be an early complication. While two small randomized studies did not note a significant effect of influenza vaccination on stroke risk, decreased risk of stroke with influenza vaccination has been reported in several observational studies. Additionally, a benefit of influenza vaccination has been noted in some studies examining major cardiovascular outcomes, some including stroke, within composite outcomes.
+
+We do hope to learn more about both COVID 19 and influenza, their relationship to stroke and to better understand potential protective effects of vaccination. Given the limitations reflected here and in our collective effort to interpret the safety signal discussed today, we were particularly interested in these outcomes within the population of people ages 65 years and older. Next slide, please. 
+
+We at CDC were able to initiate pursuit of these questions through two large health care data sources, which I will briefly describe here. The National Patient Centered Clinical Research Network, better known as PCORnet, is comprised of electronic health record data from ambulatory emergency department and inpatient settings. It covers all patients, in other words, with and without insurance, in participating health systems, or about 10% of the U.S. population, including those aged 65 years and above. There is almost no lag in this data because it comes directly from participating the PCORnet sites following structured inquiries and does not have external dependencies such as processing of claims. We used this data to rapidly assess incidence of stroke across this diverse population among those with recent COVID 19 or influenza and incidence overall in this population health. 
+
+Verity, on the right here, is a massive health care data source, including medical claims from closed payer systems related to ambulatory emergency and inpatient settings. The data is linked to vaccination data from the federal retail pharmacy program using Health Verity's privacy preserving record linkage technology. It covers patients insured through Medicare Advantage, or about 25% of the U.S. population aged 65 years and above. There is an approximate three month lag in data when using closed claims. We use this data to assess incidence of stroke across the U.S.-- sorry across the insured US population with recent COVID 19 or influenza vaccination and incidence overall in this population. 
+
+...
+
+EVELYN TWENTYMAN, CDC [01:39:15]
+
+Methods used in each of these datasets were designed to capture incident strokes. Patients with a history of stroke were intentionally excluded to attempt avoiding overestimation of incidents. As a result, we may have under captured strokes as history of stroke and TIA is associated with risk of stroke. ICD 10 codes were generally chosen to align with the definitions of stroke used in Vaccine Safety Datalink. 
+
+...
+
+EVELYN TWENTYMAN, CDC [01:40:55]
+
+We observed a high incidence of stroke following both COVID 19 and influenza diagnosis in the PCORnet data over the late Omicron period of 2022. You'll see that the y axis ranges from 0 to 10,000 strokes per million. In the negative three days prior to COVID diagnosis to 28 days post diagnosis, we observe an incidence of approximately 8,800 incident strokes per million over these days. Although we do not have a current estimate of incident stroke in the United States, we are able, using this health care data to calculate average incidence of stroke in this population in this dataset over 32 days. And note that this comparison is visually striking. 
+
+I will note, however, that groups presented are of the same age category and adjusted time at risk. Crude incidence within these groups is not otherwise adjusted. Next slide, please. 
+
+This is the same slide you just saw presented. But now, with lines demonstrating the proportion of incidence of stroke within three days preceding or seven days following diagnosis of COVID 19 or influenza. Again, stroke appears to be an early complication of disease. Next slide, please. 
+
+As I move as we move to this slide, I want to alert you first to the change in the magnitude of the y axis. It's no longer 0 to 10,000 strokes per million. It's now 0 to 1,800 strokes per million. Average stroke incidence among adults aged 65 years and older and the overall Health Verity population over 32 days, sorry, 28 days is slightly less than 1,400 strokes per million over this time period. In contrast, you'll see that we observe a very low incidence of stroke in the recently vaccinated population. 
+
+It's important to underscore, again, though, that these are observations of crude incidence in these groups, which are within the same broad age category of 65 years and older and which are adjusted for time at risk but are not adjusted for any other potential confounders such as underlying medical conditions or older age groups. We are not presenting attributable risk. We are not assessing causality in any way. Nevertheless, these are helpful observations. 
+
+...
+
+EVELYN TWENTYMAN, CDC [01:44:13]
+
+While the data pertaining to vaccine safety is reassuring, in contrast, the data pertaining to COVID 19 disease and influenza was not so reassuring. Based on the review of health care data demonstrating high incidence of stroke with COVID 19 or influenza, the priorities identified here include increasing awareness of the risk of stroke with COVID 19 disease and influenza, and continuing to encourage uptake of the bivalent COVID 19 boosters.
+
+Next slide, please. 
+
+In summary, the COVID 19 ACIP work group remains confident in current COVID 19 vaccine recommendations and does not recommend any changes to current recommendations, including those regarding co-administration of vaccines. CDC and partners anticipate the opportunity to review and consider upcoming analyses prior to the 2023 2024 flu season. 
+
 ### From WHO press conference, in [two](https://www.youtube.com/watch?v=xw2CImxYacE) [parts](https://www.youtube.com/watch?v=itEdjJSO3eU), on influenza 
 
 RICHARD WEBBY, WHO [00:16:58]
