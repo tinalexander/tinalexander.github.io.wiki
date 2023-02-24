@@ -2,6 +2,226 @@
 
 ## 02/23/2023
 
+### From [ACIP presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on nirsevimab
+
+DAVID HUTTON, UM [00:18:26]
+
+Recall that the base case and cost ratio was about $100,000 per quality adjusted life year gained. 
+
+The light blue portion of the bar represents how the incremental cost benefit ratio would change if the parameter was lower, and the dark blue portion of the bar represents how the incremental cost effectiveness ratio would change if the parameter was higher. 
+
+As you look at the top bar, you can see how nirsevimab's cost can change the results. If thenirsevimab costs were lower at $50 per dose, providing nirsevimab would be cost saving. However, if nirsevimab's costs were higher at $600 per dose, then the incremental cost effectiveness ratio increases to $315,613 per quality adjusted life year gained. 
+
+...
+
+DAVID HUTTON, UM [00:25:53]
+
+In summary, the cost effectiveness of nirsevimab depends on many factors, particularly the cost per dose that could cause the incremental cost effectiveness ratio to vary between being cost saving to over $300,000 for quality adjusted life years gained. Nirsevimab efficacy, particularly against upper respiratory tract infections, could cause the incremental cost effective ratio to vary between roughly 75 to $150,000 per quality adjusted life years gained. 
+
+And then finally, variations in the quality of life with RSV for both children and caregivers could cause the incremental cost effectiveness ratio to vary between 40,000 and $125,000 per quality adjusted life year gained. So under certain conditions nirsevimab may be cost effective, but under other conditions it might look less less favorable. 
+
+...
+
+JEFFERSON JONES, CDC [00:30:53]
+
+Our understanding, while nothing is final, is that it'll be an identical price for the lower dose and higher dose.
+
+...
+
+ISMAEL ORTEGA-SANCHEZ, CDC [00:43:58]
+
+The first take away from these two slides would be that both more or less agree that nirsevimab will be costly, but it will also prevent LRTI hospitalizations and save QALYs among infants and caregivers. 
+
+...
+
+ISMAEL ORTEGA-SANCHEZ, CDC [00:53:18]
+
+In general, we can say that nirsevimab will significantly reduce the RSV disease burden in infants. Data from the clinical trials support the impact estimated on disease reduction. However, the economic value of using nirsevimab could be costly or cost effective, and reasonable price and ratio of protection, combined with careful design of seasonal interventions, will determine the cost effectiveness value of routine prophylaxis among infants less than seven months of age entering the first RSV season and those born during the RSV season. 
+
+...
+
+JEFFERSON JONES, CDC [00:55:50]
+
+If the first infection was postponed until a child was later, it is presumed that their risk for severe disease or hospitalization would be considerably lower. 
+
+The second is that the manufacturer has told us verbally, but we haven't been able to review the data, that for their randomized controlled trial data for breakthrough infections or those that received nirsevimab but were still infected, had similar level of antibodies against non-preF proteins as those who were infected that were received placebo. And they've interpreted that as there is still a robust response to the virus that could provide similar protection. And again, we have to review that data, but that is what we've been told.
+
+...
+
+KEIPP TALBOT, ACIP [00:56:47]
+
+Just so I'm clear, you said it's presumed that it would be less severe, but we don't have data to support that?
+
+JEFFERSON JONES, CDC [00:56:53]
+
+So in the context of when we look at risk of severe disease by age, it's considerably less. And I'll review that data in the next one or two presentations, the risk of RSV hospitalization by age. Now, that is in the context of people being exposed over time. But I think not everyone is infected. By the second year of life, nearly everyone is infected. The first year of life ranges around two thirds or so.
+
+...
+
+JEFFERSON JONES, CDC [01:11:41]
+
+In a survey conducted by the University of Iowa of 523 people who are actively pregnant or pregnant within the last 12 months, as shown in the red color, about one third of respondents thought their baby definitely or probably would get an RSV infection within one year after being born. And 70% of respondents, represented in blue, said they definitely or probably would get an RSV antibody injection for their baby, if safe and effective, licensed by FDA, and recommended by CDC. 
+
+63% of respondents said they were more worried, shown in light blue, or equally worried, shown in dark blue, about their baby experiencing side effects from an RSV antibody injection versus symptoms if sick with RSV. 38% of respondents believe that their baby would have no symptoms or mild symptoms if they got sick with RSV, and 24% expressed uncertainty about the disease severity or treatability if their baby got sick with RSV. 
+
+Despite being unsure perceiving RSV risk to be low, respondents were worried their baby would need to be hospitalised if they got sick with RSV, with the mean response, four out of five, with five being most worried. 
+
+...
+
+
+JEFFERSON JONES, CDC [01:15:24]
+Nirsevimab would be the first passive immunization product to be independently included in the CDC immunization schedule. Certain immune globulin products are already included, but are in conjunction with vaccines, for example, hepatitis B immune globulin and the hepatitis B vaccination. 
+
+One reason for this is that the proposed indication is for all infants and widespread use of nirsevimab would result in population level impact. It is unknown at this time if nirsevimab will be included in the Vaccines for Children program. 
+
+FDA has indicated they will likely classify nirsevimab as a drug. 
+
+Some related work group considerations include that certain types of health care workers, particularly medical assistance, can administer vaccines, but might not be able to administer a monoclonal antibody under current rules, which may require modification to enable administration of nirsevimab. 
+
+Adverse events would be reported to the FDA Adverse Event Reporting system rather than the Vaccine Adverse Event ReportingSsystem or VAERS. Many providers are more familiar with VAERS and the methodologies to analyze these systems differ. 
+
+Billing and administration codes for nirsevimab have not been finalized and differ for vaccines versus drugs. 
+
+Some state immunization information systems might not be able to include products that are considered drugs and not vaccines. 
+
+The workgroup felt that year nirsevimab is probably feasible to implement. However, some members said this was dependent on inclusion in the VFC and others said they didn't know or had concerns until more information on VFC was available. 
+
+...
+
+JEFFERSON JONES, CDC [01:17:50]
+
+The work group is concerned about the potential cost of nirsevimab and two polls were taken. At a cost of $300 per infant, the work group felt probably yes, with the minority stating yes, that use of nirsevimab would be a reasonable and efficient allocation of resources. At a cost of $500 per infant, approximately half of workgroup members said probably yes, while the remainder said no, probably no, or don't know, if use of nirsevimab would be a reasonable and efficient allocation of resources. 
+
+...
+
+JEFFERSON JONES, CDC [01:17:16]
+
+The next domain is resource use. Our primary source of data was the cost effectiveness analyses that were previously presented. 
+
+There's a brief summary in the base case, with nirsevimab, for the CDC model at a cost of $300 per infant, the incremental cost effectiveness ratio was just over $100,000 per quality adjusted life year. And at $500 per infant, it was a little under $245,000 per quality adjusted life year. And you can refer to the full presentation for details. 
+
+The work group is concerned about the potential cost of nirsevimab and two polls were taken. At a cost of $300 per infant, the work group felt probably yes, with the minority stating yes, that use of nirsevimab would be a reasonable and efficient allocation of resources. At a cost of $500 per infant, approximately half of workgroup members said probably yes, while the remainder said no, probably no, or don't know, if use of nirsevimab would be a reasonable and efficient allocation of resources. 
+
+...
+
+JEFFERSON JONES, CDC [01:31:52]
+
+In summary, the work group recommends nirsevimab for all infants born during October to March at birth and, for all infants born during April to September, who are less than eight months of age when entering their first RSV season. 
+
+However, many members expressed concerns about feasibility and equity, particularly because inclusion in VFC is unknown. Some workgroup members expressed concern that, at higher prices, nirsevimab may not be reasonable and efficient allocation of resources. The work group would like more time to consider which infants and children would be sufficiently high risk to warrant nirsevimab in their second RSV season. There are limited efficacy and safety data available at this time, in this population, and there are little data to measure the risk of severe disease in the second RSV season by chronic disease, by chronic condition. 
+
+At this time, the work group recommends nirsevimab for those who are eligible for palivizumab in their second RSV season per AAP guidance. And because nirsevimab is assumed to cost less than palivizumab, and be of non-inferior efficacy, this was assumed to be cost effective. The workgroup will continue to evaluate other conditions. 
+
+So if licensed by FDA, the two questions we will ask ACIP to vote on are: One, should one dose of nirsevimab be recommended for all infants born during October to March at birth? And for all infants born during April through September, less than eight months of age entering their first RSV season? And two, should one dose of nirsevimab be recommended for children less than 20 months of age entering their second RSV season who are eligible for palivizumab in their second RSV season? The second question may have other conditions added. 
+
+...
+
+JEFFERSON JONES, CDC [01:35:41]
+
+Only one dose of nirsevimab is recommended per season, even if given early in the season. So if the nirsevimab dose is given too early before the season, for example, May or June, during the peak of the RSV season, the infant could be beyond 150 days after the dose and have waning protection. Thus, nirsevimab administration should be timed to maximize protection during the RSV season, when infants are most at risk of exposure to RSV. 
+
+For infants born during October to March, just before the start of most RSV seasons and during the months with the highest RSV activity, the optimal timing of nirsevimab dosing is at birth. For infants born during April to September, in months typically with low RSV circulation, the ideal timing of nirsevimab dosing is just before or near the start of the RSV season. Typically this is mid-October to early December.
+
+...
+
+JEFFERSON JONES, CDC [01:45:02]
+
+So first on bundle payments, so CDC's in discussion with multiple agencies. And as highlighted, there are many challenges. And we feel it's really important that we address them, so that if nirsevimab is licensed, we have as smooth as possible a process going into the upcoming RSV season. 
+
+We've heard that bundle payments are updated. So while they may not have initial reimbursement, if nirsevimab is recommended and widely used, that those bundle payments would be updated to reflect the increased costs from its use. 
+
+...
+
+SARAH MEYER, CDC [01:46:31]
+
+But as Dr. Jones pointed out, there are a lot of complexities with this being characterized as a therapeutic and not vaccine. Many of them he highlighted in his talk. This is another example of where there just-- there are a few additional things to kind of work through. But those discussions are happening. 
+
+As Dr. Jones also mentioned, we are working closely with other federal agencies, including CMS, to explore all options to make sure that we can achieve equitable access of this product, if it should be approved and recommended. And I think we don't have an update at today's meeting about that. But as those discussions occur and as there are further updates, those will be shared with the workshop and the committee as soon as possible.
+
+...
+ 
+JEFFERSON JONES, CDC [01:48:13]
+
+So the FDA Adverse Reporting System, FAERS, does differ from VAERS. And I believe you're all quite familiar and many providers are with the VAERS system, which CDC is very familiar with. The FAERS system, I'm hoping we will be able to present more information on it at a future meeting. 
+
+Our CDER colleagues, rather than CBER, have been informing us about that system. It's my understanding if an adverse event for nirsevimab should be reported to VAERS, it would be forwarded on to FAERS and the-- how that system is analyzed and how ACIP members can be made aware of interim analyses, we hope to discuss that at a future meeting.
+
+...
+
+VERONICA MCNALLY, ACIP [01:50:19]
+
+So my second question is, for the benefit of parents, how is the CDC and the work group convinced that there is no negative impact to a child's health in receiving this monoclonal antibody at the same time as other vaccines?
+
+JEFFERSON JONES, CDC [01:50:42]
+
+So we have discussed coadministration at the work group. The industry has sponsored a white paper that they published. The general consensus of the work group was that there is a lack of data on this, but the theoretical risk of adding a passive immunization to regular childhood vaccines poses a low risk. 
+
+...
+
+TOM SHIMABUKURO, CDC [01:59:00]
+
+Nirsevimab is regulated by CDER. So this is a CDER product and the safety monitoring system is the FDA Adverse Event Reporting System or FAERS. There are processes in place for the two systems VAERS and FAERS to redirect reports that are that are sent to essentially-- missent to the wrong system. So if we do get reports into VAERS, we'll have a process to identify those and to redirect those to FAERS, similar to how FAERS redirects vaccines reports to VAERS. And I think a lot of a lot of the monitoring issues there may be related to coordinating with FDA to make sure that we're aware of safety findings. 
+
+We do plan to monitor nirsevimab in the Vaccine Safety Datalink. In fact, we're in the process of planning to do that right now. So CDC will be monitoring the safety of nirsevimab, and that will be similar to how we do monitoring for routine vaccines or other vaccines. And we are able to capture co-administration of other vaccines in the Vaccine Safety Datalink. It's challenging to monitor safety when you have multiple vaccines or multiple products being administered, but we will have the data to look at co-administration.
+
+We also have another program at CDC called the Clinical Immunization Safety Assessment Project, which which will be able to do clinical case consultations for U.S. health care providers of complex adverse events associated with the product or when the product is given with other vaccines. So we'll still be-- that resource will still be available. 
+
+And we are also in the process of developing the next generation V Safe. So there would be other CDC systems which we could use to monitor the safety of this product. So I just just wanted to make those points. 
+
+...
+
+JOSE ROMERO, CDC [02:01:55]
+
+We have experience with VAERS. We know how quickly you identify signals and move on them. Will we be able to get that data? Will the members of the ACIP get that data to vote, to see quickly, without lag?
+
+TOM SHIMABUKURO, CDC [02:02:12]
+
+Dr. Romero, I think we would have to have continued discussions with our CDER colleagues on the FAERS system. I'm aware of the FAERS system, but I'm not-- I don't know the details and the intricacies like I know for VAERS. But certainly having those conversations and ensuring that safety data could be made available to CDC on a timely basis is something that would be important to us. And I understand to ACIP as well.
+
+...
+
+REBECCA COYLE, AIRA [02:03:09]
+
+I just want to say that we know that there's going to be challenges with implementing this using the routine systems. Not only will it be challenging from a clinical decision perspective, recognizing that your forecasting has to account for seasonality and locality as well as other considerations, but there are also even more significant issues in the background as to how the data would be sent to the IIS. 
+
+So not to overcomplicate things, but there are uniform code sets that every electronic health record system, every IIS uses. And because this is not considered a vaccine from a code set perspective, it will be cumbersome and costly to modify the systems using the existing pathways that we have now. So that's cumbersome and costly for IIS and every EHR that's out there. 
+
+So I also just want to recognize that we know our CDC and FDA colleagues out there are very aware of the issues, as are many of the other partners out there. And so I know that that folks are really trying to work through some of these challenges. But in terms of operationalizing sort of that send and receive feature that we're so familiar with for all the other vaccines, this would not probably take effect when this product goes live.
+
+...
+
+CAMILLE KOTTON, ACIP [02:05:06]
+
+I think we've learned a lot from the experience with Evusheld, and I would ask for standardization as far as the ACIP and what we consider, and if we're going to consider passive immunization, that we do it standardly rather than case based. It's not clear to me why we're reviewing this, but we didn't review Evusheld. 
+
+And then I think we've learned a lot from the Evusheld experience. That information is not logged into immunization databases. It's actually quite cumbersome, as we've heard. And so maybe we can look at some lessons learned from that experience, and think about how to implement this.
+
+...
+
+SARAH LONG, ACIP [02:06:03]
+
+I'm surprised that none of the ACIP members have questioned cost and resource utilization. 
+
+So when we asked the manufacturer how they would price this, when they presented the 500, we had assumed a lower cost and modeled the 300. I think the answer was, verbatim, by value afforded, which would allow a broad range of how you might price a drug. This would be for the first cohort, this would be a billion dollars cost of the immunization alone, and not even considering administration fee. And we learned just yesterday that the VFC budget is 4 million or 5 million? 5 million-- billion, not million, so a little decimal for decimals. So it is extraordinary. And how states dish out their money is very different. 
+
+So the possibility is that other very important things could be dropped or lost or because it could not be afforded. So I think that it would be hard for the committee, the work group committee, to say that there is a recommendation regardless of cost. There was a sense that that at the cost of 200 to 300 dollars, this would be a go. And there was considerable trepidation for anything more than that. 
+
+So and the second thing is we felt that there really had to be a decision about VFC and how this was going to be provided for us to make as an ACIP any recommendation for the use of this product. At the time we make the recommendation, we must know that.
+
+...
+
+PABLO SANCHEZ, ACIP [02:08:32]
+
+It's not a vaccine. We cannot say that it's a vaccine, in the era of vaccine hesitancy. I am afraid that some parents will refuse this medication, in the name, because they don't want to receive a vaccine. And we can do all the education about the vaccine, but it is not a vaccine. And I've been in that situation in the NICU where parents have refused vaccines, but they have accepted palivizumab. So it is not-- we need the message needs to be clear and accurate. 
+
+But I really want to thank ACIP for taking this on, because any of us who've had to deal with palivizumab and the issues surrounding politics has become horrendous, not just at the AAP level, not at the industry level, but also even at the local level, where one hospital and one NICU has one recommendation and the next across town has another recommendation. So I really am very happy and really pleased because I think that this is groundbreaking, if it works, and if it gets approved, and we fully have it. It is a disease that we want to definitely be able to prevent. 
+
+...
+
+KATHERINE POEHLING, ACIP [02:12:38]
+
+I did like keeping it very similar to what we have been doing for years. And I do see the possibility of improved equity with giving a single dose rather than monthly doses. My concern is insurance. Insurance can take a year before they pay for anything, and we are seeing that, I believe Dr. Loehr pointed out PCV 15 is not paid by several insurances, and this is commonly exceeded, and this continues to be a problem with the birth hospitalization, because I think it would be a year. That would decrease equity. And so my concern is that lag time as well. 
+
 ### From [ACIP presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on polio vaccines
 
 SARAH KIDD, CDC [00:07:07]
