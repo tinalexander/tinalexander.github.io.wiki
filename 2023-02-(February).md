@@ -292,7 +292,7 @@ TOM SHIMABUKURO, CDC [00:38:39]
 
 There have been no unusual or unexpected reporting patterns observed and no evidence of a safety concern detected for ischemic stroke, with either bivalent boosters and VAERS, FDA monitoring, and CMS data, and VA monitoring in the VA system, have not detected any safety signals using the historical comparator designs. And surveillance conducted by international regulatory and public health partners has not detected a safety concern for ischemic stroke following bivalent booster vaccination. 
 
-There's been no evidence of a safety signal for ischemic stroke in Pfizer's global monitoring. And no safety signals were detected for a skimming stroke for the primary series or monovalent boosters for Pfizer or Moderna vaccines in U.S. and global monitoring. Although these surveillance activities did not include analysis to evaluate the effect of simultaneous flu vaccination. 
+There's been no evidence of a safety signal for ischemic stroke in Pfizer's global monitoring. And no safety signals were detected for a ischemic stroke for the primary series or monovalent boosters for Pfizer or Moderna vaccines in U.S. and global monitoring. Although these surveillance activities did not include analysis to evaluate the effect of simultaneous flu vaccination. 
 
 ...
 
