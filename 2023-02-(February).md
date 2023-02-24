@@ -2,6 +2,134 @@
 
 ## 02/24/2023
 
+### From ACIP [presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on COVID-19 vaccine data and harmonization
+
+CHRIS TAYLOR, CDC [00:12:03]
+
+This figure shows the proportion of hospitalizations where COVID 19 is a likely reason for admission by age group and period of COVID variant predominance, for June 2020 through November 2022. Reason for admission is determined by trained COVID NET surveillance officers using an established algorithm. As a reminder, all COVID NET hospitalizations have a lab confirmed positive SARS-CoV-2 test during hospitalization or within 14 days before hospital admission. 
+
+Hospitalizations where the admission is noted as likely due to trauma, obstetrics or labor and delivery, psychiatric admissions requiring acute medical care, or inpatient surgery or procedures are categorized as such. Hospitalizations where the chief complete includes fever, respiratory illness, COVID like illness, or suspicion for COVID 19 are classified as having COVID 19 as a likely reason for admission. Hospitalizations, where the medical chart specifically indicates that COVID 19 was an incidental finding, or that the admission was likely not COVID related, were also categorized as such. For hospitalizations where another reason for admission is specified in free text, COVID NET clinicians examine the specified reasons and further classify. 
+
+The chart displays the proportion of COVID 19 associated hospitalizations, with COVID 19 as a likely reason for admission, among three pediatric and three adult age groups, as well as overall by periods of variant predominance. As indicated by the set of columns second from the left, about 80 to 90% of COVID 19 associated hospitalizations among children ages less than four years had COVID 19 as a likely reason for admission across all variant periods. 
+
+Older children, ages 5 to 11 years, range be between 70 to 95%. Adolescents, ages 12 to 7 years, had the lowest proportion of hospitalizations with COVID 19 as a likely reason for admission, between 50 and 60% for the Omicron predominant periods beginning in December 2021. Among this group, many admissions are psychiatric admissions requiring acute medical care, with more than 25 or 35% of hospitalizations in some months. 
+
+Adults ages 18 to 49 had a similarly low proportion of hospitalizations with COVID as a likely reason for admission. Between 50 and 70% during the Omicron period. Among this group, many admissions are due to labor and delivery, with more than 25 or 30% of hospitalizations attributed to that in some months. 
+
+Among adults ages 50 years and older, in the two rightmost set of columns, between 80 and 94% of hospitalizations have COVID as a likely reason for admission across all variant periods examined. Next slide.
+
+...
+
+CHRIS TAYLOR, CDC [00:21:46]
+
+So these data from this slide are posted publicly. The figure that I showed, again, for adults is age adjusted. I included that one because that one has the data on the bivalent booster dose. 
+
+We have a quality standard for the COVID-NET data where a certain proportion of the underlying COVID-NET catchment population has to reach a level of vaccination in order for our rates to be considered stable. In our most recent data that we have analyzed, the pediatric groups have not yet reached that standard for us to be able to include them. We were hoping-- we hope with the data that we just received a few days ago, that we'll be able to start displaying those data. 
+
+So the data that are posted, we have sort of the the pre updated booster dose categories of unvaccinated as well as vaccinated plus or minus a booster dose. But we aren't-- we have not yet been able to display the data showing the rates among those that have received the updated bivalent booster dose.
+
+...
+
+AMADEA BRITTON, CDC [00:42:46]
+
+This includes periods of both BA.5 related sub lineage predominance and of XBB and XBB.1.5 related sub lineage predominance because previously published work from this platform demonstrated that VE against symptomatic disease for these two groups was similar, we have combined these time periods.
+
+And here are the results for relativity for children and adolescents aged 5 to 17. On the left I show age group and vaccine dosage pattern, including the reference group which received two or three monovalent doses and no bivalent dose. And then those who are two weeks to one month, 2 to 3 months, and for 12 to 17 year olds, 4 to 5 months since a bivalent booster dose. 
+
+What we see is that relative VE in the month after vaccination is 65% for 5 to 11 year olds, and 68% for 12 to 17 year olds, with an early indication of slight waning as was observed with the monovalent vaccine. 
+
+Please note that a Pfizer BioNTech bivalent booster was first authorized for adolescents 12 and older on September 1st and for children 5 to 11 on October 12th of 2022. Moderna was authorized for children and adolescents 6 to 17 on October 12th as well. This means that there is less follow up time for children aged 5 to 11 years, and we were therefore not able to estimate VE 4 to 5 months after the bivalent dose in the 5 to 11 year old age group.
+
+This slide shows the same analysis. But for adult age groups with individuals that received a bivalent booster compared to individuals that only received 2 to 4 doses of monovalent vaccine. We observed similar waning patterns across age groups. 
+
+In the red box, I have highlighted the estimates among adults 65 and older, which appear slightly lower than in younger individuals. The pattern of waning against symptomatic infection is very similar to what was observed after monovalent booster doses, with VE against symptomatic infection decreasing to minimal protection by around 5 to 6 months. 
+
+...
+
+AMADEA BRITTON, CDC [00:46:41]
+
+Now, on this slide, we show relative VE of the bivalent booster against ED UC visits and hospitalizations. The reference groups here are the individuals from the prior slide who received only monovalent doses with their last dose at least two months ago. Note again that most individuals in this group are almost a full year from their last dose. In the top red box are the ED UC estimates. Among these individuals, a bivalent booster offered an additional 50% protection against ED UC visits in the first 7 to 59 days after boosting, which declined to 36% after 60 days, with the median time since dose 76 days. 
+
+Relative VE against hospitalization shown in the lower red box was similar at 52% and 31% at 7 to 59 and 60 to 119 days respectively. Please note that although the relative trends are similar for both outcomes, residual protection prior to the booster was higher against hospitalization than for ED UC visits, and so likely total protection against hospitalization is also higher. There may also be some hospitalizations captured by the VISION platform that represent less severe COVID 19 disease, comparable to that of an ED or UC visit. 
+
+...
+
+AMADEA BRITTON, CDC [00:48:56]
+
+And here we have the updated IVY results among adults age 65 and older. On the left hand side of this slide is the dosage pattern studied. We'll start first with the upper section of the slide, which shows absolute VE against hospitalization for adults 65 and older, comparing people with at least two monovalent doses, but no bivalent dose, to unvaccinated people. This result is displayed in the upper red box and shows VE of 17% with a confidence interval crossing the null consistent with limited to no residual protection. 
+
+The second estimate displayed in the lower red box is relative VE of a bivalent booster, comparing individuals that received a bivalent booster with individuals with at least two monovalent doses but no booster. The additional protection offered by a bivalent booster is 52%. Note that the median time since last dose is almost a year, at 352 days. 
+
+...
+
+AMADEA BRITTON, CDC [00:49:53]
+
+Lastly, I'm now displaying absolute bivalent VE at the bottom of the slide. This is comparing individuals that received a bivalent booster to unvaccinated individuals, i.e. people that never received even monovalent vaccine. This estimate is almost identical to the relative VE of the bivalent booster from the line above, which is consistent with the finding that the monovalent vaccine is providing limited to no protection after one year. 
+
+...
+
+AMADEA BRITTON, CDC [00:52:58]
+
+In summary, current data from CDC vaccine effectiveness platforms demonstrates that bivalent booster doses provide added protection compared to earlier monovalent doses against symptomatic infection in children and adolescents aged 5 to 17 years and in adults 18 years and older, though there may be early evidence of waning, consistent with patterns previously observed for monovalent vaccines against symptomatic diseases.
+
+Updates to VE of bivalent booster doses against ED UC visits and hospitalization in adults confirm that the bivalent vaccines are providing protection against ED UC visits and hospitalization compared to people who received two, three or four doses of the monovalent vaccine and no bivalent dose. 
+
+For most people who received monovalent doses and are eligible for a bivalent booster, more than a year has elapsed since their last monovalent dose and they may have limited remaining protection. All eligible people should stay up to date on COVID 19 vaccinations, including receiving a primary series and a bivalent dose if eligible. 
+
+...
+
+SARA OLIVER, CDC [01:11:04]
+
+This slide shows representations for the number of mRNA COVID 19 vaccine products currently between monovalent and bivalent, as well as different doses and formulations by age. Next slide. 
+
+While the final number of products will ultimately depend on what is authorized, these are what is possible with transitioning from primary series to bivalent. We could be down to five total products, and importantly, it would eliminate lookalike vials for Pfizer and Moderna. Next slide. 
+
+So overall, a transition to a bivalent primary series could improve storage space. Providers have limited storage space, and as we move to the use of a VFC program in the future, it's worth noting that VFC stock is required to be duplicate and separate. 
+
+It could also reduce errors again by eliminating lookalike vials, as well as currently, one of the most common administration errors reported right now is providers giving a bivalent vaccine as a primary series dose and error. 
+
+It would also allow for continued access to primary series, while the dates vary by product and age group. The majority of our current monovalent vaccine stock in the U.S. expires within the next few months. There would be a possibility that access to primary series could be more limited without transitioning to a bivalent option. 
+
+...
+
+GRACE LEE, ACIP [01:21:02]
+
+If you're able to comment on when you might anticipate it would be possible to transition to a BLA? And I ask because, you know, two options are in front of us. One is to continue to modify the authorizations for very special cases, or the second would be to allow clinicians to have the ability to prescribe as they think it makes clinical sense to do so. Dr. Kaslow, are you on the line?
+
+DAVID KASLOW, FDA [01:21:30]
+
+Yes. This is David Kaslow, office director here for vaccines research. Yes, we are working this topic very diligently and are trying to move towards this as quickly as as we can. But I probably can't say any more than that at this time.
+
+...
+
+PABLO SANCHEZ, ACIP [01:26:23]
+
+As we harmonize the-- will that-- will the primary series with Pfizer continue to be three doses versus Moderna two? And so I like to see a little bit more concrete data, or what future recommendations may be?
+
+SARA OLIVER, CDC [01:26:46]
+
+Thanks, Dr. Sanchez. I will say we have colleagues from Pfizer on the line. Dr. (unclear), I don't know if there's others that from Pfizer who want to--
+
+UNSPECIFIED, PFIZER [01:26:55]
+
+Thank you, Dr. Oliver. We have a Dr. (unclear) from the RU, our research unit, to address that question. (unclear) are you connected?
+
+UNSPECIFIED, PFIZER [01:27:06]
+
+I am. Can you hear me? Perfect. Thank you. So I very much appreciate that question. 
+
+We are, as discussed at VRBPAC, currently enrolling in our dose finding portion of a primary bivalent series with the bivalent Omicron BA.4/5. We will have-- we're looking towards having data a little later in the fall. As you've noted in these discussions, there's actually been low uptake, and we're reflecting that also in our clinical trial as well, in terms of enrollment. 
+
+Regarding your question of the three dose primary series and a simplification, that would really require FDA guidance, and I would defer back to Dr. Kaslow on the next steps to allow for that.
+
+PABLO SANCHEZ, ACIP [01:28:01]
+
+Can you comment, though, with the current study that you're doing, is it a three dose schedule?
+
+UNSPECIFIED, PFIZER [01:28:07]
+
+Of course. Thank you so much. Yes, we are working, as per the currently authorized vaccine, on a three dose primary series. The phase one includes children six months to less than two year olds, and the 2 to 5 year old age group, with 90 participants in both of those groups for a total of 180. And we're dose finding with three, six and ten micrograms currently. 
+
 ### From ACIP [presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on COVID-19 vaccines and safety
 
 SARAH MEYER, CDC [00:11:30]
