@@ -158,7 +158,7 @@ Hospitalizations where the admission is noted as likely due to trauma, obstetric
 
 The chart displays the proportion of COVID 19 associated hospitalizations, with COVID 19 as a likely reason for admission, among three pediatric and three adult age groups, as well as overall by periods of variant predominance. As indicated by the set of columns second from the left, about 80 to 90% of COVID 19 associated hospitalizations among children ages less than four years had COVID 19 as a likely reason for admission across all variant periods. 
 
-Older children, ages 5 to 11 years, range be between 70 to 95%. Adolescents, ages 12 to 7 years, had the lowest proportion of hospitalizations with COVID 19 as a likely reason for admission, between 50 and 60% for the Omicron predominant periods beginning in December 2021. Among this group, many admissions are psychiatric admissions requiring acute medical care, with more than 25 or 35% of hospitalizations in some months. 
+Older children, ages 5 to 11 years, range be between 70 to 95%. Adolescents, ages 12 to 17 years, had the lowest proportion of hospitalizations with COVID 19 as a likely reason for admission, between 50 and 60% for the Omicron predominant periods beginning in December 2021. Among this group, many admissions are psychiatric admissions requiring acute medical care, with more than 25 or 35% of hospitalizations in some months. 
 
 Adults ages 18 to 49 had a similarly low proportion of hospitalizations with COVID as a likely reason for admission. Between 50 and 70% during the Omicron period. Among this group, many admissions are due to labor and delivery, with more than 25 or 30% of hospitalizations attributed to that in some months. 
 
