@@ -158,6 +158,18 @@ So we have discussed coadministration at the work group. The industry has sponso
 
 ...
 
+MATTHEW DALEY, ACIP [01:54:25]
+
+I want to take a step back and say, this is incredible. And I know we've talked about this before, but this is transformative and I think we should recognize this. As a practicing pediatrician over the last 25 years, I've admitted more children for RSV bronchiolitis with hypoxia than anything else I've admitted children for by far. And so this is extraordinary. So that's point one. 
+
+Point two is we can do this. Okay? I mean, by we, I mean practicing pediatricians and practicing family medicine physicians and hospitals. I mean, I think we can do this. 
+
+But, and here's where we come to the but, we've spent 50 years building a system for coverage surveillance, safety surveillance, and immunization delivery. And that's been 50 years that we've built that system that works pretty darn well. And I'm concerned that we will not use that system and everything in there, immunization information systems, vaccine safety surveillance. And frankly, just administration. To then achieve disease prevention that we want to achieve. And then we're going to fall because of things that are really understandable but really more bureaucratic. 
+
+So, I mean, I have concern that we're going to miss a lot of opportunities for disease prevention because we're not going to use a system that we've built for the last 50 years
+
+...
+
 TOM SHIMABUKURO, CDC [01:59:00]
 
 Nirsevimab is regulated by CDER. So this is a CDER product and the safety monitoring system is the FDA Adverse Event Reporting System or FAERS. There are processes in place for the two systems VAERS and FAERS to redirect reports that are that are sent to essentially-- missent to the wrong system. So if we do get reports into VAERS, we'll have a process to identify those and to redirect those to FAERS, similar to how FAERS redirects vaccines reports to VAERS. And I think a lot of a lot of the monitoring issues there may be related to coordinating with FDA to make sure that we're aware of safety findings. 
