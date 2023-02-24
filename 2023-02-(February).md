@@ -2,6 +2,82 @@
 
 ## 02/24/2023
 
+### From WHO press conference, in [two](https://www.youtube.com/watch?v=xw2CImxYacE) [parts](https://www.youtube.com/watch?v=itEdjJSO3eU), on influenza 
+
+RICHARD WEBBY, WHO [00:16:58]
+
+We did make one recommendation to update the available candidate vaccine viruses for our H5, and this is really in response to the spread of H5, particularly through the Americas. And a little bit of the evolution of viruses associated with that spread. So we are putting another H5 candidate vaccine virus into production, and that will start soon. 
+
+...
+
+DAVID WENTWORTH, CDC [00:01:50]
+
+I think you're all well aware of the power of mRNA technology to rapidly produce vaccine. And that was demonstrated by really good vaccines made against SARS-CoV-2 or COVID 19. There's a lot of investigation by those same companies now and by others into how to adapt that technology for influenza, and for other any other pathogens of concern, but particularly those that could potentially be pandemic, in part because of the speed with which it can be produced and potentially the global dissemination of that vaccine, other countries being able to produce that on their own as well. 
+
+So I think there's just a lot of effort in that space right now. There's not a lot of-- there's hope that it would could reduce timelines and that can be particularly important for pandemic purposes. But I think, as Dr. Briand said, part of the influenza situation, which is quite specific to influenza, is because we have active vaccine production always happening, and the scale up capacity of the current vaccine manufacturers is quite great, that if the decision to switch is made, it can also be made rather rapidly. 
+
+It was about 100 days for the 2009 pandemic to have a vaccine. And so I think there is a variety of regulatory components that would have to be achieved for new technologies like mRNA or any other, like if it was DNA or other approaches. But I think everyone's very hopeful that this will be a technology that can be applied to flu and will be able to determine its benefits or not.
+
+...
+
+SYLVIE BRIAND, WHO [00:06:36]
+
+Before we get to the influenza vaccine composition, I would like to briefly address the reports of human H5N1 infections in Cambodia. Cambodian authorities have informed us of two confirmed cases of avian influenza H5N1. Both member of the same family. One of the cases, an 11 year old girl, unfortunately passed away. We are in close communication with the Cambodian authorities to understand more about the outbreak. Field investigations are ongoing. The global H5N1 situation is worrying given the wide spread of the virus in birds around the world and the increasing reports of cases in mammals, including humans. 
+
+H5N1 influenza is a severe respiratory disease with a range of symptoms observed from mild to fatal. The mortality rate, among cases reported with H5N1 infection over the years, is over 50 percent. WHO takes the risk from this virus seriously and urges heightened vigilance from all countries. 
+
+...
+
+SYLVIE BRIAND, WHO [00:21:20]
+
+This is a WHO-Cambodia call based on the IHR requirement, because, as you know, based on the international health regulations, we have a joint risk assessment with country's authorities. And so this is currently what we are doing, discussing with Cambodian ministries of health to get the latest information on the risk assessment.
+
+Regarding the case in the father. So the father was a contact and had symptoms. So that's why he has been sampled. But so far, it's too early to know if it's a human to human transmission or exposure to the same environmental conditions. And so that's why we need more investigation to clarify the mode of transmission. 
+
+...
+
+RICHARD WEBBY, WHO [00:31:55]
+
+So when we do the updates of our candidate vaccine viruses, which you referred to, Todd Davis reported on or summarized this morning, we are really more focused on the finer details of these viruses. So we use serum that's produced in ferrets, which is quite discriminatory. And the idea being we want to get sort of into the weeds of how different these viruses are. But what we've seen in the context of this, but also sometimes in the context of the seasonal decisions as well, sometimes the human response can be a little more broad than that ferret response. 
+
+So one is really more from a risk assessment, a finer detail analysis of what's circulating, that the human response, I think, fortunately tends to be a little bit bigger. But I'll say we need a whole lot more work like this to understand exactly how broad that response is. We've also got to keep in mind the study that I talked about that was came from a vaccine that was adjuvanted in humans, which again, gives a little broader response. 
+
+The work that Todd described this morning typically doesn't include that type of reagent as well. 
+
+...
+
+DAVID WENTWORTH, CDC [00:41:05]
+
+I think one of the things that I'm hearing in throughout these questions is really the ability to go to the library of vaccine viruses that already exist, eliminates six weeks to eight weeks from their creation. And so the pandemic preparedness or readiness efforts that the committee puts together on this are quite important. And so, for example, the clinical trials that Dr. Webby was pointing out, were to an H5, which is in this 2.3.4.4.b clade that has circulated for quite a while, but it was actually from nominated as a vaccine candidate many, many years ago. And then it had to go through these clinical trials. 
+
+Since then, another one was nominated. It was nominated a couple of years ago and that one is even more closely related when you use that fine grained ferret immunology to assess. And as Dr. Webby pointed out, humans tend to have a broader response. We also tend to have a lot of immunological memory, too many parts of the virus that help to protect us from disease, not just the key component of the vaccine, which is the virus attachment protein. And so I think when you started to talk about what the goals of the vaccine would be or what would be expected, a lot of it has to do with how, of the library of vaccines that we can pick from already, what could be used immediately and then start phasing in to what would be an optimal candidate as a potential outbreak unfolds. 
+
+And so that may not be a particular strain from the brand new one, but it might be unfolding a little bit later. 
+
+...
+
+SYLVIE BRIAND, WHO [00:04:15]
+
+So it's a very good question indeed, because it's part of the vigilance we are having around human cases in general. So but so far, we have seen a lot of sporadic cases, meaning one case here and there. And so when you have only one case, you imagine that it's because this case was exposed to animals, either alive or dead, and also or to the environment. So for us, it means that it's a zoonotic transmission from animal to to human.
+
+But when you see that there are a number of potential cases surrounding this initial case, you always wonder what has happened. Is it because maybe the initial case has transmitted the disease to other humans? And so we are really concerned about the potential human to human transmission coming from this initial spillover from animals. 
+
+And so this is currently the investigation that are ongoing in the contacts of this girl in in Cambodia. We are first trying to see if those contacts have H5N1 infection, and that's why we are waiting for the laboratory confirmation of those cases. And secondly, once we have this confirmation, we will try to understand if those people have been exposed to animals or to a potential exposure to environment, contaminated environment, or if those people have been contaminated by the initial case. 
+
+And so this is a difficult investigation, requires really people going to the field and really assessing the situation. And so that's why we are currently waiting for those results. So as we said, we think that currently the risk is not-- the risk assessment is not changed. But we are really looking at this new information to see if we need to change the way we see things or not.
+
+...
+
+DAVID WENTWORTH, CDC [00:08:33]
+
+So that's a good question, Helen. And I'm not the right person to address it. So I just wanted to make sure I commented that back to you, that I don't have a good idea of what the production timelines for a particular H5 would be. 
+
+I would tell you, in some ways it's quite similar to seasonal influenza virus. It would depend a bit on how well the yield of that particular antigen is. So with every different specific strain of influenza, you can have a different yield. 
+
+And you are correct. I think the anticipation is that it may need to have a prime and a boost, because people really haven't been exposed to H5 for one reason, and in part because of the H5 immunogenicity. So you're correct about that. 
+
+That is also why Dr. Webby mentioned the adjuvants, which would be dose sparing, so that you could potentially adjuvant the vaccine and not require as much to to boost it up. But to get to the specifics of how long it would take, there are going to be variables that would have to be considered. And then other parts of, for example, if it was, I think in specific countries, that would be different. And so I think they would have to address that specifically.
+
 ### From a WHO [session](https://www.youtube.com/watch?v=-9i6GxRl744) on influenza vaccine composition for northern hemisphere
 
 TODD DAVIS, CDC [01:02:40]
