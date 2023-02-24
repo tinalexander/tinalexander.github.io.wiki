@@ -10,16 +10,6 @@ We did make one recommendation to update the available candidate vaccine viruses
 
 ...
 
-DAVID WENTWORTH, CDC [00:01:50]
-
-I think you're all well aware of the power of mRNA technology to rapidly produce vaccine. And that was demonstrated by really good vaccines made against SARS-CoV-2 or COVID 19. There's a lot of investigation by those same companies now and by others into how to adapt that technology for influenza, and for other any other pathogens of concern, but particularly those that could potentially be pandemic, in part because of the speed with which it can be produced and potentially the global dissemination of that vaccine, other countries being able to produce that on their own as well. 
-
-So I think there's just a lot of effort in that space right now. There's not a lot of-- there's hope that it would could reduce timelines and that can be particularly important for pandemic purposes. But I think, as Dr. Briand said, part of the influenza situation, which is quite specific to influenza, is because we have active vaccine production always happening, and the scale up capacity of the current vaccine manufacturers is quite great, that if the decision to switch is made, it can also be made rather rapidly. 
-
-It was about 100 days for the 2009 pandemic to have a vaccine. And so I think there is a variety of regulatory components that would have to be achieved for new technologies like mRNA or any other, like if it was DNA or other approaches. But I think everyone's very hopeful that this will be a technology that can be applied to flu and will be able to determine its benefits or not.
-
-...
-
 SYLVIE BRIAND, WHO [00:06:36]
 
 Before we get to the influenza vaccine composition, I would like to briefly address the reports of human H5N1 infections in Cambodia. Cambodian authorities have informed us of two confirmed cases of avian influenza H5N1. Both member of the same family. One of the cases, an 11 year old girl, unfortunately passed away. We are in close communication with the Cambodian authorities to understand more about the outbreak. Field investigations are ongoing. The global H5N1 situation is worrying given the wide spread of the virus in birds around the world and the increasing reports of cases in mammals, including humans. 
@@ -85,6 +75,16 @@ SYLVIE BRIAND, WHO [00:09:45]
 And also depends on the type of platform that are used for vaccine production. And currently most of the influenza vaccines are largely egg based production. So depends also on the availability of eggs. Of course. 
 
 But from 2019 estimates, we thought that and again, depending if we use adjuvant or not and lots of variables that we could have ten percent of the global production, could be in the range of 400 to 800 million doses of vaccine for the first year.
+
+...
+
+DAVID WENTWORTH, CDC [00:01:50]
+
+I think you're all well aware of the power of mRNA technology to rapidly produce vaccine. And that was demonstrated by really good vaccines made against SARS-CoV-2 or COVID 19. There's a lot of investigation by those same companies now and by others into how to adapt that technology for influenza, and for other any other pathogens of concern, but particularly those that could potentially be pandemic, in part because of the speed with which it can be produced and potentially the global dissemination of that vaccine, other countries being able to produce that on their own as well. 
+
+So I think there's just a lot of effort in that space right now. There's not a lot of-- there's hope that it would could reduce timelines and that can be particularly important for pandemic purposes. But I think, as Dr. Briand said, part of the influenza situation, which is quite specific to influenza, is because we have active vaccine production always happening, and the scale up capacity of the current vaccine manufacturers is quite great, that if the decision to switch is made, it can also be made rather rapidly. 
+
+It was about 100 days for the 2009 pandemic to have a vaccine. And so I think there is a variety of regulatory components that would have to be achieved for new technologies like mRNA or any other, like if it was DNA or other approaches. But I think everyone's very hopeful that this will be a technology that can be applied to flu and will be able to determine its benefits or not.
 
 ### From a WHO [session](https://www.youtube.com/watch?v=-9i6GxRl744) on influenza vaccine composition for northern hemisphere
 
