@@ -116,7 +116,7 @@ But as these viruses have begun to cluster genetically based on their geographic
 
 TODD DAVIS, CDC [01:07:50]
 
-But as viruses have again accumulated mutations in North American and Central and South American viruses, we have noticed a subtle reduction in the cross-reactive titers of viruses with the anti sera generated to the Astrakhan CVV. And while it's not homogeneous across all of the viruses tested, we have noticed that about half of the strains tested from the United States are beginning to show a four fold reduction in heterologous titers and a few that have even dipped below eight fold relative to that very anti sera. 
+But as viruses have again accumulated mutations in North American and Central and South American viruses, we have noticed a subtle reduction in the cross-reactive titers of viruses with the anti sera generated to the Astrakhan CVV. And while it's not homogeneous across all of the viruses tested, we have noticed that about half of the strains tested from the United States are beginning to show a four fold reduction in heterologous titers and a few that have even dipped below eight fold relative to that ferret anti sera. 
 
 And so based on this finding, we've also generated ferret anti sera to circulating virus from the U.S., one of the first viruses detected in the U.S. in 2021 called the American wigeon in South Carolina in 2021 strain. And as you can see from the left hand side of this HI test, the cross-reactive titers are regained with ferret antisera here generated to the American wigeon, and so we see viruses now that only have as much as a two fold reduction relative to that ferret antiserum titer. 
 
