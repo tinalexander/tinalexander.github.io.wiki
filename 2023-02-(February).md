@@ -2,6 +2,152 @@
 
 ## 02/24/2023
 
+### From ACIP [presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on COVID-19 vaccine's future  
+
+MEGAN WALLACE, CDC [00:13:09]
+
+When we look at both the potential benefits and harms for adolescents together, using the hospitalization ranges from the sensitivity analyses, we see that per million doses we would expect to prevent between 31 and 136 hospitalizations, 9 to 40 ICU admissions, and one death. Based on the preliminary data on myocarditis following bivalent booster in VSD. We have seen zero myocarditis cases in nearly 50,000 males that have received a bivalent booster dose, and no cases in females with a similar number of doses. I want to again stress that these are small numbers of doses, and though they correspond to a point estimate of zero myocarditis cases per million doses, you can see in the footnote that the upper range of the 95% confidence interval runs from 0 to 62 cases per million doses. Next. 
+
+On this slide. We have taken the results from the previous slide and applied a correction to account for the potential incidental SARS-CoV-2 infections among hospitalized patients that Dr. Taylor discussed in the COVID NET presentation. After applying this correction, we estimate that per million doses over six months, we would expect to prevent between 17 and 75 hospitalizations, 5 to 22 ICU admissions, and potentially a death. Next. 
+
+...
+
+MEGAN WALLACE, CDC [00:16:53]
+
+In summary, significant benefit is still seen for primary series vaccination in all age groups. The benefits of a bivalent booster dose vary by age, time since last dose, and COVID 19 incidence. The risk of myocarditis after COVID 19 vaccines is likely reduced by a longer interval since last dose. Additional data can better define risk after bivalent vaccines, but current data are encouraging. Changes in COVID 19 hospitalization rates would impact the benefit assessment. 
+
+There are additional benefits of COVID 19 vaccines unable to be quantified in the benefit risk assessment, including likely prevention of post-COVID conditions, possible reduction in transmission, and increased confidence in social interaction. The benefit risk assessment will continue to be monitored as new data are available. Receipt of primary series continues to be important in all ages. And boosters remain an important option to improve protection against severe COVID 19, especially for higher risk populations. 
+
+...
+
+MEGAN WALLACE, CDC [00:22:23]
+
+We didn't focus on them for the benefit risk comparison because the risk is primarily in those younger age groups, and that's also the age group where the benefits are the smallest. But if we go to slide seven? We can see in the older age groups, 50 to 64, 65 plus, even depending on dosing interval, there's still pretty substantial benefits. But particularly in that 65 plus age group, I mean, they're pretty remarkable for even for the bivalent booster, just the incremental benefit we see, you know, 2,500 hospitalizations prevented, which is pretty substantial.
+
+...
+
+SARA OLIVER, CDC [00:26:15]
+
+So for this presentation will think through considerations for future planning for COVID vaccines. Next slide. So for planning purposes, we need to be aware and evaluate where we are now and then identify and discuss where we're going. Next slide. And then obviously how we get there. Next slide. 
+
+So as we flesh that out, we're going to review where we are now, including current recommendation vaccination rates and hospitalization rates for the program writ large. Then as we think through where we're going, I think we've continued to say this today, but the goal is clear, simple recommendations. So as we think through how we get there, we have two questions we're going to focus on today. 
+
+How frequently should people get a COVID vaccine? And are there groups or population who should potentially have more frequent COVID vaccines, such as more than one vaccine a year? 
+
+We'll start first by reviewing where we are now. Next slide. These are our current recommendations for COVID vaccines. The point of this is not to review each individual recommendation, but that clearly the recommendations we have right now are complex.
+
+...
+
+SARA OLIVER, CDC [00:35:47]
+
+These data from the excellent University of Iowa colleagues who've been able to conduct rapid surveys around intent. We know that while vaccination rates remain low in these youngest age group, there are still parents with intent to vaccinate their young child. 
+
+For parents with an un or under-vaccinated child, 6 to 23 months and 2 to 4 years, for both, 38% said that they had an intent to get their child vaccinated in the next month or so 
+
+...
+
+SARA OLIVER, CDC [00:37:14]
+
+So as we think through a population that may still need a primary series, children less than two years have higher COVID hospitalization rates than older children. Children less than four years are less likely to have both prior infection and prior vaccination. We also know that children have frequent visits to health care providers. The AAP's recommended schedule for young children is on the right. And you can see that prior to three years of age, children are recommended to go to the pediatrician at least every six months, if not more, when they're younger. 
+
+So the work group discussed continued primary series recommendations for young children, both ages six months through two years and six months through four years, were discussed without a clear consensus from the workgroup for either age cutoff. Without a clear cut off from the data, the workgroup thought feasibility could also be considered as we think through this. 
+
+...
+
+SARA OLIVER, CDC [00:39:42]
+
+The work group discussed more frequent COVID 19 vaccine doses for older adults and at this time felt that the data were insufficient to determine a conclusion. The data weren't conclusive to yet identify a need for frequent vaccines, and there was concern that it may not be feasible to implement a vaccine program in all adults 65 and over twice a year. 
+
+However, there was much discussion that these recommendations can be updated based on closely monitoring data in older adults, including hospitalization rates of older adults who received a bivalent booster, bivalent VE and patterns of waning in older adults, as well as SARS-CoV-2 virus evolution and the possibility of future immune escape variants.
+
+...
+
+SARA OLIVER, CDC [00:43:49]
+
+So as for the overall work group thoughts on considerations for future planning: simple recommendations are easier to communicate, which also may improve uptake. The work group was very supportive of simplified recommendations and planning for future of COVID vaccines, which could also include additional updates to COVID vaccines in the future, as was discussed at the recent VRBPAC meeting. 
+
+However, uncertainties remain for the ideal timing and populations for future booster doses, especially if new immune escape variants develop.
+
+ The work group was supportive of a fall or annual COVID vaccine program, at least for this year, with the flexibility to adjust based on new data, especially for populations at higher risk. 
+
+...
+
+SARA OLIVER, CDC [00:46:23]
+
+The work group agreed with the concept that there is that population that's going to continue to age in. There is likely to be an immune naive population that needs kind of still a prime boost. 
+
+What the work group, it didn't feel like the data was completely clear, and would love to get ACIP's thoughts on, is there a specific age group? So would we say for kids who've never had a COVID vaccine before, who are six months through two years of age, they need a primary series? And after that they could get, you know, an annual booster dose similar to flu, like there is a population for flu, if you've not had a flu shot before, where you get two vaccines in your first series because you need the prime boost? 
+
+So it's specifically saying, is there a population that we would really want to say, if you've not had a COVID vaccine before, you need a primary series? And what population that would be? So six months to two, or six months to four.
+
+...
+
+MATTHEW DALEY, ACIP [00:48:45]
+
+I think the idea is that a 18 year old who's never gotten the primary series, but has been infected, and then gets a single dose in the fall, probably has decent protection. We don't know that as established fact, but I think that's an assumption underlying this, that an 18 year old might just get a single dose, and the recommendation would not be get two doses and then get an annual dose. 
+
+So in other words, we're at a pivot point. And for those of young adults who've never been vaccinated, probably they would just get a single annual dose and be considered up to date, quote unquote.
+
+...
+
+SARA OLIVER, CDC [00:51:49]
+
+I will say we have heard from some of our implementation minded colleagues that having vaccine recommendations that differ based on prior SARS-CoV-2 testing would be potentially be difficult to implement. I'm happy to hear from additional, if we think that that has changed. But I know that that has been a continued discussion, as we've discussed this on the work group. 
+
+...
+
+SARA OLIVER, CDC [00:52:12]
+
+Then I specifically wanted to say something about your comment with pregnant individuals. I didn't include that here because that's we've not fundamentally had-- this is more consistent with where we've kind of been with recommendations in the past, that would fundamentally be a little bit different. But I will say that that is one of the kind of top priorities for what we have for additional analyses to go moving forward, is to really do a deeper dive. 
+
+I think we're getting emerging data on that and really look forward to kind of outlining all the available data we have to answer that question and to bring it to ACIP. So I think it it wasn't included here because it's-- I think we need a separate, deeper dive on the data. But but that is up on the docket for things for us to tackle next.
+
+...
+
+CAROL HAYES, ACNM [00:53:37]
+
+I think I have some concerns and I would love to hear anybody else's understanding of this. 
+
+But when we look at the bivalent vaccine and its ability to maintain a robust immune response, I'm thinking back to pertussis and whooping cough. And it was a vaccine that waned so quickly, we had to make that recommendation that every pregnant woman in every pregnancy get vaccinated. And we had a really hard time with uptake on that in the pregnant population. 
+
+So I feel like we need data that says that if you want to protect your newborn, and that's really the message that we have to give, if you want to protect your newborn, you have to get vaccinated in every pregnancy. But we need a lot more data on what happens when you vaccinate a pregnant woman and how long does their immunity last.
+
+...
+
+MICHAEL HOGUE, APHA [01:16:43]
+
+I will just bring up a question that I think Dr. Sanchez asked earlier, but I didn't hear the answer to, and that is where does the Novavax product fit into all of this? I know there are a lot of a lot of pharmacists and physicians who have been asking questions about that product. And could you briefly just tell us what where Novavax's product fits into all of this?
+
+SARA OLIVER, CDC [01:17:08]
+
+Thanks. I will say we were just saying that we need to make sure, before we, at the end, we come back to that question. So happy to do it now. 
+
+I will say that for right now we were very intentional, especially in the last presentation, when we talked about the transition from monovalent to bivalent, for the primary series, those discussions were focused on the mRNA vaccines. 
+
+So for right now, no changes are anticipated. The primary series that is currently authorized and recommended for Novavax is monovalent, and it's our understanding that that will continue to be available and recommended as is. 
+
+I know there were discussions moving forward for the future of bivalent vaccines kind of across all manufacturers, including the protein subunit for future doses. And for that I may turn-- I think we have Novavax colleagues on the line, so I don't know if they have a comment they want to make about planning for future as it relates to the Novavax vaccines.
+
+...
+
+DENNY KIM, NOVAVAX [01:18:39]
+
+I think you have that right, is that we're in discussions with the FDA and I think the next two to three months will get a lot more clarity on sort of the future directions going forward, both for the fall and winter campaign for 2023, and future vaccination regimens. But I can't offer much more clarity than that, other than that we are in active discussions with the FDA.
+
+...
+
+JAMIE LOEHR, ACIP [01:34:44]
+
+I'd like to respectfully disagree. If an 11 month old has had it, it seems that they probably don't need a primary series. I think a fairly simple message would be if you've had documentation of a COVID illness, you don't need a primary series, no matter what the age, and if you don't have documentation, you would need a primary series. And I think that's a fairly simple message in and of itself. So I would emphasize that reframing would be my suggestion.
+
+PABLO SANCHEZ, ACIP [01:35:21]
+
+I just want to say I agree with Jamie.
+
+KATHERINE POEHLING, ACIP [01:35:26]
+
+I would like to add that children, younger children, do not have this robust of immune response. And I would like to have some data before I made that decision. And I think we can obtain exactly that data, and that way we could follow the science. 
+
 ### From ACIP [presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on COVID-19 vaccine data and harmonization
 
 CHRIS TAYLOR, CDC [00:12:03]
