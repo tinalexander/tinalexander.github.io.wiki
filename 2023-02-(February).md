@@ -36,6 +36,16 @@ The work that Todd described this morning typically doesn't include that type of
 
 ...
 
+RICHARD WEBBY, WHO [00:33:26]
+
+I don't think it changes timelines of anything per se. So many of these reagents that we produced, these updating of the candidate vaccine viruses, are really done for preparedness purposes. So they're not necessarily pushed through to manufacture or even trial production immediately. So the impact on timelines in terms of response is limited. 
+
+If the question is coming from point of, well, if viruses represented by this new CVV start to take off tomorrow,  then I guess we would still be four or five months-- four or five weeks away from having that reagent developed. 
+
+But, you know, at the same time, the ones we have on the shelf now do a pretty good job against the circulating viruses as well. 
+
+...
+
 DAVID WENTWORTH, CDC [00:41:05]
 
 I think one of the things that I'm hearing in throughout these questions is really the ability to go to the library of vaccine viruses that already exist, eliminates six weeks to eight weeks from their creation. And so the pandemic preparedness or readiness efforts that the committee puts together on this are quite important. And so, for example, the clinical trials that Dr. Webby was pointing out, were to an H5, which is in this 2.3.4.4.b clade that has circulated for quite a while, but it was actually from nominated as a vaccine candidate many, many years ago. And then it had to go through these clinical trials. 
