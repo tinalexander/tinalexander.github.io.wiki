@@ -2,6 +2,76 @@
 
 ## 02/24/2023
 
+### From an ACIP [presentation](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on varicella vaccines 25 years later
+
+MONA MARIN, CDC [01:45:49]
+
+Historically, varicella was considered a disease of little consequence, a rite of passage during childhood, too mild to warrant prevention. 
+
+That misconception started to change after the first cases of fatal varicella were reported in mid 1950s in children treated with newly introduced immunosuppressive therapy that cured several serious diseases, that unmasked the lethal potential of the varicella zoster virus, or VZV. 
+
+Then in late 1960s through early 70s, immunosuppressive treatment was increasingly used as systemic steroids therapy for organ transplantation or childhood cancers. Leukemia, previously almost always fatal, was cured in about 80% of children, only to have many of them die of varicella before immune reconstitution. 
+
+Varicella thus no longer seemed too inconsequential to justify the development of a vaccine. 
+
+...
+
+MONA MARIN, CDC [01:47:54]
+
+In 1995, the varicella vaccine was licensed and recommended in the United States, and the United States became the first country with a routine varicella vaccination program.
+
+ACIP made the scientifically informed, yet bold, decision in recommending varicella vaccination. There was debate around the time of vaccine recommendations on whether the health burden of varicella justifies a vaccination program, whether the vaccine would be accepted by parents and providers, whether the varicella program would shift the burden of varicella from children who have milder disease to adults who have more severe presentations. 
+
+And there is also a risk during pregnancy and whether the program would increase herpes zoster incidence. 
+
+...
+
+MONA MARIN, CDC [01:50:46]
+
+The varicella program implementation was highly successful. The graph on the left shows one dose coverage for children 19 to 35 months of age for varicella vaccine in blue, and as comparison MMR in gray. High coverage was attained among young children with 89% by the end of the one dose program in 2006, and remained around 90, 91% since then, with coverage levels similar to those of MMR, a more mature program. 
+
+The graph on the right shows the rapid uptake of the second dose after the two dose recommendation in 2007, coverage reaching a median of 93% by 2020 in six states with good immunization electronic records, again approaching the coverage of two dose MMR. 
+
+...
+
+MONA MARIN, CDC [01:54:24]
+
+In this table, the second column presents the average annual hospitalizations in the pre-vaccine period. The third column presents the average annual hospitalizations in 2018 to 2019. In the last column, the percent declines in hospitalization rates. 
+
+We see dramatic declines in rates of over 94% in all age groups younger than 50, with the greatest declines in children and adolescents. Annually, more than 10,500 varicella hospitalizations are now prevented, including more than 1,250 among infants and more than 4,200 among 1 to 4 year olds. 
+
+We also saw large declines for deaths. The overall varicella mortality rate has declined 89% from the pre-vaccine period to 2017 to 2019. And most of this decline occurred during the one dose program. 
+
+Similarly to hospitalisations, the mortality rate declined in all age groups in persons younger than 50, which this graph presents. We have gone from an annual average of 84 deaths pre-vaccine with varicella as the underlying cause, to three deaths in 2018 to 2019, with deaths practically eliminated among younger those younger than 20, a 99.4% reduction in rates. 
+
+In five out of the last nine years, no deaths underlying or contributing were reported in this age group. 
+
+...
+
+MONA MARIN, CDC [01:56:15]
+
+As I mentioned earlier, before the routine varicella vaccination program was adopted, there was concern by some experts that decreased circulation of VZV and therefore less external boosting would lead to an increase in herpes zoster in adults. 
+
+This graph presents herpes zoster trends in persons aged 30 years or older, born before the start of the varicella vaccination program. In this age group, herpes zoster incidence increased during the earlier study years, continuing a period of decades of increases, but with no acceleration following introduction of the varicella vaccine, and with deceleration in later years starting in 2007 with the oldest age groups. 
+
+...
+
+MONA MARIN, CDC [01:57:56]
+
+High vaccine coverage was reached and maintained. The program prevented morbidity and mortality with large declines. 
+
+Approximately 91 million varicella cases, 238,000 hospitalizations, and 1,900 to 2,400 deaths have been prevented over the 25 years of the program. The program is highly cost saving, with $23.4 billion net societal savings to date. 
+
+And the U.S. data do not support prior predictions that the varicella vaccination program would increase herpes zoster incidence among adults.
+
+...
+
+WILLIAM SCHAFFNER, NFID [02:03:01]
+
+I would like to add my congratulations and thanks to Dr. Marin for a wonderful presentation. 
+
+I would like to give a little recognition, and perhaps even more than that, to all the people in all the states who got varicella vaccine included in school immunization laws. Those laws were very important in establishing those high immunization rates and maintaining them over the years. 
+
 ### From ACIP [presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on COVID-19 vaccine's future  
 
 MEGAN WALLACE, CDC [00:13:09]
