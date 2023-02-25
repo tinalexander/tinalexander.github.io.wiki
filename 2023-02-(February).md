@@ -72,6 +72,8 @@ I would like to add my congratulations and thanks to Dr. Marin for a wonderful p
 
 I would like to give a little recognition, and perhaps even more than that, to all the people in all the states who got varicella vaccine included in school immunization laws. Those laws were very important in establishing those high immunization rates and maintaining them over the years. 
 
+True, not only for varicella, but many other vaccines also.
+
 ### From ACIP [presentations](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on COVID-19 vaccine's future  
 
 MEGAN WALLACE, CDC [00:13:09]
