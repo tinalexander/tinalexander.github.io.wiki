@@ -924,12 +924,6 @@ The workgroup felt that year nirsevimab is probably feasible to implement. Howev
 
 ...
 
-JEFFERSON JONES, CDC [01:17:50]
-
-The work group is concerned about the potential cost of nirsevimab and two polls were taken. At a cost of $300 per infant, the work group felt probably yes, with the minority stating yes, that use of nirsevimab would be a reasonable and efficient allocation of resources. At a cost of $500 per infant, approximately half of workgroup members said probably yes, while the remainder said no, probably no, or don't know, if use of nirsevimab would be a reasonable and efficient allocation of resources. 
-
-...
-
 JEFFERSON JONES, CDC [01:17:16]
 
 The next domain is resource use. Our primary source of data was the cost effectiveness analyses that were previously presented. 
