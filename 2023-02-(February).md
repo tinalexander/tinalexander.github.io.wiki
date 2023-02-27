@@ -914,7 +914,7 @@ FDA has indicated they will likely classify nirsevimab as a drug.
 
 Some related work group considerations include that certain types of health care workers, particularly medical assistance, can administer vaccines, but might not be able to administer a monoclonal antibody under current rules, which may require modification to enable administration of nirsevimab. 
 
-Adverse events would be reported to the FDA Adverse Event Reporting system rather than the Vaccine Adverse Event ReportingSsystem or VAERS. Many providers are more familiar with VAERS and the methodologies to analyze these systems differ. 
+Adverse events would be reported to the FDA Adverse Event Reporting system rather than the Vaccine Adverse Event Reporting System or VAERS. Many providers are more familiar with VAERS and the methodologies to analyze these systems differ. 
 
 Billing and administration codes for nirsevimab have not been finalized and differ for vaccines versus drugs. 
 
