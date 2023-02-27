@@ -966,7 +966,7 @@ SARAH MEYER, CDC [01:46:31]
 
 But as Dr. Jones pointed out, there are a lot of complexities with this being characterized as a therapeutic and not vaccine. Many of them he highlighted in his talk. This is another example of where there just-- there are a few additional things to kind of work through. But those discussions are happening. 
 
-As Dr. Jones also mentioned, we are working closely with other federal agencies, including CMS, to explore all options to make sure that we can achieve equitable access of this product, if it should be approved and recommended. And I think we don't have an update at today's meeting about that. But as those discussions occur and as there are further updates, those will be shared with the workshop and the committee as soon as possible.
+As Dr. Jones also mentioned, we are working closely with other federal agencies, including CMS, to explore all options to make sure that we can achieve equitable access of this product, if it should be approved and recommended. And I think we don't have an update at today's meeting about that. But as those discussions occur and as there are further updates, those will be shared with the work group and the committee as soon as possible.
 
 ...
  
