@@ -2,6 +2,24 @@
 
 ## 02/28/2023
 
+### Votes on [safety](https://youtu.be/ffmIyeXNOfk?t=24402) (7 in favor, 4 against, 1 abstain), [effectiveness](https://youtu.be/ffmIyeXNOfk?t=27049) (7 in favor, 4 against, 1 abstain) of Pfizer:
+
+Holly Janes = YES safety, YES effectiveness
+David Kim = YES safety, YES effectiveness
+Daniel Feikin = YES safety, YES effectiveness
+
+Marie Griffin = NO safety, YES effectiveness
+Hana El Sahly = NO safety, YES effectiveness
+James Hildreth = NO safety, YES effectiveness
+Jay Portnoy = YES safety, NO effectiveness
+Steven Pergam = YES safety, NO effectiveness
+Amanda Cohn = YES safety, NO effectiveness
+
+Henry Bernstein = NO safety, NO effectiveness
+
+Stanley Perlman = ABSTAIN safety, YES effectiveness
+Adam Berger = YES safety, ABSTAIN effectiveness
+
 ### From an FDA VRBPAC [meeting](https://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-february-28-march-1-2023-meeting) on RSV vaccine by Pfizer
 
 DAVID KASLOW, FDA [8:47 AM]
