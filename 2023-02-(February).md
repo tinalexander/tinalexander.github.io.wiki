@@ -1,5 +1,336 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 02/28/2023
+
+### From an FDA VRBPAC [meeting](https://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-february-28-march-1-2023-meeting) on RSV vaccine by Pfizer
+
+DAVID KASLOW, FDA [8:47 AM]
+
+Welcome to this 179th convening of VRBPAC for a two day meeting in open session to discuss and make recommendations on the safety and effectiveness of actually two pioneering RSV vaccine candidates. Pioneering as they represent 21st science and technology over the shortcomings of previous efforts of a half century ago. Structural immunology and engineering over empiric vaccinology against a respiratory virus that causes life threatening disease in the youngest and oldest, particularly those with comorbidities.
+
+The convening of VRBPAC focuses on respiratory syncytial virus disease in older adults as will be reviewed by presentations this morning. The committee will then consider two RSV candidates. One, a bivalent without adjuvant. The other a monovalent with an adjuvant. The particular product for consideration today is one submitted by the sponsor Pfizer in BLA 125769. The other for consideration tomorrow by the sponsor GSK in BLA 125775.
+
+Let me conclude these brief welcome by thanking the committee members for their time today and tomorrow, by thanking those from the FDA who reviewed these submissions and helped organize this meeting, by thanking our presenters and by thanking those who joined this public open meeting virtually.
+
+...
+
+NATALIE THORNBURG, CDC [00:13:58]
+
+Now, I know we're talking about adults today, but this is a pediatric network. We do have some other networks with that involve adults as well to be just be sort of a check to make sure what we see circulating in children is the same as what we're seeing circulating in adults. 
+
+But there have been lots of community transmission studies that indicate that school age children tend to drive transmission in most communities. Additionally, children, whenever they're experiencing their first or second infection, they tend to shed much higher titers of virus and therefore their specimens, we can recover much better sequences than we can from utilizing specimens from adult infection where they shed less virus because of probably previous infection. 
+
+...
+
+FIONA HAVERS, CDC [00:20:17]
+
+This pyramid here shows a range of estimates for the burden of disease in adults 65 years and older. From the bottom of this pyramid up, RSV is estimated to cause approximately 0.9 to 1.4 million medical encounters, 60 to 160,000 hospitalizations, and 6 to 10,000 deaths per year. 
+ 
+Note the very large range for these estimates. There is substantial uncertainty in the published literature about the burden of disease in this age group and depending on the source of information, estimates for these three metrics vary considerably. 
+ 
+And there are studies that indicate that the disease burden is higher than what is indicated on this slide. But regardless of this source, however, we do know that the disease burden in older adults is substantial. 
+
+...
+ 
+FIONA HAVERS, CDC [00:20:59]
+
+Next slide. Here's the pyramid that was just shown, as well as comparable burden estimates associated with influenza and adults 65 years and older as estimate using estimates published by CDC. 
+ 
+The burden of disease varies annually for both RSV and influenza. Generally speaking, however, based on these estimates, the burden of RSV in older adults is lower than that of influenza. But in more severe seasons may approach the number of medical encounters and hospitalizations that we can see for influenza in some seasons. 
+ 
+There are a number of studies that show clinical outcomes among older adults with RSV are comparable to those with influenza. Note, of course, that influenza has a widely used vaccine, and without this vaccine, the burden of influenza would be much higher. 
+ 
+This graph shows estimates for rates of laboratory confirmed RSV associated hospitalizations over four pre-pandemic seasons from 2016 to 2020 by adult age groups. These data come from RSV-NET, a CDC population based hospitalization surveillance system in 12 sites. These rates are shown per 100,000 population. 
+ 
+As you can see, hospitalization rates in adults increase with increasing age, with hospitalization rates that are highest in those 80 years and older. However, please note that there is considerable uncertainty around these estimates. These are likely conservative rate estimates in other published studies that estimate the hospitalization rates higher. 
+ 
+As noted in a footnote, most of these data rely on PCR testing with nasopharyngeal slots, which is the most common clinical testing performed in hospitals. However, there is evidence from multiple studies that the use of acute and convalescent serology, saliva, oropharyngeal swabs and other testing modalities to identify additional cases that empty PCR testing is not as sensitive as previously thought, and some studies use large multipliers to account for this. 
+ 
+But regardless of how rates are determined, it is clear that rates of hospitalizations increase with increasing age and that those in their 70s and 80s are most affected by severe disease and severe RSV disease. 
+
+...
+
+FIONA HAVERS, CDC [00:33:07]
+
+In conclusion. RSV is a frequent, often unrecognized cause of severe respiratory illnesses in older adults. There's a high burden of severe disease with some variability across seasons. Hospitalization rates increase with increasing age. Adults with co-morbidities, including immunocompromised adults and also long term care facility residents are at risk for severe illness. 
+
+A high proportion of those hospitalised with RSV have severe severe outcomes, including ICU admission and death. And RSV illnesses can result in long term health consequences, including a decrease in functional status and independence. 
+
+...
+
+STANLEY PERLMAN, VRBPAC [00:36:09]
+
+So we know from the COVID 19 evolution of the virus, SARS-CoV-2 evolution, we watched it evolve both for binding better to the receptor and in response to the immune response. And we also then went back and looked at the cold, common cold coronaviruses which were not thought to change like to 290 and found that they had changed as well over many years. 
+
+So is there any sense, doyou have enough information yet to know whether RSV is changing? Or is that still-- we can see all these different genotypes, but is there any directed evolution that's of interest?
+
+NATALIE THORNBURG, CDC [00:36:42]
+
+I don't know. I don't really think our sequencing data is deep enough to say with certainty. 
+
+Certainly we have very, very limited sequencing data from specimens collected before 2000. So we do see genotypes sort of emerge and then decrease in in prevalence. But again, the scale of that particular graph, first of all, it's just absolute number of sequences, but it was like 185. And so when you look at that as comparison to the depth of our current coronavirus sequencing, it's 10,000 sequences a week, just in the United States alone, and and not collected in any sort of systematic way through the last 20 years RSV sequences. 
+
+So I think it's going to be several years. We can-- we're working on going back to 15-16 season to really start generating that data from systematically collected viruses. We just don't have that data yet.
+
+...
+
+HENRY BERNSTEIN, VRBPAC [00:39:08]
+
+Dr. Havers, a lot of the epidemiology that you shared was for those older adults that are 65 and up. In today's discussion, both both companies today and tomorrow, they're studying for 60 and above. Is there-- does the data apply for 60 to 64 year olds?
+
+FIONA HAVERS, CDC [00:39:33]
+
+Yeah, I know. That's a great question. I don't know if it's possible to show slide six from my presentation?
+
+We actually broke down the different age groups that show that the rates between hospitalization rates between 60 and 64 are as expected, somewhat intermediate, between those 50 to 59 and those 65 to 69. 
+
+I would say that we sort of see a bigger inflection point around 70, 75. Certainly adults, 60 to 64, are hospitalized for RSV, and they generally tend to be people that have underlying medical conditions, but they're still in that age group compared to older adults-- older, older adults, is lower. 
+
+But I mean, it does go up with increasing age, but hospitalization rates really kind of take a bigger jump when you get into the 70s and 80s. 
+
+So that is definitely a significant cause of hospitalization in the 60 to 64 age range. But it is the hospitalization rates are slightly lower than in those 65 or 75 or 85. 
+
+...
+
+KEIPP TALBOT, ACIP [01:06:53]
+
+So the main takeaways that are incredibly important for this are that natural RSV infection does not provide durable or complete protection from reinfection. 
+
+Anti RSV antibodies returned to pre infection levels within six months after infection. And reinfection can occur as early as two months after the last infection. 
+
+Older adults have weaker interferon gamma responses to RSV than younger adults, likely making older adults more susceptible to infection and to severe infection. 
+
+Each of the authors summarize their papers and the discussion, talking about likely the need for annual immunization. They all responded that vaccines would provide some protection, but like natural infection would not be durable or complete, and that likely annual vaccination would be necessary. 
+
+...
+
+ALEJANDRA GURTMAN, PFIZER [00:01:03]
+
+After more than 50 years of RSV research and vaccine development efforts, groundbreaking structural work by the National Institutes of Health elucidated that RSV F on the virus exists as an unstable prefusion form. As shown on the left of the cartoon, RSV F is anchored on the surface of the virus where it fuses the viral and host cell membranes during cell entry. 
+
+This fusion process is a result of a dynamic and irreversible change of F from metastable prefusion conformation to a stable postfusion conformation. Only the prefusion form on the virus can bind to human airway cells, resulting in the virus entering the cells where it can replicate causing illness. Antibodies specific to the prefusion form are most effective at blocking virus infection. 
+
+...
+
+ALEJANDRA GURTMAN, PFIZER [00:05:43]
+
+In the study where we evaluated CPG aluminum, all RSVPreF vaccine candidates elicited robust serum neutralizing responses when administered with influenza vaccine, as you can see on the left graph of this slide. There was no notable difference in neutralizing response between the formulations, including those containing CPG aluminum, no difference in T-cell response between those levels or with and without CPG aluminum was observed one month after vaccination. 
+
+This study was important because our preclinical data with CPG was promising. But as I just showed you, in humans, the inclusion of CPG aluminum showed no substantial benefit in enhancing the immune response compared to RSVPreF formulations with aluminum at any of dose levels or compared to RSVPreF alone. 
+
+...
+
+ALEJANDRA GURTMAN, PFIZER [00:23:55]
+
+In conclusion, the interim analysis for the RENOIR phase three pivotal trial demonstrated that RSVPreF was safe and well tolerated. Local and systemic events were mostly mild to moderate and short-lived. There were no difference in systemic events between those who receive RSVPreF and those who received placebo. 
+
+The adverse events profile did not suggest any safety concerns for the RSVPreF vaccination in adults 60 years of age and older. Considering that the vaccine was well-tolerated and there are no differences in adverse events between RSVPreF vaccine and placebo groups, these data should potentially encourage uptake once a vaccine is approved and recommended. 
+
+...
+
+ALEJANDRA GURTMAN, PFIZER [00:24:43]
+
+I would like now to turn your attention to the efficacy results. 
+
+At this time, at this preplanned analysis, when looking at RSV associated LRTI defined by the least two symptoms, there were 11 cases in the vaccine group and 33 in the placebo. We then observe efficacy of 66.7% with a lower confidence interval of 28.8%.
+
+For those who had at least three symptoms, there were two cases in the vaccine group and 14 in the placebo group, resulting in vaccine efficacy of 85.7%, with a lower confidence interval of 32%, indicating an even higher efficacy against those who have worse symptoms. 
+
+Both primary endpoints met licensure criteria. 
+
+...
+
+HANA EL SAHLY, VRBPAC [00:36:10]
+Can you help us understand further the interference with influenza vaccine responses? And why weren't these data from the additional studies presented? And that would be sort of a safety question there?
+
+ALEJANDRA GURTMAN, PFIZER [00:36:29]
+So thank you for the question. You are correct. In our phase one two studies, we did look at potential interference with flu vaccine, but the studies were not powered actually an inferiority studies. So it was just-- it was a trend. 
+And this is one of the reasons why we are now conducting a study in this age group with the high dose and adjuvanted flu vaccine, which as you mentioned, it has been fully enrolled and the results are going to be available very soon and we will be submitting this data to the FDA to hopefully be able to include coadministration in the label.
+
+...
+
+SCOTT KELLY, PFIZER [00:48:48]
+
+Thank you for your question. At Pfizer, we did conduct a review of the literature for the background rate. To note there is a lot of variability and heterogeneity for incidence of-- incidence rates of GBS, which they vary by age group, gender, pre-existing conditions, region and temporality, as along with the case definition. 
+
+In general, the background rates range from about 1.8 to 7.8 events per 100,000 person years. I'll stop there for the background rates. If there's any questions there? I'll move on to the observed versus expected results. Okay, I'll proceed. 
+
+So whether using any of the various background rates in the range I provided, again, the ranges from the lower using a case definition where it's neurologist confirmed studies and a systematic review by (unclear) in 2011 that included, I think, roughly 16 studies were on the lower end of that range, whereas additional newer data, that included administrative claims data as well as electronic health records, which again, the case definition varies, whether you're using a more specific incidence rate, where the criteria requires that the primary position in the record signifies GBS as well as inpatient setting, those are more on the higher end of that range I suggested.
+
+No matter which incidence rate is used from the studies, the observed versus expected is above one. However, there's a lot of uncertainty in those estimates, which is exhibited by very wide confidence intervals. 
+
+While the trial was very large, proper assessment of any potential signal and refinement is best conducted in postmarketing studies with large databases, with millions of patients or more, to properly assess any potential signal for RSV in the settings.
+
+...
+
+MARIE GRIFFIN, VRBPAC [00:51:27]
+
+My question was also about the Guillain-Barre. I mean, it seems to me that, no matter what the background rates are, you have to think in terms of the rate within a few weeks rather than within a year. So that's 1 to 7 per 100,000 person years. It's much lower for within 3 to 4 weeks. So it seems to me that one case is a red flag. Two cases is very concerning. And it's concerning to me that Pfizer doesn't think that there are any safety concerns.
+
+ALEJANDRA GURTMAN, PFIZER [00:52:15]
+
+Thank you for that comment. I fully agree that, when used, for example, Brighton Collaboration to assess potential relatedness of a vaccine is the 42 days that has been widely accepted.
+
+In these two particular cases, there were confounding factors. The Miller Fisher syndrome had had an infectious presentation a few days prior to the presentation and the Guillain-Barre syndrome had the myocardial infarction the day before he started with back pain. 
+
+So-- and they're both in an age group right where Guillain-Barre is already has a higher incidence. So we are going to be conducting a post-marketing study to assess actually Guillain-Barre and other potential demyelinating conditions. And that study is being currently discussed with the FDA.
+
+...
+
+NADINE PEART AKINDELE, FDA [01:09:18]
+
+Participants were enrolled and randomized one to one to receive either RSVPreF or placebo administered intramuscularly. Of note, the placebo used in this trial consisted of excipients matched to those used in the RSVPreF vaccine formulation minus the active ingredients. The physical appearance of the RSVPreF vaccine and placebo were similar. 
+
+...
+
+NADINE PEART AKINDELE, FDA [01:35:58]
+
+Three SAEs, all of which were in the RSVPreF group, were considered to be possibly related to study vaccination by the FDA in agreement with the investigators assessment. 
+
+The first case was that of a 61 year old female who had experienced hypersensitivity of moderate severity beginning 8 hours after receit of RSVPreF. The participant developed shortness of breath and chest pain, had loss of consciousness and required hospitalization. She received a diagnosis of an allergic drug reaction, and her symptoms resolved five days after onset. 
+
+The second case was that of a 66 year old male with a past medical history of hypertension who developed Guillain-Barre syndrome or GBS, graded as life threatening in severity, with an onset seven days after receipt of RSVPreF. Prior to the onset of his symptoms, on day seven, the participant had experienced a non S.D. elevation myocardial infarction, not considered related to study vaccination. He was hospitalized from days 7 to 8 and underwent cardiac catheterization and angioplasty. On day eight, he developed lower back pain and on day 14 he developed bilateral lower extremity weakness and had a fall leading to his hospitalization. 
+
+Physical exam and laboratory findings were consistent with the diagnosis of GBS. He was treated with intravenous globulin and five sessions of plasma freezes. His symptoms improved, and the event of GBS was resolving at the time of the last available report, approximately six months after symptom onset. 
+
+The third case was that of a 66 year old female with a past medical history of type two diabetes mellitus developed Miller Fisher Syndrome, a variant of GBS, and was graded as severe with onset eight days after receipt of RSVPreF. The participant reported fatigue on day nine, sore throat on day ten, and ataxi on day 11. On day 19. She was hospitalized with severe fatigue and unstable movements and later diplopia, ataxi, and paresthesia of the bilateral palms and soles. Ophthalmoplegia was seen on exam. Her symptoms started to resolve on day 40 without treatment. On day 41, she was retrospectively diagnosed with Miller Fisher syndrome based on her clinical course. The participants symptoms resolved completely approximately three months after symptom onset. 
+
+...
+
+NADINE PEART AKINDELE, FDA [01:42:03]
+
+To summarize the safety data. The study included 34,284 participants, including 17,215 who received RSVPreF. 
+
+Of these vaccinated participants, 77% have had at least six months of follow up. Solicited local and systemic reactions were generally mild to moderate and a short duration. The most frequently reported solicited reactions among RSVPreF recipients at a rate of over 10% were fatigue, headache, injection site pain and muscle pain. 
+
+Within one month after vaccination, a numerical balance was observed for events of atrial fibrillation. FDA review of these events is ongoing. 
+
+Serious adverse events were balanced between the RSVPreF and placebo groups. Three SAEs, including one case of GBS and one case of GBS variant, were assessed by the FDA as possibly related to the vaccine in agreement with the investigators assessments. 
+
+Finally, review of the safety data from five supportive clinical studies did not reveal any other safety signals, including additional cases of GBS or other immune mediated demyelinating conditions post-vaccination. 
+
+...
+
+NADINE PEART AKINDELE, FDA [01:48:19]
+
+Thank you for your question. Yes, this was a very large study. 
+
+So although the proportion of participants 80 years of age and older does seem small, comparatively, the absolute number is reasonable. About 5,500 participants, 2,700 about which were vaccine recipients, were 75 years of age and older. And the numbers of participants in this age population are comparable with those that we've seen in studies for other vaccines that have been used in older adults. 
+
+Of course, if the vaccine is licensed, more data will then be more available on the age group and we would be able to access that through real world evidence.
+
+...
+
+AMANDA COHN, CDC [00:46:22]
+
+There's available data here that we haven't seen yet. And I feel like we-- if this large outbreak hadn't occurred last fall, I don't know that we would be in a place where we're being asked about this without the coadministration and other available data or data that will be available in the next several months. I think the timing feels rushed.
+
+I don't think that this is a viable vaccination program if we have to administer flu vaccine and this vaccine and maybe even COVID vaccine separately. So I, as you were saying that, it struck me that I agree this is a safety issue because it would be potentially interfering with the influenza vaccine effectiveness. 
+
+And it does seem like inevitably this vaccine will be coadministered if it is recommended and authorized. So it does feel like -- and licensed -- but it does feel like I would love to hear from the FDA like what would happen if we needed to wait for some of that additional data to be presented? 
+
+DAVID KASLOW, FDA [00:47:53]
+
+No question. I just think that this discussion is absolutely essential in terms of our regulatory review process and incredibly helpful. And you're delivering exactly what we wanted, which was a robust discussion around both the safety topics and the efficacy topics.
+
+STANLEY PERLMAN, VRBPAC [00:48:33]
+
+So I would just want to ask Dr. Kaslow if he can give a more definitive answer on whether we can postpone this and get more information? 
+
+DAVID KASLOW, FDA [00:48:53]
+
+Again, I think we're looking to the advisory committee to provide input to the FDA in terms of the timing of this of this approval. And these voting questions have been crafted specifically to ask that question. And so yeah, I think your input would be considered as will the vote.
+
+...
+
+NADINE PEART AKINDELE, FDA  [00:51:15]
+
+That's a great question. 
+
+So as is standard for all submissions, companies are required to meet specific criteria before they can submit to the FDA their applications. Once we receive their application, we then review their application. And the application submission is typically based off of predefined criteria that the company has established and has discussed with the FDA. 
+
+Now, the question of whether or not companies have come in previously with interim analyses, the answer is yes. There have been examples of vaccines in the past that have used case driven and interim analyses to meet their specific end points. And so that's exactly what that's Kaslow was mentioning, is that while this application has met criteria for submission and for our review, we really are eager to continue this discussion that the advisory committee is to help guide us in our decisions going forward.
+
+...
+
+PETER MARKS, FDA [00:59:41]
+
+I think, again, we have to judge this on its own and not-- we are not in a position at this point to require a coadministration study. We have to essentially look at what we have in front of us and look at the benefits and risks for this particular vaccine, given a problem that, I think the issue here is that this goes back to the question about why are we talking about this now? It's because obviously RSV is a pretty serious respiratory infection. 
+
+And so this was the reason for trying to, I think, where the sponsors tried to move forward with this, given the earlier part of this season, where there was a pretty big scare with RSV. So I think is there is some rationale of what's going on in the background here for some urgency to having an RSV vaccine. 
+
+And the agency, based on your feedback, can use a variety of different tools, including different approval strategies as well as potentially requiring post-marketing studies to help clarify remaining uncertainties.
+
+...
+
+ALEJANDRO GURTMAN, PFIZER [00:15:58]
+
+We truly didn't show interference. We just showed a trend in decreased responses in the flu vaccine in a study that was not powered to look at really non-inferiority and that's why we are conducting and now completed a study with the with flu vaccine actually to see if there is interference or not. So the data is not available yet, but will be available very soon. And as I think I mentioned in the morning, we will be submitting the data to the FDA, with potential-- for potential inclusion in the label.
+
+In terms of coadministration with flu vaccine and RSV, in terms of detecting GBS in our pharmacovigilance, enhanced pharmacovigilance study, so our activities actually, we collect when the information is available but not always is available. But we make an effort to collect that concomitant administration once the vaccine will be approved and recommended.
+
+...
+
+STEVEN PERGAM, VRBPAC (ULTIMATELY VOTED YES)
+
+I'm concerned about the flu vaccine, at least what has been discussed, but without seeing data, I didn't feel like I could include that as part of my discussion and my thought process.
+
+I think in order to really get at the crux of the GBS question, it's almost an impossibility without postmarketing data for the small number of cases that would be seen and even if we did another 40,000 patients with a study and we saw no cases, would that still mean there's no potential risk? I think that's a hard decision to make.
+
+So I felt compelled that the data look safe, although clearly more work needs to be done in the postmarketing surveillance, which I think they outlined well and would work really closely with the FDA to accomplish.
+
+...
+
+HENRY BERNSTEIN, VRBPAC (ULTIMATELY VOTED NO)
+
+I voted no  because I am concerned about the safety signal and if it was really just the safety signal I might have been convinced based on the data discussed today that we could have -- that the safety data was adequate, but I am really concerned about the coadministration as well with flu vaccine and with coadministration with COVID vaccine.
+
+These respiratory viruses we need as many of the public vaccinated as possible and I would not want to take two steps forward and three steps back, if there was a real problem with coadministration.
+
+...
+
+JAY PORTNOY, VRBPAC [00:18:13]
+
+I'm desperately eager to have a vaccine that works for RSV. This has been a terrible disease my whole career. I would love to see it. No doubt about it. 
+
+My concern is that so few patients were actually infected by RSV in this study that if just a few of the placebo patients, or I guess a few of the actively vaccinated patients, had actually developed RSV, the confidence interval would have gone past the 20% and this would have been statistically insignificant.
+
+The numbers of patients are so small in this study that I just don't have confidence in the statistics, even though they're statistically significant. I'm very skeptical about that. I'm concerned that there could be a type one or two error or whatever kind of error that would be. And I think that it would be much better if this vaccine could be considered after the study was completely done, because I think more patients would have been included. There would have been time for a more complete analysis. It would have been more robust numbers. The confidence intervals might have been a little bit narrower, which would have given me more comfort that this vaccine actually works. 
+
+This is not an emergency use authorization. If we were in the middle of COVID and we needed a vaccine immediately or people are dying and I know that people are dying from RSV, but it's not like COVID. It's not an emergency use authorization. We can take the time to finish the studies and get the information we need before licensing this product going forward. And so I remain a little bit skeptical given the data that we have. 
+
+...
+
+STEVEN PERGAM, VRBPAC [00:58:01]
+
+I voted no because I feel like there are too many lingering questions in this dataset. Yes, it did meet the primary endpoint for the letter of the law. But there is so much data that is just waiting on the other edge that I think will be informative. 
+
+I lean no only because of that information. But in terms of the data that's presented, I'm very much interested in this being a yes. But I think with additional data that becomes an easier decision for me. I'm really struggling with this because of the importance of what this vaccine means to public health. But I really encourage the FDA to rethink how they develop this vaccine question, and this design of this trial, because what you hear from all of us is that this does not target the population of interest. And this was in some ways set up to be a population that was maybe a little bit easier to approach and easier to collect data from. 
+
+But the real importance is the population that is at risk. And I think there was a missed opportunity to develop and design this trial in a way that would be it would make this decision easier for us moving forward. And that's unfortunate from my view, because I think there's some real lingering questions that I think even with the additional data I can answers to and will lead to a lot of additional work in the post licensure period. 
+
+And then I just want to say, you'll see where I am on the list of voting, that that's how long it took me to think about this. And I think part of that is also because of what Amanda Cohn said, and I imagine she'll probably feel the same, is this is a BLA. It's very different. We're approving this vaccine and that means it goes to production, it goes out to the public. And I think I want to be very cautious about how we do that. With the EUA and COVID vaccines, we were in a pandemic and a very different situation. I think we need to be cautious that we think through this. So that's the reason that my vote was no.
+
+...
+
+AMANDA COHN, CDC [01:00:15]
+
+I also believe that had we had a little bit more time to see the data that is on the cusp, I would have been had been a confident yes but-- and the data that was presented today, I do believe met the endpoint, as we all do. 
+
+But I feel like we-- I think I voted no to try to take a step back and get into our sort of pre-pandemic approach towards vaccines. And I do know that we had a bad RSV season last year, but we've been waiting for these vaccines for decades. And I think the time we could have had to really be confident in this data and get the complete first season data and potentially even understand second season would really-- it's going to-- 
+
+I feel like we're going to get very stuck trying to sort through lots of post licensure data when, with a little bit more time, we may have understood the clinical trial data better. 
+
+...
+
+HANA EL SAHLY, VRBPAC [01:01:40] 
+
+As agreed upon with the agency and as agreed upon and the statistical analysis plan, the answer is yes. 
+
+However, I'm going to revisit COVID like some of my colleagues did when we were designing and implementing the COVID vaccine trials, we had to stop some of the enrollment for a while in order to allow for the at risk populations to be represented. Because when we do a clinical trial, invariably the healthier the non minorities, the ones living in certain areas, are the ones who are going to enroll, but they are not necessarily the the population in whom the vaccine needs to be implemented. 
+
+And we followed at the time actually FDA guidance that the trials have to mirror the populations at risk. And it does, for this particular trial, I think everyone here is an agreement that this did not take place and this should be taken into account as the analysis of of our discussion takes place at the level of the agency. 
+
 ## 02/27/2023
 
 ### From a CDC laboratory outreach call [webinar](https://www.cdc.gov/locs/index.html)
