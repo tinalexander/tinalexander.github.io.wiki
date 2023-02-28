@@ -1,5 +1,53 @@
 [About these notes](https://github.com/tinalexander/notes/wiki).
 
+## 02/27/2023
+
+### From CDC ONC Industry Day presentations
+
+ROCHELLE WALENSKY, CDC [00:12:18]
+
+The pandemic has been the catalyst long overdue for building these capabilities. Today, public health must spend too much time negotiating data, use agreements, building interfaces, and establishing security. These are burdens on our limited public health resources, on those who provide the data and ultimately on the public. 
+
+The cost of our current way of operating both in time and in dollars is far too high. The long standing problems include siloed information caused by one off proprietary systems tracking multiple individual diseases. The heavy burden on health care providers who must share data with any number of systems in any number of ways. And older technologies at health departments that are not flexible don't use cloud and aren't scalable. 
+
+Legislation introduced by Senator Tim Kaine and Representative Lauren Underwood will provide a modern policy tool to create uniform data standards with secure access. My sincere thanks to them for engaging with us in this effort and understanding how important data is in the work we do every day for the people of this country. 
+
+...
+
+DYLAN GEORGE, CDC [00:53:43]
+
+Similarly, we've been able to take over the responsibilities of doing the forecasts for COVID hospitalizations and deaths. And so if you type in CDC COVID hospitalization forecasts, they'll pop up. It's our team that is driving those now. We've taken over those responsibilities and they've been doing it exceptionally well, and they've been doing the unsexy work of refactoring it such that it's not as much of a process of actually doing it in a manual way, but there's a lot more automation associated with it as well. So not only have we taken it over, we've improved upon it going forward, which is very exciting as well. 
+
+The assessing-- everybody was for a while there, everybody was wondering what was going to happen to COVID in China as the zero policies were lifted. We spent a lot of time trying to comb through, think through what are the different analytical capabilities that would be necessary or possible to help think that through at the White House level. We did a handful of that. That was much more internal, but it was very exciting. 
+
+Similarly, with what we did with Ebola, we developed a handful of risk assessments of understanding what was going on with Ebola in Uganda, and providing those not only to within the senior leadership, within CDC, but also to our colleagues in the White House going forward. 
+
+...
+
+DYLAN GEORGE, CDC [00:57:02]
+
+The other thing that we did want to advance, similar to what Suzy was talking about in terms of the shared analytical zone, we are developing a pilot for what we refer to as the virtual analyst platform, and this is a platform that will help us have a common platform where people can actually it'll be cloud enabled, similar to what the shared analytical zone is, it'll be a cloud enabled sort of platform, where it will be using containerized workflows to help us understand how we're actually using different modeling capabilities and try to make them as broadly available to people as we can. 
+
+...
+
+JENNIFER LAYDEN, CDC [01:14:28]
+
+So, absolutely, we are committed in our working with our non infectious disease partners. 
+
+So we look across our core data systems, the case data, the lab data, the vital statistics, syndromic, those all-- certainly there's an infectious disease heavy presence. But that data is used in chronic diseases. 
+
+So syndromic surveillance system is used very heavily by our opioid program. Vital statistics is critical data for for non infectious disease as well. 
+
+So as we're continuing to modernize those systems, they benefit not just the infectious disease but also the chronic disease. 
+
+...
+
+DYLAN GEORGE, CDC [01:16:09]
+
+So the other thing i would add to that thought was like clearly there's there's going to be a focus on chronic conditions as well. And so infectious diseases and chronic, just the way Jen has described it, but there's also-- we're very keenly, within at least within CFA as well, we are keenly interested in the interaction of the two. And that's where the social determinants and behavioral kind of components and trying to get a better understanding of what that variability looks like across the United States. And then how frequently do we have to update our understanding of that, because that's critically important if we're going to try to be able to provide services and understand who's at risk when in a time of an infectious disease event, we need to understand what those co-morbidities look like. 
+
+And so there are opportunities for not only developing those capabilities within each program, but also synergies and interactions between them to meet our mission in a unique way as well.
+
 ## 02/24/2023
 
 ### From an ACIP [presentation](https://www.cdc.gov/vaccines/acip/meetings/slides-2023-02-22-24.html) on varicella vaccines 25 years later
