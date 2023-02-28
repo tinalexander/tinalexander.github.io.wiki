@@ -2,6 +2,57 @@
 
 ## 02/27/2023
 
+### From a CDC laboratory outreach call [webinar](https://www.cdc.gov/locs/index.html)
+
+NATALIE THORNBURG, CDC [00:12:45]
+
+Genomically XBB.1.5., we often see when a when a lineage reaches saturation, which XBB.1.5 is reaching saturation, we start seeing diversification. So we'll see a couple of substitutions that may overtake. And so we are starting to see some diversification in XBB.1.5 viruses. 
+
+Now this increase in proportion has really been happening at the same time as that decline in cases that I showed you earlier. And so the total number of cases of caused by XBB.1.5 is not as large as some earlier lineages because that increase in proportion has been happening at the same time as the decrease in total cases. 
+
+Regionally speaking, XBB.1.5 really emerged in the Northeast. It has met saturation and has been at saturation for quite a while. So the Northeast continues to be the super dominant--  predicted to be the super dominant leading edge of viruses circulating. 
+
+There was a delay moving across to the West Coast, although this is really the first week-- or maybe it was last week, that XBB.1.5 was predicted to be the majority of circulating viruses in all regions. So it is now the majority of circulating viruses in all regions. 
+
+As far as growth rate goes, it is still the only lineage that is showing to be increasing in proportion. There are no other lineages that are increasing in proportions. 
+
+...
+
+JOHN BARNES, CDC [00:25:31]
+
+CDC and state and local health departments actively are monitoring people exposed to infected birds and poultry for ten days after exposure. And so these are all poultry workers that are basically involved in these culling operations that have to happen when they find an exposed farm. 
+
+We're actively monitoring those people and thusfar over 6,000 people who have been monitored in jurisdictions. Only 162 of those people were reported symptoms and just a single person tested positive, the one case from Colorado was actually that one. 
+
+...
+
+JOHN BARNES, CDC [00:26:22]
+
+In the state and local public health laboratories, the CDC actively has developed and provides those states and local jurisdictions with H5 kits that they can actually use to diagnose the influenza H5 virus. And so these are all these kits are available there for use of them in the public health laboratories and are available for monitoring of the situation. So they're available and 99 U.S. public laboratories in all 50 U.S. states and 129 international labs. 
+
+...
+
+JOHN BARNES, CDC [00:29:06]
+
+The sequence analysis that we are doing currently indicates that most of these strains, our antiviral treatments would be very effective against them. And so over 99% of them would be  a good candidate to be mitigated by antiviral treatments. 
+
+So-- and then we have candidate vaccine viruses for this this strain, and it was added to manufacture and given to manufacturers in early 2022. The candidate vaccine virus, and then mink H5, are 100% identical for the part that matters HA1. And so so this this is a likely good candidate. 
+
+And CDC continues to analyze virus sequence data for any additional genetic markers that might be associated with severity, transmissibility, etc.. And so really have not seen anything in the outbreak that would indicate any additional risk. 
+
+...
+
+
+JOHN BARNES, CDC [00:30:14]
+
+So our priorities at this point are really to be in a posture of readiness. 
+
+So we're continuing our pandemic planning activities and should the situation change, we've got surveillance activities and monitoring of exposed individuals. We're continuing our viral genomic analysis from the data that we're getting from the outbreaks. We have pandemic vaccine risk mitigation, outlining for a potential H5 if we need to use that in a vaccine. 
+
+National testing capacity readiness is something that we're working on. We've been engaging FDA and other interagency partners to see if they would be interested in making an H5 specific assay for use in their own platforms or own networks. And we're exploring commercial interest for H5 assay development. 
+
+And so we're continuing to look at vaccine effectiveness, safety and immunization systems. 
+
 ### From CDC ONC Industry Days [sessions](https://www.fbcinc.com/e/cdcid/agenda.aspx)
 
 ROCHELLE WALENSKY, CDC [00:12:18]
