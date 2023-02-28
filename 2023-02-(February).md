@@ -297,7 +297,7 @@ In terms of coadministration with flu vaccine and RSV, in terms of detecting GBS
 
 ...
 
-STEVEN PERGAM, VRBPAC (ULTIMATELY VOTED YES)
+STEVEN PERGAM, VRBPAC
 
 I'm concerned about the flu vaccine, at least what has been discussed, but without seeing data, I didn't feel like I could include that as part of my discussion and my thought process.
 
@@ -307,7 +307,7 @@ So I felt compelled that the data look safe, although clearly more work needs to
 
 ...
 
-HENRY BERNSTEIN, VRBPAC (ULTIMATELY VOTED NO)
+HENRY BERNSTEIN, VRBPAC
 
 I voted no  because I am concerned about the safety signal and if it was really just the safety signal I might have been convinced based on the data discussed today that we could have -- that the safety data was adequate, but I am really concerned about the coadministration as well with flu vaccine and with coadministration with COVID vaccine.
 
