@@ -2,7 +2,7 @@
 
 ## 02/28/2023
 
-### Votes on [safety](https://youtu.be/ffmIyeXNOfk?t=24402) (7 in favor, 4 against, 1 abstain), [effectiveness](https://youtu.be/ffmIyeXNOfk?t=27049) (7 in favor, 4 against, 1 abstain) of Pfizer:
+### Votes on [safety](https://youtu.be/ffmIyeXNOfk?t=24402) (7 favor, 4 against, 1 abstain), [effectiveness](https://youtu.be/ffmIyeXNOfk?t=27049) (7 favor, 4 against, 1 abstain) of Pfizer:
 
 Holly Janes = YES safety, YES effectiveness
 David Kim = YES safety, YES effectiveness
