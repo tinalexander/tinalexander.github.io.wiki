@@ -30,6 +30,30 @@ The other thing that we did want to advance, similar to what Suzy was talking ab
 
 ...
 
+DYLAN GEORGE, CDC [00:58:12]
+
+This is where we're going forward. We are going to be developing a network for advanced outbreak analytics and we want to develop something in innovation, integration and implementation. 
+
+And so if you look at the link on the bottom, you will see that we've already forecasted this opportunity for people to learn more details about it. 
+
+But what we want to do is we want to fund a series of performers that will be developing innovation in outbreak analytics such that they can actually-- we can think of different methodologies, different datasets, different sorts of capabilities that would improve our current existing capabilities going forward. 
+
+So we're going to be funding a handful of folks to develop innovation. This is somewhat similar to like what you see in the weather forecasting environment of the National Center for Atmospheric Research. They develop new methodologies for forecasting climate and weather. This is what this group is going to be help us do going forward. 
+
+This middle group, this integrators group, is going to help us essentially develop a testbed to design, build and test some of those innovations in a modern day use case. And so here is where we want to work with a state and local jurisdiction to help us design, build and test with these. So these are going to be a set of performers that will actually be looking at those innovative approaches and then trying to see how they can actually be applied at a at a jurisdictional level and seeing what are the benefits and what are the disadvantages of using those different approaches. 
+
+And so we want to weld ourselves very closely with a handful of state, local, tribal or territorial jurisdictions to actually do that kind of work in a testbed environment. So we're super excited about that. 
+
+Then this implementation group. So once something emerges from that testbed group that we find is really very effective, we want to be able to scale that to multiple different jurisdictions, as many jurisdictions as want to adopt that we want to figure out our function. So we're going to be funding a handful of performers to do that sort of function. 
+
+Also, this will be a network that in a time of crisis, we can break glass and we can surge people from this network to help us on particular things. And we'll figure out the rules of engagement and how to do that going forward. But that's something that's going to be really interesting. 
+
+So we want to be able to build this network to improve the speed, accuracy and use of data analytics in an emergency response. And so we're super excited about how that's going to we see this as a major step going forward to it to achieve our 100 X value proposition of working much more closely with the private sector and with the state and local jurisdictions to actually come up with much more broad use of different analytical capabilities. And so we're excited about this. 
+
+You can, like I said, you can see it forecasted at grants dot gov right now. We're going to have the actual funding opportunity come out in the next handful of weeks. So please stay aware of that. And I think we'll probably have some more details coming out about that in the next little bit.
+
+...
+
 JENNIFER LAYDEN, CDC [01:14:28]
 
 So, absolutely, we are committed in our working with our non infectious disease partners. 
