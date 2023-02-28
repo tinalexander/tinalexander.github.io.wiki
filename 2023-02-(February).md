@@ -8,18 +8,23 @@
 2. David Kim = YES safety, YES effectiveness
 3. Daniel Feikin = YES safety, YES effectiveness
 
+
 1. Marie Griffin = NO safety, YES effectiveness
 2. Hana El Sahly = NO safety, YES effectiveness
 3. James Hildreth = NO safety, YES effectiveness
+
 
 1. Jay Portnoy = YES safety, NO effectiveness
 2. Steven Pergam = YES safety, NO effectiveness
 3. Amanda Cohn = YES safety, NO effectiveness
 
+
 1. Henry Bernstein = NO safety, NO effectiveness
+
 
 1. Stanley Perlman = ABSTAIN safety, YES effectiveness
 2. Adam Berger = YES safety, ABSTAIN effectiveness
+
 
 ### From an FDA VRBPAC [meeting](https://www.fda.gov/advisory-committees/advisory-committee-calendar/vaccines-and-related-biological-products-advisory-committee-february-28-march-1-2023-meeting) on RSV vaccine by Pfizer
 
