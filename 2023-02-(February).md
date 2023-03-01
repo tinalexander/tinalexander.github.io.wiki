@@ -2,6 +2,80 @@
 
 ## 02/28/2023
 
+### From a [call for clinicians](https://emergency.cdc.gov/coca/ppt/2023/022823_slides.pdf) hosted by CDC on XDR Shigella 
+
+NAEEMAH LOGAN, CDC [00:12:11]
+
+As noted earlier, most domestic cases of Shigellosis are caused by sonnei or flexneri. You can see that in 2015 most cases the single OSIS in the U.S. 91% were caused by sonnei. However, this changes, and since 2021, shigellosis in the U.S. is primarily driven by flexneri strains. 
+
+This challenges the conventional view that sonnei predominates in high income countries while flexneri dominates in low and middle income countries. The recent increase of flexneri in the U.S. demonstrates the incredible opportunistic ability of this pathogen to afflict vulnerable populations. And perhaps also urges us to reconsider previous views, where ever suitable living conditions and risk behaviors coexist, flexneri transmission can occur.
+
+...
+
+NAEEMAH LOGAN, CDC [00:14:16]
+
+The states with the highest XDR cases were highest in California, Colorado, Massachusetts and Texas. There are a few important things that we'd like to note with this slide. First, the figure represents case counts and infections as identified in Pulse Net by state, not incidence. Also, the extent of lab based surveillance may differ by state. 
+
+Some public health laboratories may not have the capacity to routinely perform whole genome sequencing on Shigella isolates. Therefore, case counts might not represent the full scope of excess Shigella infections in those states. Finally, duplicate records might exist in Pulse Net, but not enough to skew information presented in this report.
+
+This chart shows XDR by demographic group for Shigella. On the x axis are years from 2015 to 2022, and on the y axis are the number of XDR shigella isolates. The orange bar corresponds to isolates from adult men. 
+
+You can see that overall, for each year, adult men have the greatest number of XDR shigella cases and, among adult men, that number increases each year from 0 in 2015 and 2016, to 130 in 2022. Compared to other demographic groups. Adult men also have the highest proportion of XDR at 2.3%. And this number increases to almost 85% when the denominator is restricted to XDR cases. 
+
+These trends are also consistent with recent increases in drug resistant shigellosis outbreaks among MSM.  
+
+...
+
+LOUISE FRANCOIS WATKINS, CDC [00:18:32]
+
+The obvious challenge here is that emerging XDR Shigella strains are resistant to all of these recommended agents. Therefore, we'll next turn to some agents that have been proposed as potential alternatives to recommended treatments. Again, this is not an exhaustive list. 
+
+This table shows some of the most common challenges in identifying a suitable alternative. I started with resistance because, although our working definition of XDR focuses on agents recommended for treatment, Shigella isolates are also commonly resistant to amoxicillin, chloramphenicol, nalidixic acid acid, and tetracyclines. 
+
+Some agents that work quite well for other types of diarrheal disease do not penetrate the intestinal mucosa well and therefore have limited clinical efficacy for Shigella specifically. These include first and second generation cephalosporins, amoxicillin, aminoglycosides like gentamicin and kanamycin, and nitrofurans. 
+
+And then some agents that have been shown to be effective against shigellosis are not available in the United States. We do not have access to oral formulations of chloramphenicol or pivmecillinam, for example, although you may see these agents recommended in some international guidelines. 
+
+Likewise, older penicillins such as temocillin and oral carbapenems like tebipenem are not currently available here. 
+
+Then some potential treatment agents have simply not been very well studied for Shigella. I've put fosfomycin and carbapenems such as meropenem in this category. 
+
+Although we do not currently have enough information to recommend either fosfomycin or meropenem for the treatment of XDR shigella, these agents are worth a closer look. 
+
+This table compares fosfomycin and meropenem on some of the metrics that are relevant to the treatment of shigellosis. 
+
+In terms of phenotypic resistance, CDC does not have data for fosfomycin because it is not included on our surveillance panel, but we have tested shigella isolates for susceptibility to meropenem since 2016 and found no resistance.
+
+We have also screened all shigella isolates from U.S. surveillance isolates for genotypic resistance. Fosfomycin resistance genes have only very rarely been observed in shigella isolates, and we have never seen genotypic resistance for meropenem. 
+
+CSI clinical breakpoints are available for Mir, but not for phosphor myosin, which may make it more difficult for clinical laboratories to provide susceptibility information for phosphor myosin. Because many patients with Shigellosis do not require hospitalization. Oral treatments are often desirable. Phosphor medicine is available as an oral formulation, while Meropenem and other carbapenems must be given I.V.. 
+
+Neither fosfomycin nor meropenem has been extensively studied for the management of shigellosis, but there is some limited information from clinical trials available for fosfomycin. Much of it is older, was conducted outside of the United States or involved pathogens other than Shigella. Neither of these agents have an on label indication for use for shigellosis in the United States. 
+
+...
+
+LOUISE FRANCOIS WATKINS, CDC [00:24:33]
+
+Clinicians should be aware that there is limited evidence based guidance for the best management of XDR Shigella infections. For this reason, CDC does not have official recommendations for antimicrobial management at this time. 
+
+...
+
+RACHEL JERVIS, CDPHE [00:36:01]
+
+As of January 18th, there were 17 Colorado cases in this multistate XDR Shigella cluster with onset dates ranging from late July to late December. Next slide. 
+
+Each case receives a thorough public health interview to collect symptom information, collect exposure data, provide disease control guidance, and detect and solve outbreaks. 
+
+Through these case investigations and medical chart review, we learned that the median age of our cases was 40. All cases resided along the front range of Colorado. Almost half were hospitalized. 82% were male and 59% of them reported being a man who had sex with men. 24% were experiencing homelessness, 29% reported drug use, and 59% were immunocompromised. 
+
+...
+
+NAEEMAH LOGAN, CDC [00:58:42]
+
+CDC surveillance data showing that kids younger than five years old tend not to have drug resistant infections. So susceptible infections are most common in that age group. 
+
+But drug resistant shigella infections are more common among adults within this very vulnerable group. And so we mentioned several of those. Those are MSM, those are people experiencing homelessness, those are people living with HIV, and international travelers.
+
 ### From an [earnings call](https://app.webinar.net/5Jbw9RMgrW0) for investors by Novavax
 
 FILIP DUBOVSKY, NOVAVAX [00:25:48]
