@@ -2,6 +2,50 @@
 
 ## 02/28/2023
 
+### From an [earnings call](https://app.webinar.net/5Jbw9RMgrW0) for investors by Novavax
+
+FILIP DUBOVSKY, NOVAVAX [00:25:48]
+
+When concerning variants emerge, they are placed into our variant development platform. Work begins with cloning the new sequence and evaluating spike proteins in vitro. The immune responses are evaluated in animal models, and monoclonal antibodies are developed for structure function analysis. Concurrently, we develop master virus seed that's required for commercial manufacture, and we also manufacture monovalent vaccine bulk, which can be used for clinical evaluation or, if that variant is part of the selected future composition, it can be blended as a monovalent or bivalent vaccine and be available for initial commercial release. 
+
+Although we cannot be assured any of the variants we are working on will be selected for the future composition, this approach may shorten the time between strain selection and deployment of vaccine. 
+
+...
+
+JIM KELLY, NOVAVAX [00:31:24]
+
+In our 10-K, you will see that we have added a going concern disclosure while our current business plan and cash flow forecast estimate that we have sufficient capital available to fund our operations for the next 12 months. We recognize that this plan is subject to significant uncertainty related primarily to future revenue funding from the U.S. government and our pending arbitration with GAVI. I'd like to first discuss these uncertainties and then share with you immediate actions we have taken to mitigate these concerns and improve our financial position. 
+
+Regarding our full year 2023 revenue, our performance will depend on our ability to deliver an updated version of our COVID-19 vaccine for the 2023 fall vaccination season. Key activities in support of this plan include our timely completion of the 311 study to demonstrate our strain change capabilities and delivering an updated COVID 19 vaccine consistent with public health recommendations for screen composition. 
+
+Regarding our U.S. government funding. In February 2023, the U.S. government indicated our existing agreement would not be extended past December 2023, which may place a portion of the remaining 460 million of funding at risk. We are proactively discussing mitigation options with the U.S. government in an effort to realize the full amount outstanding. 
+
+And finally, regarding GAVI, we recognize that the outcome of our pending arbitration is inherently uncertain. We are taking immediate actions as we seek to address these concerns with the intent of improving Novavax's cash runway and best positioned the company to deliver near and long term value. 
+
+..
+
+JOHN JACOBS, NOVAVAX [00:42:06]
+
+And obviously everyone knows that it takes a little bit longer to develop a protein based vaccine than an mRNA vaccine. But there are things we can do to speed up our timeline and we are taking decisive action with that intent in mind. 
+
+First and foremost, that's partnering with the FDA very closely in conversations between our team and FDA senior leadership and FDA technical leadership to make sure that they understand what our requirements are and that we understand what their requirements are in a crystal clear fashion so we can move forward together with the goal of offering our protein based vaccine as an option for U.S. consumers. 
+
+In addition to that, we as an organization have a fully integrated capability set that allows us to bring forward multiple variants at the same time, and bring those variants to scale in our CMC process, so we can hedge your bets, if you will, ahead of the curve in anticipation of variants that may be selected.
+
+...
+
+RICK CROWLEY, NOVAVAX [00:43:09]
+
+As was said, we are actively producing variants of interest and we're identifying those the public health authorities. And our discovery team is developing the variants that we are then moving on into the large scale manufacturing. And so we anticipate having a pool of inventory ready at the time of the decision being made. 
+
+And that allows us to, even though it still takes about six months to go from inception to commercial, we are getting a jump start on that by creating this inventory and putting this material in stock ready to be delivered in the fall. 
+
+...
+
+JOHN TRIZZINO, NOVAVAX [01:03:45]
+
+I think it's worth clarifying that the U.S., in particular the U.S. government's action to suspend the public health emergency, will not affect our ability to sell under the emergency use authorization during the 2023 season. Of course, we'll be filing our BLA in the second half of the year. And of course, we'll have expectations of a BLA approval probably by late this year, or early next year. But there's no, in conversations with FDA, there's no concern at this point relative to operating under an emergency use authorization.
+
 ### Votes on [safety](https://youtu.be/ffmIyeXNOfk?t=24402) (7 favor, 4 against, 1 abstain), [effectiveness](https://youtu.be/ffmIyeXNOfk?t=27049) (7 favor, 4 against, 1 abstain) of Pfizer:
 
 (1) Holly Janes = YES safety, YES effectiveness
