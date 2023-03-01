@@ -6,7 +6,7 @@
 
 NAEEMAH LOGAN, CDC [00:12:11]
 
-As noted earlier, most domestic cases of Shigellosis are caused by sonnei or flexneri. You can see that in 2015 most cases the single OSIS in the U.S. 91% were caused by sonnei. However, this changes, and since 2021, shigellosis in the U.S. is primarily driven by flexneri strains. 
+As noted earlier, most domestic cases of Shigellosis are caused by sonnei or flexneri. You can see that in 2015 most cases of shigellosis in the U.S. 91% were caused by sonnei. However, this changes, and since 2021, shigellosis in the U.S. is primarily driven by flexneri strains. 
 
 This challenges the conventional view that sonnei predominates in high income countries while flexneri dominates in low and middle income countries. The recent increase of flexneri in the U.S. demonstrates the incredible opportunistic ability of this pathogen to afflict vulnerable populations. And perhaps also urges us to reconsider previous views, where ever suitable living conditions and risk behaviors coexist, flexneri transmission can occur.
 
