@@ -48,7 +48,7 @@ In terms of phenotypic resistance, CDC does not have data for fosfomycin because
 
 We have also screened all shigella isolates from U.S. surveillance isolates for genotypic resistance. Fosfomycin resistance genes have only very rarely been observed in shigella isolates, and we have never seen genotypic resistance for meropenem. 
 
-CSI clinical breakpoints are available for Mir, but not for phosphor myosin, which may make it more difficult for clinical laboratories to provide susceptibility information for phosphor myosin. Because many patients with Shigellosis do not require hospitalization. Oral treatments are often desirable. Phosphor medicine is available as an oral formulation, while Meropenem and other carbapenems must be given I.V.. 
+CSI clinical breakpoints are available for Mir, but not for fosfomycin, which may make it more difficult for clinical laboratories to provide susceptibility information for fosfomycin. Because many patients with Shigellosis do not require hospitalization. Oral treatments are often desirable. Fosfomycin is available as an oral formulation, while Meropenem and other carbapenems must be given I.V.. 
 
 Neither fosfomycin nor meropenem has been extensively studied for the management of shigellosis, but there is some limited information from clinical trials available for fosfomycin. Much of it is older, was conducted outside of the United States or involved pathogens other than Shigella. Neither of these agents have an on label indication for use for shigellosis in the United States. 
 
