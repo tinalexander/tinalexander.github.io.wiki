@@ -1,3 +1,1 @@
-This Wiki used to contain notes taken by [Alexander Tin](https://github.com/tinalexander) while covering federal responses to COVID-19 and other public health issues for CBS News. 
-
-I switched to publishing them [here](https://github.com/tinalexander/notes-by-alexander-tin/tree/main/docs) with Github Pages in hopes of making them [indexable by search engines](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis#:~:text=Note%3A%20Search,a%20public%20repository.).
+The notes that used to be saved in this Wiki are being moved [here](https://github.com/tinalexander/notes-by-alexander-tin).
